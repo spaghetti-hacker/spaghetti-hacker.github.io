@@ -1,7 +1,43 @@
 {
-  "updated": "2026-11-28T14:25:04Z",
+  "updated": "2026-11-28T18:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-11-28-001",
+      "published": "2026-11-28",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-002",
+      "published": "2026-11-28",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "tags": [
+        "Software"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+        }
+      ]
+    },
     {
       "id": "2026-11-27-001",
       "published": "2026-11-27",
@@ -357,42 +393,6 @@
     {
       "id": "2026-11-26-006",
       "published": "2026-11-26",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "tags": [
-        "Apple"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-007",
-      "published": "2026-11-26",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-008",
-      "published": "2026-11-26",
       "title": "Se l’intelligenza artificiale scrive le nostre cartelle cliniche",
       "category": "general",
       "severity": "MEDIUM",
@@ -409,7 +409,7 @@
       ]
     },
     {
-      "id": "2026-11-26-009",
+      "id": "2026-11-26-007",
       "published": "2026-11-26",
       "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
       "category": "vuln",
