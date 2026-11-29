@@ -1,7 +1,46 @@
 {
-  "updated": "2026-11-29T08:25:03Z",
+  "updated": "2026-11-29T14:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-11-29-001",
+      "published": "2026-11-29",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-002",
+      "published": "2026-11-29",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+      "tags": [
+        "Cloud Security",
+        "Government",
+        "Air Force",
+        "data breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+        }
+      ]
+    },
     {
       "id": "2026-11-28-001",
       "published": "2026-11-28",
