@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:25:04Z",
+  "updated": "2026-11-29T08:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -1615,119 +1615,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-001",
-      "published": "2026-11-21",
-      "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions. [...]",
-      "tags": [
-        "Hardware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-002",
-      "published": "2026-11-21",
-      "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "FBI systems have reportedly been breached for the second time in two months, this time targeting the agency's National Crime Information Center (NCIC), which is used to share information between local, state, and federal law enforcement agencies. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-003",
-      "published": "2026-11-21",
-      "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-004",
-      "published": "2026-11-21",
-      "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-005",
-      "published": "2026-11-21",
-      "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability. The post Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Vulnerabilities",
-        "AI",
-        "Amazon",
-        "exploited",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-006",
-      "published": "2026-11-21",
-      "title": "President Trump Taps Kirsten Davies as National Cyber Director",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "White House says the battle-tested cyber leader will drive an America First cyber strategy. The post President Trump Taps Kirsten Davies as National Cyber Director appeared first on SecurityWeek .",
-      "tags": [
-        "Government"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/"
         }
       ]
     }
