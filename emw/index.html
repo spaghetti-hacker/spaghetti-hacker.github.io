@@ -540,7 +540,7 @@ pop rbp`
             },
 
             {
-                id: "corridor_b",
+                id: "death_a",
                 label: "ONE",
                 x: 70,
                 y: 65
@@ -588,14 +588,15 @@ mov qword [var_18h], rdx`
         exits: [
 
             {
-                id: "gate",
+                id: "death_b",
                 label: "BACK TO THE GATE",
-                back: true
+                x: 35,
+	        y: 80
             },
 
             {
-                id: "sound",
-                label: "ENTER THE SOUND ROOM",
+                id: "bridge",
+                label: "GO TO THE BRIDGE",
 	        x: 70,
 	        y: 80
 	    
@@ -610,7 +611,7 @@ mov qword [var_18h], rdx`
        ROOM 03
     -------------------------------------- */
 
-    corridor_b: {
+    death_a: {
 
         number: "/dev/null",
         title: "RIGHT CORRIDOR IS NOT RIGHT",
@@ -635,6 +636,32 @@ mov qword [var_18h], rdx`
             {
                 id: "lab",
                 label: "ENTER THE HACKING LAB"
+            }
+
+        ]
+
+    },
+
+    death_b: {
+
+        number: "/dev/null",
+        title: "THE SAFEGUARD KILL YOU",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/death.png",
+
+        audio: "",
+
+        description: [
+			";hai provato a tornare al Gate principale ma la Safeguard ti ha ucciso appena hai attraversato il portone del tunnel."
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                back: true
             }
 
         ]
