@@ -1013,40 +1013,7 @@ function enterRoom(id, addHistory = true) {
 
     }
 
-
-    // AVAILABLE EXITS
-
-    const exits =
-        document.getElementById("exits");
-
-    exits.replaceChildren();
-
-    room.exits.forEach(exit => {
-
-        const link = document.createElement("a");
-
-        link.href = "#" + exit.id;
-
-        link.textContent =
-            "[" + exit.label + "]";
-
-        if (exit.back) {
-            link.classList.add("exit-back");
-        }
-
-        link.addEventListener("click", function(e) {
-
-            e.preventDefault();
-            enterRoom(exit.id);
-
-        });
-
-        exits.appendChild(link);
-
-    });
-
-
-    // PAGE TITLE
+        // PAGE TITLE
 
     document.title =
         room.title + " :: HCF";
