@@ -261,6 +261,12 @@ button{
    EXITS (come la lista articoli)
 ===================================== */
 
+/* riga vuota prima dei passaggi, con o senza audio */
+#room > section:last-child{
+    margin-top:1.2em;
+    border-top:1px solid var(--line);
+}
+
 .exits-title{
     padding:6px 10px;
     background:var(--sel);
@@ -807,7 +813,7 @@ function enterRoom(id, addHistory = true) {
     // ROOM HEADER
 
     document.getElementById("room-id").textContent =
-        "ROOM " + room.number;
+        "LOG." + room.number;
 
     document.getElementById("room-title").textContent =
         room.title;
