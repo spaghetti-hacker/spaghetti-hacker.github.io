@@ -1,9 +1,86 @@
 {
-  "updated": "2026-11-30T08:25:04Z",
+  "updated": "2026-11-30T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-11-30-001",
+      "published": "2026-11-30",
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-002",
+      "published": "2026-11-30",
+      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
+      "tags": [
+        "Data Protection",
+        "Management & Strategy",
+        "Post quantum cryptography",
+        "PQC",
+        "Quantum",
+        "Quantum cryptography"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-003",
+      "published": "2026-11-30",
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-004",
+      "published": "2026-11-30",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-005",
       "published": "2026-11-30",
       "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
       "category": "policy",
@@ -137,18 +214,23 @@
     {
       "id": "2026-11-27-002",
       "published": "2026-11-27",
-      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "title": "Boston Scientific Data Breach Exposes 177,000 People",
       "category": "breach",
       "severity": "HIGH",
-      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
       "tags": [
-        "breach"
+        "Data Breaches",
+        "data breach"
       ],
       "cves": [],
       "sources": [
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
         }
       ]
     },
@@ -191,24 +273,6 @@
     {
       "id": "2026-11-27-005",
       "published": "2026-11-27",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-006",
-      "published": "2026-11-27",
       "title": "100,000 Potentially Impacted by Colorado Data Breach",
       "category": "breach",
       "severity": "HIGH",
@@ -227,27 +291,7 @@
       ]
     },
     {
-      "id": "2026-11-27-007",
-      "published": "2026-11-27",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-99362"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-008",
+      "id": "2026-11-27-006",
       "published": "2026-11-27",
       "title": "Hex Package Manager Warns of Potential Data Breach",
       "category": "breach",
@@ -270,7 +314,7 @@
       ]
     },
     {
-      "id": "2026-11-27-009",
+      "id": "2026-11-27-007",
       "published": "2026-11-27",
       "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
       "category": "breach",
@@ -291,7 +335,7 @@
       ]
     },
     {
-      "id": "2026-11-27-010",
+      "id": "2026-11-27-008",
       "published": "2026-11-27",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "category": "general",
@@ -309,7 +353,7 @@
       ]
     },
     {
-      "id": "2026-11-27-011",
+      "id": "2026-11-27-009",
       "published": "2026-11-27",
       "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
       "category": "general",
@@ -327,7 +371,7 @@
       ]
     },
     {
-      "id": "2026-11-27-012",
+      "id": "2026-11-27-010",
       "published": "2026-11-27",
       "title": "Microsoft removes WSUS server role in Windows Server 2028",
       "category": "general",
@@ -345,48 +389,7 @@
       ]
     },
     {
-      "id": "2026-11-27-013",
-      "published": "2026-11-27",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/"
-        }
-      ]
-    },
-    {
       "id": "2026-11-26-001",
-      "published": "2026-11-26",
-      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "MiCollab",
-        "Mitel",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-002",
       "published": "2026-11-26",
       "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
       "category": "breach",
@@ -406,7 +409,7 @@
       ]
     },
     {
-      "id": "2026-11-26-003",
+      "id": "2026-11-26-002",
       "published": "2026-11-26",
       "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
       "category": "vuln",
@@ -429,7 +432,7 @@
       ]
     },
     {
-      "id": "2026-11-26-004",
+      "id": "2026-11-26-003",
       "published": "2026-11-26",
       "title": "Se l’intelligenza artificiale scrive le nostre cartelle cliniche",
       "category": "general",
@@ -443,27 +446,6 @@
         {
           "title": "Guerre di Rete",
           "url": "https://www.guerredirete.it/se-lintelligenza-artificiale-scrive-le-nostre-cartelle-cliniche"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-005",
-      "published": "2026-11-26",
-      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Drupal",
-        "exploited",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
         }
       ]
     }
