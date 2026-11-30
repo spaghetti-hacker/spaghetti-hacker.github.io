@@ -668,6 +668,70 @@ mov qword [var_18h], rdx`
 
     },
 
+    bridge: {
+
+        number: "004",
+        title: "THE FIRST BRIDGE",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/bridge.png",
+
+        audio: "",
+
+        description: [
+			`L'ambiente che ti circonda è vasto: un'enorme e intricata rete di strutture architettoniche ciclopiche, corridoi infiniti e spazi vuoti che sembrano estendersi all'infinito. La luce è fioca e proviene da fonti artificiali intermittenti; crea ombre minacciose che sembrano danzare sulle superfici metalliche e sui pavimenti impolverati.
+
+Mentre avanzi, il tuo percorso viene improvvisamente interrotto da un vasto burrone. Il ponte di megaplast che stai attraversando è danneggiato. Entrambe le sponde continuano ad esistere. Il baratro si apre sotto di te, per circa 10 metri, come una bocca affamata, e guardando oltre il bordo, non riesci a vedere il fondo. Le pareti del burrone sono lisce e ripide, impossibili da scalare a mani nude. Tuttavia, il tuo respiro si fa più calmo mentre ti ricordi della tua abilità speciale: un algoritmo che risiede nella tua memoria, capace di alterare la realtà stessa.
+
+Ma c'è un problema: non riesci a ricordare come funziona l'algoritmo. La conoscenza è lì, nascosta nei recessi della tua mente e sembra sfuggirti ogni volta che provi a concentrarti. Cerchi di decifrare i frammenti di codice che potrebbero sbloccare l'enorme potere che risiede nel tuo mondo interiore:
+
+SECTION .data
+my_code:
+db 'The first bridge you must build is the bridge that leads to yourself', 0
+my_bridge:
+db 'xxxxxxxxxx__________', 0
+SECTION .text
+GLOBAL _start
+_start:
+nop
+push byte 'x'
+push dword my_bridge
+call func
+add esp, 8
+mov ebx,0
+mov eax,1
+int 080h
+
+func:
+push ebp
+mov ebp, esp
+mov edi, [ebp+8]
+mov edx, edi
+xor eax, eax
+or ecx, 0xFFFFFFFF
+repne scasb
+add ecx, 2
+neg ecx
+mov al, [ebp+0Ch]
+mov edi, edx
+rep stosb
+mov eax, edx
+mov esp, ebp
+pop ebp
+ret`
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                back: true
+            }
+
+        ]
+
+    },
 
     /* --------------------------------------
        ROOM 04
