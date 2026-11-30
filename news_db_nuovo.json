@@ -1,9 +1,68 @@
 {
-  "updated": "2026-11-30T18:25:04Z",
+  "updated": "2026-11-30T20:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-11-30-001",
+      "published": "2026-11-30",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-002",
+      "published": "2026-11-30",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "pCloud"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-003",
+      "published": "2026-11-30",
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "College Board",
+        "data breach",
+        "education"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-004",
       "published": "2026-11-30",
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
       "category": "vuln",
@@ -23,7 +82,7 @@
       ]
     },
     {
-      "id": "2026-11-30-002",
+      "id": "2026-11-30-005",
       "published": "2026-11-30",
       "title": "easyDNS data breach exposes customer personal info, AWS keys",
       "category": "breach",
@@ -41,7 +100,28 @@
       ]
     },
     {
-      "id": "2026-11-30-003",
+      "id": "2026-11-30-006",
+      "published": "2026-11-30",
+      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "4HTTP2SHELL",
+        "Cacti",
+        "exploited"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-007",
       "published": "2026-11-30",
       "title": "AI agents can cut security corners—and you wouldn’t even notice",
       "category": "general",
@@ -59,7 +139,7 @@
       ]
     },
     {
-      "id": "2026-11-30-004",
+      "id": "2026-11-30-008",
       "published": "2026-11-30",
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
       "category": "general",
@@ -77,7 +157,7 @@
       ]
     },
     {
-      "id": "2026-11-30-005",
+      "id": "2026-11-30-009",
       "published": "2026-11-30",
       "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
       "category": "general",
@@ -95,7 +175,7 @@
       ]
     },
     {
-      "id": "2026-11-30-006",
+      "id": "2026-11-30-010",
       "published": "2026-11-30",
       "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
       "category": "general",
@@ -118,7 +198,7 @@
       ]
     },
     {
-      "id": "2026-11-30-007",
+      "id": "2026-11-30-011",
       "published": "2026-11-30",
       "title": "Com group leader gets 14.5 years for blackmailing young girls",
       "category": "general",
@@ -136,7 +216,7 @@
       ]
     },
     {
-      "id": "2026-11-30-008",
+      "id": "2026-11-30-012",
       "published": "2026-11-30",
       "title": "RuneScape dev discloses breach, warns players to change passwords",
       "category": "general",
@@ -154,7 +234,7 @@
       ]
     },
     {
-      "id": "2026-11-30-009",
+      "id": "2026-11-30-013",
       "published": "2026-11-30",
       "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
       "category": "policy",
@@ -311,24 +391,6 @@
     {
       "id": "2026-11-27-003",
       "published": "2026-11-27",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-004",
-      "published": "2026-11-27",
       "title": "100,000 Potentially Impacted by Colorado Data Breach",
       "category": "breach",
       "severity": "HIGH",
@@ -347,7 +409,7 @@
       ]
     },
     {
-      "id": "2026-11-27-005",
+      "id": "2026-11-27-004",
       "published": "2026-11-27",
       "title": "Hex Package Manager Warns of Potential Data Breach",
       "category": "breach",
@@ -370,28 +432,7 @@
       ]
     },
     {
-      "id": "2026-11-27-006",
-      "published": "2026-11-27",
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "cyberattack",
-        "data breach",
-        "SAP"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-007",
+      "id": "2026-11-27-005",
       "published": "2026-11-27",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
       "category": "general",
@@ -410,49 +451,6 @@
     },
     {
       "id": "2026-11-26-001",
-      "published": "2026-11-26",
-      "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "FIFA"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-002",
-      "published": "2026-11-26",
-      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Juniper",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-103406"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-003",
       "published": "2026-11-26",
       "title": "Se l’intelligenza artificiale scrive le nostre cartelle cliniche",
       "category": "general",
