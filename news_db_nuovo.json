@@ -1,9 +1,29 @@
 {
-  "updated": "2026-11-30T14:25:03Z",
+  "updated": "2026-11-30T18:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-11-30-001",
+      "published": "2026-11-30",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [
+        "CVE-2026-125812"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-002",
       "published": "2026-11-30",
       "title": "easyDNS data breach exposes customer personal info, AWS keys",
       "category": "breach",
@@ -21,7 +41,25 @@
       ]
     },
     {
-      "id": "2026-11-30-002",
+      "id": "2026-11-30-003",
+      "published": "2026-11-30",
+      "title": "AI agents can cut security corners—and you wouldn’t even notice",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-004",
       "published": "2026-11-30",
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
       "category": "general",
@@ -39,7 +77,7 @@
       ]
     },
     {
-      "id": "2026-11-30-003",
+      "id": "2026-11-30-005",
       "published": "2026-11-30",
       "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
       "category": "general",
@@ -57,7 +95,7 @@
       ]
     },
     {
-      "id": "2026-11-30-004",
+      "id": "2026-11-30-006",
       "published": "2026-11-30",
       "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
       "category": "general",
@@ -80,7 +118,7 @@
       ]
     },
     {
-      "id": "2026-11-30-005",
+      "id": "2026-11-30-007",
       "published": "2026-11-30",
       "title": "Com group leader gets 14.5 years for blackmailing young girls",
       "category": "general",
@@ -98,7 +136,7 @@
       ]
     },
     {
-      "id": "2026-11-30-006",
+      "id": "2026-11-30-008",
       "published": "2026-11-30",
       "title": "RuneScape dev discloses breach, warns players to change passwords",
       "category": "general",
@@ -116,7 +154,7 @@
       ]
     },
     {
-      "id": "2026-11-30-007",
+      "id": "2026-11-30-009",
       "published": "2026-11-30",
       "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
       "category": "policy",
@@ -367,24 +405,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-008",
-      "published": "2026-11-27",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/"
         }
       ]
     },
