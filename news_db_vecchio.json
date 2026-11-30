@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:25:04Z",
+  "updated": "2026-11-30T07:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -1597,81 +1597,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/phpaftershell-vulnerability-revives-php2shells-attack-path/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-22-001",
-      "published": "2026-11-22",
-      "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-22-002",
-      "published": "2026-11-22",
-      "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "GL.iNet has confirmed that hackers exploited a vulnerability in its cloud remote management services to install custom malware on customers' routers and KVM devices, with some affected users reporting backdoors and reverse shells giving remote access to infected devices. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-22-003",
-      "published": "2026-11-22",
-      "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Mobile"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-22-004",
-      "published": "2026-11-22",
-      "title": "FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The FBI is investigating an apparent hack of a national law enforcement database that it maintains. The post FBI Investigating Apparent Hack of Its Key National Criminal Justice Database, AP Source Says appeared first on SecurityWeek .",
-      "tags": [
-        "Cybercrime",
-        "FBI",
-        "NCIC"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/"
         }
       ]
     }

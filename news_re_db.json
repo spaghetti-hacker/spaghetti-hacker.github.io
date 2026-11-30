@@ -1,7 +1,31 @@
 {
-  "updated": "2026-11-26T08:10:29Z",
+  "updated": "2026-11-30T08:10:28Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "2662ec7709",
+      "published": "2026-11-29",
+      "title": "Reimplementing game servers for fun and giggles (2023)",
+      "topic": "reverse",
+      "source": "media.ccc.de",
+      "summary": "Comments",
+      "tags": [
+        "reverse"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "media.ccc.de",
+          "url": "https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/jxmudi/reimplementing_game_servers_for_fun"
+        }
+      ]
+    },
     {
       "id": "b858676a6b",
       "published": "2026-11-26",

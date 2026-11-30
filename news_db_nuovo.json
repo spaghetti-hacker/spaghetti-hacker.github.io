@@ -1,7 +1,28 @@
 {
-  "updated": "2026-11-30T07:25:03Z",
+  "updated": "2026-11-30T08:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-11-30-001",
+      "published": "2026-11-30",
+      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "category": "policy",
+      "severity": "LOW",
+      "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "cyberattack",
+        "disruption",
+        "UK"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
+        }
+      ]
+    },
     {
       "id": "2026-11-29-001",
       "published": "2026-11-29",
@@ -410,27 +431,6 @@
     {
       "id": "2026-11-26-004",
       "published": "2026-11-26",
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "1Password",
-        "data breach",
-        "source code"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-005",
-      "published": "2026-11-26",
       "title": "Se l’intelligenza artificiale scrive le nostre cartelle cliniche",
       "category": "general",
       "severity": "MEDIUM",
@@ -447,7 +447,7 @@
       ]
     },
     {
-      "id": "2026-11-26-006",
+      "id": "2026-11-26-005",
       "published": "2026-11-26",
       "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
       "category": "vuln",
