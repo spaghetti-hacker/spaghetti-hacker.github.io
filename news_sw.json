@@ -3,6 +3,11 @@
  "updated": "2026-12-01",
  "items": [
   {
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "date": "2026-12-01"
+  },
+  {
    "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
    "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
    "date": "2026-12-01"
@@ -45,11 +50,6 @@
   {
    "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
    "link": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/",
-   "date": "2026-11-25"
-  },
-  {
-   "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-   "link": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
    "date": "2026-11-25"
   }
  ]
