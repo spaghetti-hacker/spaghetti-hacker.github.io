@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:25:04Z",
+  "updated": "2026-11-30T20:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -77,6 +77,24 @@
     {
       "id": "2026-11-30-005",
       "published": "2026-11-30",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-006",
+      "published": "2026-11-30",
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
       "category": "vuln",
       "severity": "HIGH",
@@ -95,7 +113,7 @@
       ]
     },
     {
-      "id": "2026-11-30-006",
+      "id": "2026-11-30-007",
       "published": "2026-11-30",
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
       "category": "general",
@@ -113,7 +131,7 @@
       ]
     },
     {
-      "id": "2026-11-30-007",
+      "id": "2026-11-30-008",
       "published": "2026-11-30",
       "title": "RuneScape dev discloses breach, warns players to change passwords",
       "category": "general",
@@ -131,7 +149,48 @@
       ]
     },
     {
-      "id": "2026-11-30-008",
+      "id": "2026-11-30-009",
+      "published": "2026-11-30",
+      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "4HTTP2SHELL",
+        "Cacti",
+        "exploited"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-010",
+      "published": "2026-11-30",
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "pCloud"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-011",
       "published": "2026-11-30",
       "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
       "category": "general",
@@ -154,7 +213,28 @@
       ]
     },
     {
-      "id": "2026-11-30-009",
+      "id": "2026-11-30-012",
+      "published": "2026-11-30",
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "College Board",
+        "data breach",
+        "education"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-013",
       "published": "2026-11-30",
       "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
       "category": "policy",

@@ -1,9 +1,66 @@
 {
-  "updated": "2026-11-30T20:25:03Z",
+  "updated": "2026-12-01T07:25:04Z",
   "window_days": 7,
   "items": [
     {
+      "id": "2026-12-01-001",
+      "published": "2026-12-01",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-002",
+      "published": "2026-12-01",
+      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "AI",
+        "Anthropic",
+        "safety"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-001",
+      "published": "2026-11-30",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "tags": [
+        "Education"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-002",
       "published": "2026-11-30",
       "title": "German drugstore dm discloses Bazaarvoice customer data breach",
       "category": "breach",
@@ -21,7 +78,7 @@
       ]
     },
     {
-      "id": "2026-11-30-002",
+      "id": "2026-11-30-003",
       "published": "2026-11-30",
       "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
       "category": "breach",
@@ -41,7 +98,7 @@
       ]
     },
     {
-      "id": "2026-11-30-003",
+      "id": "2026-11-30-004",
       "published": "2026-11-30",
       "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
       "category": "breach",
@@ -62,7 +119,7 @@
       ]
     },
     {
-      "id": "2026-11-30-004",
+      "id": "2026-11-30-005",
       "published": "2026-11-30",
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
       "category": "vuln",
@@ -82,7 +139,26 @@
       ]
     },
     {
-      "id": "2026-11-30-005",
+      "id": "2026-11-30-006",
+      "published": "2026-11-30",
+      "title": "Boston Scientific Data Breach Exposes 177,000 People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-007",
       "published": "2026-11-30",
       "title": "easyDNS data breach exposes customer personal info, AWS keys",
       "category": "breach",
@@ -100,7 +176,25 @@
       ]
     },
     {
-      "id": "2026-11-30-006",
+      "id": "2026-11-30-008",
+      "published": "2026-11-30",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-009",
       "published": "2026-11-30",
       "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -121,7 +215,7 @@
       ]
     },
     {
-      "id": "2026-11-30-007",
+      "id": "2026-11-30-010",
       "published": "2026-11-30",
       "title": "AI agents can cut security corners—and you wouldn’t even notice",
       "category": "general",
@@ -139,7 +233,7 @@
       ]
     },
     {
-      "id": "2026-11-30-008",
+      "id": "2026-11-30-011",
       "published": "2026-11-30",
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
       "category": "general",
@@ -157,7 +251,7 @@
       ]
     },
     {
-      "id": "2026-11-30-009",
+      "id": "2026-11-30-012",
       "published": "2026-11-30",
       "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
       "category": "general",
@@ -175,7 +269,7 @@
       ]
     },
     {
-      "id": "2026-11-30-010",
+      "id": "2026-11-30-013",
       "published": "2026-11-30",
       "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
       "category": "general",
@@ -198,7 +292,7 @@
       ]
     },
     {
-      "id": "2026-11-30-011",
+      "id": "2026-11-30-014",
       "published": "2026-11-30",
       "title": "Com group leader gets 14.5 years for blackmailing young girls",
       "category": "general",
@@ -216,7 +310,7 @@
       ]
     },
     {
-      "id": "2026-11-30-012",
+      "id": "2026-11-30-015",
       "published": "2026-11-30",
       "title": "RuneScape dev discloses breach, warns players to change passwords",
       "category": "general",
@@ -234,7 +328,7 @@
       ]
     },
     {
-      "id": "2026-11-30-013",
+      "id": "2026-11-30-016",
       "published": "2026-11-30",
       "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
       "category": "policy",
@@ -350,47 +444,6 @@
     {
       "id": "2026-11-27-001",
       "published": "2026-11-27",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-002",
-      "published": "2026-11-27",
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-003",
-      "published": "2026-11-27",
       "title": "100,000 Potentially Impacted by Colorado Data Breach",
       "category": "breach",
       "severity": "HIGH",
@@ -405,47 +458,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-004",
-      "published": "2026-11-27",
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Vulnerabilities",
-        "data breach",
-        "Elixir and Erlang",
-        "exploited",
-        "Hex"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-005",
-      "published": "2026-11-27",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
         }
       ]
     },
