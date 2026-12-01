@@ -1,9 +1,113 @@
 {
-  "updated": "2026-12-01T08:25:04Z",
+  "updated": "2026-12-01T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-01-001",
+      "published": "2026-12-01",
+      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "vulnerability",
+        "WordPress",
+        "WP Rocket"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-002",
+      "published": "2026-12-01",
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "electric",
+        "energy",
+        "Japan",
+        "power"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-003",
+      "published": "2026-12-01",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-004",
+      "published": "2026-12-01",
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "data leak",
+        "exploited",
+        "React2Keys",
+        "React2Shell",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-005",
+      "published": "2026-12-01",
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-006",
       "published": "2026-12-01",
       "title": "Xerox replacing UK printer QR labels after old domain serves porn",
       "category": "general",
@@ -21,7 +125,7 @@
       ]
     },
     {
-      "id": "2026-12-01-002",
+      "id": "2026-12-01-007",
       "published": "2026-12-01",
       "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
       "category": "general",
@@ -38,6 +142,27 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-008",
+      "published": "2026-12-01",
+      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "category": "policy",
+      "severity": "LOW",
+      "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "AI",
+        "Canada",
+        "cyberattack"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
         }
       ]
     },
@@ -328,27 +453,6 @@
       ]
     },
     {
-      "id": "2026-11-30-016",
-      "published": "2026-11-30",
-      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "cyberattack",
-        "disruption",
-        "UK"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
-        }
-      ]
-    },
-    {
       "id": "2026-11-29-001",
       "published": "2026-11-29",
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -369,27 +473,6 @@
     {
       "id": "2026-11-29-002",
       "published": "2026-11-29",
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
-      "tags": [
-        "Cloud Security",
-        "Government",
-        "Air Force",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-003",
-      "published": "2026-11-29",
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
       "category": "general",
       "severity": "MEDIUM",
@@ -402,62 +485,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-001",
-      "published": "2026-11-28",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-002",
-      "published": "2026-11-28",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "tags": [
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-001",
-      "published": "2026-11-27",
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Colorado",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
         }
       ]
     },
