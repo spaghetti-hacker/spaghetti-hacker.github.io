@@ -694,6 +694,35 @@ mov qword [var_18h], rdx`
        ROOM 03
     -------------------------------------- */
 
+	under: {
+
+        number: "/dev/null",
+        title: "RIGHT CORRIDOR IS NOT RIGHT",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/death3.png",
+
+        audio: "",
+
+        youtube: "",
+
+        description: [
+			";UNDER CONSTRUCTION."
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                x : 50,
+                y : 85 
+            }
+
+        ]
+
+    },
+
     death_a: {
 
         number: "/dev/null",
@@ -1006,14 +1035,14 @@ xchg rax,rcx`
         exits: [
 
             {
-                id: "gate",
-                label: "BACK TO THE GATE",
+                id: "under",
+                label: "eax",
                 x: 35,
 	        y: 80
             },
 	    {
-                id: "hole",
-                label: "BACK TO THE HOLE",
+                id: "under",
+                label: "ecx",
                 x: 70,
 	        y: 80
             }
