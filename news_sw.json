@@ -1,20 +1,10 @@
 {
- "source": "GENERAL",
+ "source": "VULNERABILITIES",
  "updated": "2026-12-01",
  "items": [
   {
-   "title": "easyDNS Data Breach Impacts Customer Information",
-   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-   "date": "2026-12-01"
-  },
-  {
    "title": "Typo3 CMS Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-   "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
    "date": "2026-12-01"
   },
   {
@@ -23,34 +13,44 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-   "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-   "date": "2026-12-01"
-  },
-  {
    "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
    "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
    "date": "2026-12-01"
   },
   {
-   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-   "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-   "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-   "date": "2026-12-01"
-  },
-  {
-   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-   "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-   "date": "2026-11-30"
-  },
-  {
    "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
    "date": "2026-11-30"
+  },
+  {
+   "title": "Hex Package Manager Warns of Potential Data Breach",
+   "link": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+   "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
+   "date": "2026-11-26"
+  },
+  {
+   "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
+   "link": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
+   "link": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/",
+   "date": "2026-11-25"
   }
  ]
 }
