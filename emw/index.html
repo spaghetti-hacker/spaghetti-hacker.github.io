@@ -686,6 +686,34 @@ mov qword [var_18h], rdx`
 
     },
 
+    death_d: {
+
+        number: "/dev/null",
+        title: "FALL IN TO THE VOID",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/death3.png",
+
+        audio: "",
+
+        description: [
+			";precipiti nel vuoto, attraversando centinaia di livelli, fino a sfrascellarti contro una parete di Megaplast."
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                x : 50,
+                y : 85
+            }
+
+        ]
+
+    },
+
+
     bridge: {
 
         number: "003",
@@ -743,8 +771,15 @@ ret`
 
             {
                 id: "gate",
-                label: "BACK TO THE GATE",
-                back: true
+                label: "RICOSTRUISCI IL PONTE",
+                x: 35,
+	        y: 80
+            },
+	    {
+                id: "death_d",
+                label: "SALTI NEL VUOTO",
+                x: 70,
+	        y: 80
             }
 
         ]
