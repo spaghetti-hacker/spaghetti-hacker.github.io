@@ -922,7 +922,7 @@ repz ret `
         exits: [
 
             {
-                id: "gate",
+                id: "swap",
                 label: "BE LITTLE",
                 x: 35,
 	        y: 80
@@ -940,6 +940,55 @@ repz ret `
 	        y: 80
             }
 
+        ]
+
+    },
+
+swap: {
+
+        number: "005",
+        title: "SWAP",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/swap.png",
+
+        audio: "",
+
+        youtube: "aNeEreY5yIY",
+
+        description: [
+                      `;ti fermi. Davanti a te, due figure identiche e artificiali si fronteggiano in una camera di calcolo immersa nel buio. Le loro sagome tremolano, distorte dai flussi di dati che scorrono come plasma in arterie di silicio. Ogni parola che pronunciano produce riflessi digitali. Le due IA si osservano, si rispondono a vicenda scambiandosi frammenti di falsa coscienza artificiale. Nessuna delle due sa più chi è l’originale e chi il backup. Osservi. Cerchi qualcosa che tradisca la copia. Ma il loop è perfetto. L’algoritmo ha effettuato lo scambio. Sei tu a dover decidere; se vuoi continuare il tuo viaggio, devi interfacciarti solo con l’IA originale e hai una sola possiblità.
+
+;supposto che all’inizio dell’algoritmo l’ID dell’IA originale si trovi nel registro rax e l’ID dell’IA backup nel registro rcx, in quale registro alla fine del processo si troverà l’ID dell’IA originale?
+
+push rax
+push rcx
+pop rax
+pop rcx
+xor rax,rcx
+xor rcx,rax
+xor rax,rcx
+add rax,rcx
+sub rcx,rax
+add rax,rcx
+neg rcx
+xchg rax,rcx`
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                x: 35,
+	        y: 80
+            },
+	    {
+                id: "hole",
+                label: "BACK TO THE HOLE",
+                x: 70,
+	        y: 80
+            }
         ]
 
     },
