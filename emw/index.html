@@ -358,6 +358,21 @@ button{
     cursor:pointer;
 }
 
+/* fade: prima sparisce la scritta, poi compare il gate */
+
+.intro-box{
+    transition:opacity .5s ease;
+}
+
+#intro.fading .intro-box{
+    opacity:0;
+}
+
+#intro.reveal{
+    opacity:0;
+    transition:opacity .5s ease;
+}
+
 .intro-logo{
     color:var(--green);
     font-size:1.6em;
@@ -1256,7 +1271,19 @@ function closeIntro() {
     window.removeEventListener("keydown", closeIntro);
     window.removeEventListener("pointerdown", closeIntro);
 
-    intro.remove();
+    // FADE OUT della scritta
+    intro.classList.add("fading");
+
+    setTimeout(function() {
+
+        // FADE IN del gate
+        intro.classList.add("reveal");
+
+        setTimeout(function() {
+            intro.remove();
+        }, FADE_MS);
+
+    }, FADE_MS);
 
     // l'utente ha interagito: ora l'audio può partire
     const audio = document.getElementById("room-audio");
