@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:25:04Z",
+  "updated": "2026-12-01T18:26:03Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,44 @@
     {
       "id": "2026-12-01-002",
       "published": "2026-12-01",
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-003",
+      "published": "2026-12-01",
+      "title": "easyDNS Data Breach Impacts Customer Information",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "easyDNS"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-004",
+      "published": "2026-12-01",
       "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
       "category": "vuln",
       "severity": "HIGH",
@@ -43,7 +81,7 @@
       ]
     },
     {
-      "id": "2026-12-01-003",
+      "id": "2026-12-01-005",
       "published": "2026-12-01",
       "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
       "category": "breach",
@@ -66,7 +104,81 @@
       ]
     },
     {
-      "id": "2026-12-01-004",
+      "id": "2026-12-01-006",
+      "published": "2026-12-01",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "tags": [
+        "Artificial Intelligence",
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-007",
+      "published": "2026-12-01",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-008",
+      "published": "2026-12-01",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "tags": [
+        "Google",
+        "Software"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-009",
+      "published": "2026-12-01",
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-010",
       "published": "2026-12-01",
       "title": "Typo3 CMS Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -89,7 +201,7 @@
       ]
     },
     {
-      "id": "2026-12-01-005",
+      "id": "2026-12-01-011",
       "published": "2026-12-01",
       "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
       "category": "general",
@@ -110,7 +222,7 @@
       ]
     },
     {
-      "id": "2026-12-01-006",
+      "id": "2026-12-01-012",
       "published": "2026-12-01",
       "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
       "category": "general",
@@ -128,7 +240,7 @@
       ]
     },
     {
-      "id": "2026-12-01-007",
+      "id": "2026-12-01-013",
       "published": "2026-12-01",
       "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
       "category": "vuln",
@@ -151,7 +263,7 @@
       ]
     },
     {
-      "id": "2026-12-01-008",
+      "id": "2026-12-01-014",
       "published": "2026-12-01",
       "title": "CISA warns of hackers using AI tools to target federal agencies",
       "category": "general",
@@ -169,7 +281,7 @@
       ]
     },
     {
-      "id": "2026-12-01-009",
+      "id": "2026-12-01-015",
       "published": "2026-12-01",
       "title": "Xerox replacing UK printer QR labels after old domain serves porn",
       "category": "general",
@@ -187,7 +299,7 @@
       ]
     },
     {
-      "id": "2026-12-01-010",
+      "id": "2026-12-01-016",
       "published": "2026-12-01",
       "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
       "category": "general",
@@ -208,7 +320,7 @@
       ]
     },
     {
-      "id": "2026-12-01-011",
+      "id": "2026-12-01-017",
       "published": "2026-12-01",
       "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
       "category": "policy",
@@ -231,30 +343,6 @@
     {
       "id": "2026-11-30-001",
       "published": "2026-11-30",
-      "title": "easyDNS Data Breach Impacts Customer Information",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "easyDNS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-002",
-      "published": "2026-11-30",
       "title": "Turnitin confirms student data exposed in education platform breach",
       "category": "breach",
       "severity": "HIGH",
@@ -271,7 +359,7 @@
       ]
     },
     {
-      "id": "2026-11-30-003",
+      "id": "2026-11-30-002",
       "published": "2026-11-30",
       "title": "German drugstore dm discloses Bazaarvoice customer data breach",
       "category": "breach",
@@ -289,7 +377,7 @@
       ]
     },
     {
-      "id": "2026-11-30-004",
+      "id": "2026-11-30-003",
       "published": "2026-11-30",
       "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
       "category": "breach",
@@ -309,7 +397,7 @@
       ]
     },
     {
-      "id": "2026-11-30-005",
+      "id": "2026-11-30-004",
       "published": "2026-11-30",
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
       "category": "vuln",
@@ -329,7 +417,7 @@
       ]
     },
     {
-      "id": "2026-11-30-006",
+      "id": "2026-11-30-005",
       "published": "2026-11-30",
       "title": "New Google Authenticator update locks iOS 27 users out of accounts",
       "category": "general",
@@ -347,7 +435,7 @@
       ]
     },
     {
-      "id": "2026-11-30-007",
+      "id": "2026-11-30-006",
       "published": "2026-11-30",
       "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -368,7 +456,7 @@
       ]
     },
     {
-      "id": "2026-11-30-008",
+      "id": "2026-11-30-007",
       "published": "2026-11-30",
       "title": "AI agents can cut security corners—and you wouldn’t even notice",
       "category": "general",
@@ -386,7 +474,7 @@
       ]
     },
     {
-      "id": "2026-11-30-009",
+      "id": "2026-11-30-008",
       "published": "2026-11-30",
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
       "category": "general",
@@ -400,78 +488,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-010",
-      "published": "2026-11-30",
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-011",
-      "published": "2026-11-30",
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-012",
-      "published": "2026-11-30",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-001",
-      "published": "2026-11-29",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
         }
       ]
     },

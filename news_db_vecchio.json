@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:25:03Z",
+  "updated": "2026-12-01T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,24 @@
     {
       "id": "2026-12-01-002",
       "published": "2026-12-01",
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-003",
+      "published": "2026-12-01",
       "title": "CISA warns of hackers using AI tools to target federal agencies",
       "category": "general",
       "severity": "MEDIUM",
@@ -39,7 +57,7 @@
       ]
     },
     {
-      "id": "2026-12-01-003",
+      "id": "2026-12-01-004",
       "published": "2026-12-01",
       "title": "Xerox replacing UK printer QR labels after old domain serves porn",
       "category": "general",
@@ -57,7 +75,28 @@
       ]
     },
     {
-      "id": "2026-12-01-004",
+      "id": "2026-12-01-005",
+      "published": "2026-12-01",
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
+      "tags": [
+        "Data Protection",
+        "Anthropic",
+        "encryption",
+        "PQC"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-006",
       "published": "2026-12-01",
       "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
       "category": "general",
@@ -78,7 +117,7 @@
       ]
     },
     {
-      "id": "2026-12-01-005",
+      "id": "2026-12-01-007",
       "published": "2026-12-01",
       "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
       "category": "policy",
@@ -99,7 +138,7 @@
       ]
     },
     {
-      "id": "2026-12-01-006",
+      "id": "2026-12-01-008",
       "published": "2026-12-01",
       "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
       "category": "vuln",
@@ -121,7 +160,7 @@
       ]
     },
     {
-      "id": "2026-12-01-007",
+      "id": "2026-12-01-009",
       "published": "2026-12-01",
       "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
       "category": "breach",
@@ -144,7 +183,7 @@
       ]
     },
     {
-      "id": "2026-12-01-008",
+      "id": "2026-12-01-010",
       "published": "2026-12-01",
       "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
       "category": "vuln",
@@ -163,6 +202,29 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-011",
+      "published": "2026-12-01",
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "CMS",
+        "exploited",
+        "Typo3",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
         }
       ]
     },
@@ -223,18 +285,24 @@
     {
       "id": "2026-11-30-004",
       "published": "2026-11-30",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "title": "easyDNS Data Breach Impacts Customer Information",
       "category": "breach",
       "severity": "HIGH",
-      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
       "tags": [
-        "breach"
+        "Data Breaches",
+        "data breach",
+        "easyDNS"
       ],
       "cves": [],
       "sources": [
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
         }
       ]
     },
