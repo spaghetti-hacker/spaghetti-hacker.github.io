@@ -1,56 +1,56 @@
 {
- "source": "GENERAL",
+ "source": "ICS-OT",
  "updated": "2026-12-01",
  "items": [
   {
-   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-   "date": "2026-12-01"
+   "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
+   "link": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
+   "date": "2026-11-24"
   },
   {
-   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-   "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-   "date": "2026-12-01"
+   "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
+   "link": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+   "date": "2026-11-24"
   },
   {
-   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-   "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-   "date": "2026-12-01"
+   "title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
+   "link": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
+   "date": "2026-11-16"
   },
   {
-   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-   "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-   "date": "2026-12-01"
+   "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
+   "link": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
+   "date": "2026-11-14"
   },
   {
-   "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-   "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-   "date": "2026-12-01"
+   "title": "ICS Patch Tuesday: Siemens Flags High-Severity Flaws, Node2Shell Exposure",
+   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-flags-high-severity-flaws-node2shell-exposure/",
+   "date": "2026-11-11"
   },
   {
-   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-   "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-   "date": "2026-11-30"
+   "title": "US Agencies Urge Organizations to Harden Refrigeration Controllers",
+   "link": "https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/",
+   "date": "2026-11-06"
   },
   {
-   "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-   "date": "2026-11-30"
+   "title": "Cyberattack Hits French Blood Bank Site but No Blood Products Are Compromised",
+   "link": "https://www.securityweek.com/cyberattack-hits-french-blood-bank-site-but-no-blood-products-are-compromised/",
+   "date": "2026-11-05"
   },
   {
-   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-   "date": "2026-11-30"
+   "title": "Critical Node-RED Flaw Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-node-red-flaw-exploited-in-attacks/",
+   "date": "2026-11-03"
   },
   {
-   "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-   "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-   "date": "2026-11-30"
+   "title": "Over 100 European Stores Hit as Supermarket Fridge Attacks Return",
+   "link": "https://www.securityweek.com/over-100-european-stores-hit-as-supermarket-fridge-attacks-resume/",
+   "date": "2026-11-03"
   },
   {
-   "title": "Boston Scientific Data Breach Exposes 177,000 People",
-   "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-   "date": "2026-11-30"
+   "title": "Long-Hidden Flaws Patched in EPICS Research Facility Control Software",
+   "link": "https://www.securityweek.com/long-hidden-flaws-patched-in-epics-research-facility-control-software/",
+   "date": "2026-10-28"
   }
  ]
 }
