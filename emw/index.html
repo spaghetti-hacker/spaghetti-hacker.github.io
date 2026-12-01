@@ -581,10 +581,16 @@ mov qword [var_18h], rdx`
                 x: 35,
 	        y: 80
             },
+	    {
+                id: "death_c",
+                label: "GO TO THE BRIDGE",
+                x: 50,
+	        y: 100
+            },
 
             {
                 id: "bridge",
-                label: "GO TO THE BRIDGE",
+                label: "CLOSE THE DOOR",
 	        x: 70,
 	        y: 80
 	    
@@ -638,6 +644,33 @@ mov qword [var_18h], rdx`
 
         description: [
 			";hai provato a tornare al Gate principale ma la Safeguard ti ha ucciso appena hai attraversato il portone del tunnel."
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                x : 50,
+                y : 85
+            }
+
+        ]
+
+    },
+ 
+    death_c: {
+
+        number: "/dev/null",
+        title: "THE SAFEGUARD KILL YOU",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/death3.png",
+
+        audio: "",
+
+        description: [
+			";non hai chiuso la porta del tunnel, la Safeguard è riuscita ad entrare, ti ha raggiunto e ti ha fatto a pazzi."
         ],
 
         exits: [
