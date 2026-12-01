@@ -100,6 +100,19 @@ button{
 }
 
 /* =====================================
+   FADE TRA I LOG
+===================================== */
+
+#room{
+    transition:opacity .5s ease;
+}
+
+#room.fading{
+    opacity:0;
+    pointer-events:none;
+}
+
+/* =====================================
    HEADER
 ===================================== */
 
@@ -993,11 +1006,15 @@ repz ret `
 ========================================== */
 
 
+const FADE_MS = 500;   /* stessa durata della transition CSS di #room */
+
+let fadeTimer = null;
+let transitionId = 0;
+
+
 function enterRoom(id, addHistory = true) {
 
-    const room = rooms[id];
-
-    if (!room) return;
+    if (!rooms[id]) return;
 
     // URL / HISTORY
 
@@ -1010,6 +1027,48 @@ function enterRoom(id, addHistory = true) {
         );
 
     }
+
+
+    // FADE OUT -> CAMBIO STANZA -> FADE IN
+
+    const main = document.getElementById("room");
+    const current = ++transitionId;   // vince sempre l'ultima richiesta
+
+    clearTimeout(fadeTimer);
+    main.classList.add("fading");
+    document.getElementById("room-audio").pause();
+
+    fadeTimer = setTimeout(function() {
+
+        renderRoom(id);
+
+        // aspetta la nuova immagine (al massimo 1,5 secondi)
+        const img = document.getElementById("room-image");
+
+        const ready = img.getAttribute("src")
+            ? img.decode().catch(function() {})
+            : Promise.resolve();
+
+        const limit = new Promise(function(resolve) {
+            setTimeout(resolve, 1500);
+        });
+
+        Promise.race([ready, limit]).then(function() {
+
+            if (current === transitionId) {
+                main.classList.remove("fading");
+            }
+
+        });
+
+    }, FADE_MS);
+
+}
+
+
+function renderRoom(id) {
+
+    const room = rooms[id];
 
 
     // ROOM HEADER
@@ -1182,9 +1241,8 @@ window.addEventListener("popstate", function() {
 
 const initialRoom = location.hash.substring(1);
 
-enterRoom(
-    rooms[initialRoom] ? initialRoom : "gate",
-    false
+renderRoom(
+    rooms[initialRoom] ? initialRoom : "gate"
 );
 
 /* ==========================================
