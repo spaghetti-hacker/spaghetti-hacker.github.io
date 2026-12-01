@@ -585,7 +585,7 @@ mov qword [var_18h], rdx`
                 id: "death_c",
                 label: "GO TO THE BRIDGE",
                 x: 50,
-	        y: 100
+	        y: 90
             },
 
             {
@@ -770,14 +770,14 @@ ret`
         exits: [
 
             {
-                id: "gate",
-                label: "RICOSTRUISCI IL PONTE",
+                id: "hole",
+                label: "REBUILD THE BRIDGE",
                 x: 35,
 	        y: 80
             },
 	    {
                 id: "death_d",
-                label: "SALTI NEL VUOTO",
+                label: "JUMP INTO THE VOID",
                 x: 70,
 	        y: 80
             }
@@ -785,6 +785,58 @@ ret`
         ]
 
     },
+
+hole: {
+
+        number: "004",
+        title: "HOLE",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/bridge.png",
+
+        audio: "",
+
+        description: [
+			`Ti trovi davanti a un varco angusto, incastonato tra le strutture ciclopiche della Città. I muri attorno a te sono un mosaico di metallo corroso, cavi fossilizzati e polimeri fusi, come se il tempo avesse stratificato ere tecnologiche una sopra l’altra senza alcuna logica. Il buio oltre l'apertura è assoluto, inghiotte ogni riflesso dei neon sfarfallanti alle tue spalle. Il passaggio è stretto, troppo stretto. Non sembra fatto per esseri umani. Forse un tempo serviva ad autoreiv di manutenzione, forse è solo un difetto nella geometria senza senso di questo luogo. Il soffitto si abbassa progressivamente, costringendoti prima ad abbassarti sulle ginocchia, poi a strisciare. Il pavimento sotto di te è freddo, coperto da uno strato di polvere secca e frammenti di Megaplast. Mentre avanzi, senti il suono distante di qualcosa, alle tue spalle, un ronzio appena percettibile, il respiro elettrico della Città stessa. Oppure no. Potrebbe essere qualcos'altro. Una Safeguard, una Creature di Silicio, un Gelworm, non hai tempo. Devi fare in fretta, trovare un modo per superare il passaggio. Forse questa vecchia Mem può aiutarti:
+
+func:
+movzx edx,BYTE PTR [rdi]
+mov rax,rdi
+mov rcx,rdi
+test dl,dl
+je 29
+nop DWORD PTR [rax]
+lea esi,[rdx-0x41]
+cmp sil,0x19
+ja 1e
+add edx,0x20
+mov BYTE PTR [rcx],dl
+add rcx,0x1
+movzx edx,BYTE PTR [rcx]
+test dl,dl
+jne 10
+repz ret `
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BE LITTLE",
+                x: 35,
+	        y: 80
+            },
+	    {
+                id: "death_e",
+                label: "BE BIG",
+                x: 70,
+	        y: 80
+            }
+
+        ]
+
+    },
+
 
     /* --------------------------------------
        ROOM 04
