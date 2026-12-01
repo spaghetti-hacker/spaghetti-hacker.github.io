@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Content-Security-Policy"
-content="default-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self';">
+content="default-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com;">
 
 <title>ENTER MY WORLD</title>
 <link rel="icon" type="image/png" href="logo_emw.png">
@@ -154,6 +154,53 @@ button{
 .status{
     color:var(--green);
     opacity:.6;
+}
+
+/* =====================================
+   PLAYER YOUTUBE
+===================================== */
+
+/* schermi stretti: sotto il banner, dentro il container */
+.yt-box{
+    width:100%;
+    max-width:356px;
+    margin:10px auto;
+    border:1px dashed var(--green);
+    background:var(--deep);
+    transition:opacity .5s ease;
+}
+
+.yt-box.fading{
+    opacity:0;
+    pointer-events:none;
+}
+
+.yt-title{
+    padding:2px 6px;
+    font-size:.75em;
+    border-bottom:1px solid var(--line);
+}
+
+/* YouTube richiede un player di almeno 200x200 pixel */
+.yt-box iframe{
+    display:block;
+    width:100%;
+    height:200px;
+    border:0;
+}
+
+/* schermi larghi: in alto a sinistra, fuori dal container */
+@media(min-width:1580px){
+
+    .yt-box{
+        position:fixed;
+        top:12px;
+        left:12px;
+        width:250px;
+        margin:0;
+        z-index:10;
+    }
+
 }
 
 /* =====================================
@@ -428,6 +475,13 @@ button{
         <img src="images/banner_emw.png" alt="ENTER MY WORLD">
     </header>
 
+    <!-- PLAYER YOUTUBE -->
+
+    <aside class="yt-box" id="yt-box" hidden>
+        <div class="yt-title">SOUNDTRACK</div>
+        <div id="yt-player"></div>
+    </aside>
+
     <main id="room">
 
         <div class="room-header">
@@ -510,6 +564,9 @@ button{
 
    Se x/y mancano, la porta appare
    soltanto nell'elenco dei passaggi.
+
+   youtube = link (o ID) del video della stanza.
+   Se è vuoto, il player resta nascosto.
 ========================================== */
 
 
@@ -528,6 +585,8 @@ const rooms = {
         image: "images/enter.png",
 
         audio: "audio/every.mp3",
+
+        youtube: "PNhQakLdI9o",
 
         audioLink: {
             url: "https://bzakirasantjago.blogspot.com/2025/01/reverse-engineer-bz-akira-santjago.html",
@@ -580,6 +639,8 @@ pop rbp`
         image: "images/corridor_a.png",
 
         audio: "",
+
+        youtube: "PNhQakLdI9o",
 
         description: [
 `;superi l'ingresso, entri in un tunnel e lo percorri per circa 16 metri; all'improvviso avverti alle spalle alcuni rumori; sono rumori di movimenti veloci, rumori metallici. qualcosa si sta muovendo vicino all'ingresso della struttura, dal quale sei entrato;
@@ -643,6 +704,8 @@ mov qword [var_18h], rdx`
 
         audio: "",
 
+        youtube: "",
+
         description: [
 			";hai scelto di essere uno, ma puoi essere solo uno zero. Davanti a te una fredda parete di metallo. Nessuna porta, nessun passaggio. Il simbolo inciso sulla superficie sembra quasi deriderti. Hai seguito la strada sbagliata, forse hai interpretato male qualcosa, forse hai semplicemente dimenticato chi sei.  Non c'è nulla da fare qui. Dovrai tornare indietro."
         ],
@@ -669,6 +732,8 @@ mov qword [var_18h], rdx`
         image: "images/death3.png",
 
         audio: "",
+
+        youtube: "",
 
         description: [
 			";hai provato a tornare al Gate principale ma la Safeguard ti ha ucciso appena hai attraversato il portone del tunnel."
@@ -697,6 +762,8 @@ mov qword [var_18h], rdx`
 
         audio: "",
 
+        youtube: "",
+
         description: [
 			";non hai chiuso la porta del tunnel, la Safeguard è riuscita ad entrare, ti ha raggiunto e ti ha fatto a pazzi."
         ],
@@ -723,6 +790,8 @@ mov qword [var_18h], rdx`
         image: "images/death3.png",
 
         audio: "",
+
+        youtube: "",
 
         description: [
 			";precipiti nel vuoto, attraversando centinaia di livelli, fino a sfrascellarti contro una parete di Megaplast."
@@ -751,6 +820,8 @@ mov qword [var_18h], rdx`
         image: "images/bridge.png",
 
         audio: "",
+
+        youtube: "",
 
         description: [
 			`L'ambiente che ti circonda è vasto: un'enorme e intricata rete di strutture architettoniche ciclopiche, corridoi infiniti e spazi vuoti che sembrano estendersi all'infinito. La luce è fioca e proviene da fonti artificiali intermittenti; crea ombre minacciose che sembrano danzare sulle superfici metalliche e sui pavimenti impolverati.
@@ -824,6 +895,8 @@ hole: {
 
         audio: "",
 
+        youtube: "",
+
         description: [
 			`Ti trovi davanti a un varco angusto, incastonato tra le strutture ciclopiche della Città. I muri attorno a te sono un mosaico di metallo corroso, cavi fossilizzati e polimeri fusi, come se il tempo avesse stratificato ere tecnologiche una sopra l’altra senza alcuna logica. Il buio oltre l'apertura è assoluto, inghiotte ogni riflesso dei neon sfarfallanti alle tue spalle. Il passaggio è stretto, troppo stretto. Non sembra fatto per esseri umani. Forse un tempo serviva ad autoreiv di manutenzione, forse è solo un difetto nella geometria senza senso di questo luogo. Il soffitto si abbassa progressivamente, costringendoti prima ad abbassarti sulle ginocchia, poi a strisciare. Il pavimento sotto di te è freddo, coperto da uno strato di polvere secca e frammenti di Megaplast. Mentre avanzi, senti il suono distante di qualcosa, alle tue spalle, un ronzio appena percettibile, il respiro elettrico della Città stessa. Oppure no. Potrebbe essere qualcos'altro. Una Safeguard, una Creature di Silicio, un Gelworm, non hai tempo. Devi fare in fretta, trovare un modo per superare il passaggio. Forse questa vecchia Mem può aiutarti:
 
@@ -886,6 +959,8 @@ repz ret `
 
         audio: "",
 
+        youtube: "",
+
         description: [
             "Un vecchio studio di registrazione.",
             "Mixer analogici, registratori a nastro e apparecchiature elettroniche occupano quasi tutta la stanza.",
@@ -923,6 +998,8 @@ repz ret `
         image: "",
 
         audio: "",
+
+        youtube: "",
 
         description: [
             "Un laboratorio informatico.",
@@ -962,6 +1039,8 @@ repz ret `
 
         audio: "",
 
+        youtube: "",
+
         description: [
             "La porta si chiude alle tue spalle.",
             "Non sembra esserci un'altra uscita.",
@@ -995,6 +1074,8 @@ repz ret `
 
         audio: "",
 
+        youtube: "",
+
         description: [
             "Un archivio pieno di vecchi documenti digitali.",
             "File corrotti, fotografie, registrazioni e frammenti di codice.",
@@ -1027,6 +1108,54 @@ let fadeTimer = null;
 let transitionId = 0;
 
 
+/* accetta un link YouTube oppure il solo ID (11 caratteri) */
+
+function youtubeId(value) {
+
+    const match = (value || "").trim().match(
+        /(?:^|youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})(?:$|[?&#\/])/
+    );
+
+    return match ? match[1] : "";
+
+}
+
+
+function renderPlayer(room) {
+
+    const box = document.getElementById("yt-box");
+    const holder = document.getElementById("yt-player");
+    const id = youtubeId(room.youtube);
+
+    // stesso video della stanza precedente: continua a suonare
+    if (holder.dataset.video !== id) {
+
+        holder.dataset.video = id;
+        holder.replaceChildren();
+
+        if (id) {
+
+            // un iframe nuovo ogni volta: cambiare src a quello vecchio
+            // "sporcherebbe" la cronologia del browser
+            const frame = document.createElement("iframe");
+
+            frame.title = "YouTube player";
+            frame.allow = "encrypted-media; picture-in-picture";
+            frame.allowFullscreen = true;
+            frame.referrerPolicy = "strict-origin-when-cross-origin";
+            frame.src = "https://www.youtube-nocookie.com/embed/" + id;
+
+            holder.appendChild(frame);
+
+        }
+
+    }
+
+    box.hidden = !id;
+
+}
+
+
 function enterRoom(id, addHistory = true) {
 
     if (!rooms[id]) return;
@@ -1051,6 +1180,15 @@ function enterRoom(id, addHistory = true) {
 
     clearTimeout(fadeTimer);
     main.classList.add("fading");
+
+    // il player sfuma solo se nella nuova stanza cambia video
+    const box = document.getElementById("yt-box");
+
+    if (youtubeId(rooms[id].youtube) !==
+        document.getElementById("yt-player").dataset.video) {
+        box.classList.add("fading");
+    }
+
     document.getElementById("room-audio").pause();
 
     fadeTimer = setTimeout(function() {
@@ -1072,6 +1210,7 @@ function enterRoom(id, addHistory = true) {
 
             if (current === transitionId) {
                 main.classList.remove("fading");
+                box.classList.remove("fading");
             }
 
         });
@@ -1198,6 +1337,11 @@ function renderRoom(id) {
     }
 
 
+    // PLAYER YOUTUBE
+
+    renderPlayer(room);
+
+
     // AUDIO LINK
 
     const audioLink =
@@ -1253,6 +1397,8 @@ window.addEventListener("popstate", function() {
 /* ==========================================
    INITIALIZATION
 ========================================== */
+
+document.getElementById("yt-player").dataset.video = "";
 
 const initialRoom = location.hash.substring(1);
 

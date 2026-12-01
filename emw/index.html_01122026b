@@ -1,0 +1,1303 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy"
+content="default-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self';">
+
+<title>ENTER MY WORLD</title>
+<link rel="icon" type="image/png" href="logo_emw.png">
+
+<style>
+
+/* =====================================
+   FONT (come index_new.html)
+===================================== */
+
+@font-face{
+    font-family:tredue;
+    src:url("ShareTechMono-Regular.ttf") format("truetype");
+}
+
+@font-face{
+    font-family:jbmono;
+    src:url("JetBrainsMonoNL-Medium.ttf") format("truetype");
+    font-style:normal;
+    font-weight:normal;
+}
+
+/* =====================================
+   BASE
+===================================== */
+
+*{
+    margin:0;padding:0;box-sizing:border-box;
+    font-family: tredue, monospace, jbmono,"DejaVu Sans Mono","Liberation Mono",Consolas,Menlo,monospace !important;
+    font-style:normal !important;
+    font-synthesis:none;
+}
+
+:root{
+    --green:#65E903;   /* verdino del vecchio sito */
+    --cyan:#00ffff;    /* azzurrino link / hover */
+    --sel:#0a3a2a;     /* sfondo selezione */
+    --deep:#001c1c;    /* sfondo barre */
+    --line:#1a3a1a;    /* bordi */
+}
+
+html{
+    overflow-y:scroll;
+    background:#0c0d10;
+}
+
+body{
+    font-size:21px;
+    line-height:1.2;
+    color:var(--green);
+}
+
+a{
+    color:var(--cyan);
+    text-decoration:none;
+}
+
+a:hover{
+    background:var(--sel);
+    color:var(--cyan);
+}
+
+button{
+    font:inherit;
+    cursor:pointer;
+}
+
+[hidden]{
+    display:none !important;
+}
+
+::selection{
+    background:var(--sel);
+    color:var(--cyan);
+}
+
+/* =====================================
+   LAYOUT
+===================================== */
+
+.wrapper{
+    max-width:1024px;
+    margin:0 auto;
+    min-height:100vh;
+    border-left:1px solid var(--line);
+    border-right:1px solid var(--line);
+}
+
+.screen{
+    background:var(--deep);
+    min-height:100vh;
+}
+
+/* =====================================
+   FADE TRA I LOG
+===================================== */
+
+#room{
+    transition:opacity .5s ease;
+}
+
+#room.fading{
+    opacity:0;
+    pointer-events:none;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header{
+    line-height:0;
+    border-bottom:1px solid var(--line);
+}
+
+.header img,
+.footer-banner img{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+.footer-banner{
+    line-height:0;
+    border-bottom:1px solid var(--line);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    color:var(--green);
+}
+
+.logo img{
+    height:1.6em;
+    width:auto;
+    display:block;
+}
+
+.subtitle{
+    color:var(--cyan);
+}
+
+.status{
+    color:var(--green);
+    opacity:.6;
+}
+
+/* =====================================
+   ROOM HEADER (come le barre .bar)
+===================================== */
+
+.room-header{
+    padding:6px 10px;
+    border-bottom:1px solid var(--line);
+}
+
+.room-id{
+    color:var(--green);
+    opacity:.6;
+}
+
+.room-title{
+    color:var(--cyan);
+    font-size:1em;
+    font-weight:normal;
+}
+
+.room-subtitle{
+    color:var(--green);
+}
+
+/* =====================================
+   VISUAL AREA
+===================================== */
+
+.visual{
+    position:relative;
+    width:100%;
+    border-bottom:1px solid var(--line);
+    background:var(--deep);
+    overflow:hidden;
+}
+
+.visual img{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+.visual-placeholder{
+    min-height:280px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--green);
+    opacity:.6;
+    text-align:center;
+    padding:20px;
+}
+
+/* =====================================
+   CLICKABLE DOORS (come il popup #tip)
+===================================== */
+
+.hotspot{
+    position:absolute;
+    transform:translate(-50%, -50%);
+    color:var(--green);
+    background:var(--deep);
+    border:1px dashed var(--green);
+    padding:2px 4px;
+    white-space:nowrap;
+    z-index:2;
+}
+
+.hotspot:hover{
+    background:var(--sel);
+    color:var(--cyan);
+}
+
+/* =====================================
+   NARRATIVE (come #article)
+===================================== */
+
+.description{
+    background:#fff;
+    color:#000;
+    padding:18px 14px;
+    line-height:1.35;
+    overflow-wrap:anywhere;
+}
+
+.description p{
+    white-space:pre-line;
+}
+
+.description ::selection{
+    background:var(--green);
+    color:#000;
+}
+
+.separator{
+    border-top:1px solid var(--line);
+}
+
+/* =====================================
+   AUDIO
+===================================== */
+
+.audio-area{
+    padding:0px 0px;
+    border-bottom:1px solid var(--line);
+}
+
+.audio-area audio{
+    display:block;
+    width:100%;
+    max-width:450px;
+    height:35px;
+    accent-color:var(--green);
+    padding: 0px 10px;
+    margin-top: 10px;
+    margin-bottom: -3px;
+}
+
+.audio-label{
+    color:var(--green);
+    opacity:.6;
+    margin-bottom:6px;
+}
+
+.audio-link{
+    margin-top:0px;
+    padding: 6px 10px;
+}
+
+/* =====================================
+   EXITS (come la lista articoli)
+===================================== */
+
+/* riga vuota prima dei passaggi, con o senza audio */
+#room > section:last-child{
+    margin-top:1.2em;
+    border-top:1px solid var(--line);
+}
+
+.exits-title{
+    padding:6px 10px;
+    background:var(--deep);
+    color:var(--green);
+}
+
+.exits a{
+    display:block;
+    padding:2px 10px;
+    background:var(--deep);
+    color:var(--green);
+    border-bottom:1px solid var(--line);
+}
+
+.exits a:nth-child(even){
+    background:#012626;
+}
+
+.exits a:hover{
+    background:var(--sel);
+    color:var(--cyan);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer{
+    padding:6px 10px;
+    color:var(--green);
+    opacity:.6;
+}
+
+.cursor{
+    display:inline-block;
+    width:.55em;
+    height:1em;
+    background:var(--green);
+    vertical-align:text-bottom;
+    animation:blink 1s step-end infinite;
+}
+
+@keyframes blink{
+    50%{ opacity:0; }
+}
+
+/* =====================================
+   INTRO SCREEN
+===================================== */
+
+#intro{
+    position:fixed;
+    inset:0;
+    z-index:100;
+    background:#0c0d10;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+    cursor:pointer;
+}
+
+/* fade: prima sparisce la scritta, poi compare il gate */
+
+.intro-box{
+    transition:opacity .5s ease;
+}
+
+#intro.fading .intro-box{
+    opacity:0;
+}
+
+#intro.reveal{
+    opacity:0;
+    transition:opacity .5s ease;
+}
+
+.intro-logo{
+    color:var(--green);
+    font-size:1.6em;
+}
+
+.intro-line{
+    color:var(--cyan);
+    margin-top:8px;
+}
+
+.intro-press{
+    color:var(--green);
+    margin-top:40px;
+    animation:blink 1s step-end infinite;
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media(max-width:640px){
+
+    body{font-size:17px;}
+
+    .description{padding:12px 8px;}
+
+    .visual-placeholder{min-height:190px;}
+
+    .hotspot{
+        font-size:.8em;
+        padding:0 2px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+    <div class="intro-box">
+        <div class="intro-logo">ENTER MY WORLD</div>
+        <div class="intro-press">[PRESS ANY KEY]</div>
+    </div>
+</div>
+
+<div class="wrapper">
+
+<div class="screen">
+
+    <header class="header">
+        <img src="images/banner_emw.png" alt="ENTER MY WORLD">
+    </header>
+
+    <main id="room">
+
+        <div class="room-header">
+
+            <div class="room-id" id="room-id"></div>
+
+            <h1 class="room-title" id="room-title"></h1>
+
+            <div class="room-subtitle" id="room-subtitle"></div>
+
+        </div>
+
+
+        <!-- VISUAL ENVIRONMENT -->
+
+        <div class="visual" id="visual">
+
+            <div class="visual-placeholder" id="placeholder">
+                [ VISUAL ENVIRONMENT NOT AVAILABLE ]
+            </div>
+
+            <img id="room-image" src="" alt="" hidden>
+
+            <div id="hotspots"></div>
+
+        </div>
+
+
+        <!-- NARRATIVE -->
+
+        <section class="description" id="description">
+        </section>
+
+
+        <div class="separator">
+        </div>
+
+
+        <!-- AUDIO -->
+
+        <section class="audio-area" id="audio-area" hidden>
+
+            <div class="exits-title">
+                AUDIO TRANSMISSION
+            </div>
+            <div class="separator">
+            </div>
+
+            <audio id="room-audio" controls preload="none">
+            </audio>
+
+            <div class="audio-link" id="audio-link" hidden></div>
+
+        </section>
+
+
+        <!-- AVAILABLE EXITS -->
+
+    </main>
+
+    <!-- BANNER FINALE -->
+
+    <div class="footer-banner">
+        <img src="images/banner_emw.png"" alt="ENTER MY WORLD">
+    </div>
+
+</div>
+</div>
+
+
+<script>
+
+/* ==========================================
+   LABYRINTH DATABASE
+
+   Ogni stanza dichiara le proprie uscite.
+
+   x/y = posizione della porta sull'immagine
+   (percentuale da 0 a 100).
+
+   Se x/y mancano, la porta appare
+   soltanto nell'elenco dei passaggi.
+========================================== */
+
+
+const rooms = {
+
+    /* --------------------------------------
+       ROOM 000
+    -------------------------------------- */
+
+    gate: {
+
+        number: "000",
+        title: "BE ZERO",
+        subtitle: "THE BEGINNING OF SOMETHING UNKNOWN",
+
+        image: "images/enter.png",
+
+        audio: "audio/every.mp3",
+
+        audioLink: {
+            url: "https://bzakirasantjago.blogspot.com/2025/01/reverse-engineer-bz-akira-santjago.html",
+            label: "REVERSE ENGINEER - BZ AKIRA SANTJAGO"
+        },
+
+description: [
+    `;arrivi, dopo un lungo vagare, davanti a un grande portone di ingresso; il portone ti permette di accedere a un grosso edificio; è chiuso e sulla sua superfice, sotto una sorta di simbolo c'è uno strano codice; riesci a decifrarlo, a capire cosa quel codice possa significare? è la prima volta che leggi e forse comprendi qualcosa dopo giorni e giorni trascorsi a vagare senza meta all'interno del labirinto di metallo; non che la cosa ti sia di conforto in qualche modo; un piccolo legame, forse, con quella che è stata la tua vita passata, una flebile speranza; ci sono dei pulsanti vicino al portone di ingresso; se non riuscirai ad aprirlo dovrai ritornare sui tuoi passi:
+
+xor eax,eax
+lea rbx,[0]
+loop $
+mov rdx,0
+and esi,0
+sub edi,edi
+push 0
+pop rbp`
+],
+        exits: [
+
+            {
+                id: "corridor_a",
+                label: "ZERO",
+                x: 32,
+                y: 65
+            },
+
+            {
+                id: "death_a",
+                label: "ONE",
+                x: 70,
+                y: 65
+            }
+
+        ]
+
+    },
+
+
+    /* --------------------------------------
+       ROOM 001
+    -------------------------------------- */
+
+    corridor_a: {
+
+        number: "001",
+        title: "BUG",
+        subtitle: "A LONG AND NARROW PASSAGE",
+
+        image: "images/corridor_a.png",
+
+        audio: "",
+
+        description: [
+`;superi l'ingresso, entri in un tunnel e lo percorri per circa 16 metri; all'improvviso avverti alle spalle alcuni rumori; sono rumori di movimenti veloci, rumori metallici. qualcosa si sta muovendo vicino all'ingresso della struttura, dal quale sei entrato;
+
+la vedi.. una strana creatura che si muove come un insetto, arrampicandosi lungo il perimetro dell'ingresso del corridoio; per qualche motivo a te ignoto, sembra non poterlo attraversare; indossa un'armatura bianca integrale di metallo e una maschera, inespressiva e serafica, di qualche strano metallo o forse di porcellana; cosa copre? un viso mostruoso? ingranaggi robot? di cosa si tratta? perché non riesce ad entrare?
+
+Mentre osservi la scena, un pensiero ti attraversa la mente: hai lasciato aperta una porta importante, un ingresso non chiuso correttamente.
+
+int main(void)
+{
+char a[16];
+strncpy(a,"0123456789abcdef",sizeof(a));
+return 0;
+}
+
+movabs rax, 0x3736353433323130
+movabs rdx, 0x6665646362613938
+mov qword [var_20h], rax
+mov qword [var_18h], rdx`
+        ],
+
+        exits: [
+
+            {
+                id: "death_b",
+                label: "BACK TO THE GATE",
+                x: 35,
+	        y: 80
+            },
+	    {
+                id: "death_c",
+                label: "GO TO THE BRIDGE",
+                x: 50,
+	        y: 90
+            },
+
+            {
+                id: "bridge",
+                label: "CLOSE THE DOOR",
+	        x: 70,
+	        y: 80
+	    
+            }
+
+        ]
+
+    },
+
+
+    /* --------------------------------------
+       ROOM 03
+    -------------------------------------- */
+
+    death_a: {
+
+        number: "/dev/null",
+        title: "RIGHT CORRIDOR IS NOT RIGHT",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/death3.png",
+
+        audio: "",
+
+        description: [
+			";hai scelto di essere uno, ma puoi essere solo uno zero. Davanti a te una fredda parete di metallo. Nessuna porta, nessun passaggio. Il simbolo inciso sulla superficie sembra quasi deriderti. Hai seguito la strada sbagliata, forse hai interpretato male qualcosa, forse hai semplicemente dimenticato chi sei.  Non c'è nulla da fare qui. Dovrai tornare indietro."
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                x : 50,
+                y : 85 
+            }
+
+        ]
+
+    },
+
+    death_b: {
+
+        number: "/dev/null",
+        title: "THE SAFEGUARD KILL YOU",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/death3.png",
+
+        audio: "",
+
+        description: [
+			";hai provato a tornare al Gate principale ma la Safeguard ti ha ucciso appena hai attraversato il portone del tunnel."
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                x : 50,
+                y : 85
+            }
+
+        ]
+
+    },
+ 
+    death_c: {
+
+        number: "/dev/null",
+        title: "THE SAFEGUARD KILL YOU",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/death3.png",
+
+        audio: "",
+
+        description: [
+			";non hai chiuso la porta del tunnel, la Safeguard è riuscita ad entrare, ti ha raggiunto e ti ha fatto a pazzi."
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                x : 50,
+                y : 85
+            }
+
+        ]
+
+    },
+
+    death_d: {
+
+        number: "/dev/null",
+        title: "FALL IN TO THE VOID",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/death3.png",
+
+        audio: "",
+
+        description: [
+			";precipiti nel vuoto, attraversando centinaia di livelli, fino a sfrascellarti contro una parete di Megaplast."
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BACK TO THE GATE",
+                x : 50,
+                y : 85
+            }
+
+        ]
+
+    },
+
+
+    bridge: {
+
+        number: "003",
+        title: "THE FIRST BRIDGE",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/bridge.png",
+
+        audio: "",
+
+        description: [
+			`L'ambiente che ti circonda è vasto: un'enorme e intricata rete di strutture architettoniche ciclopiche, corridoi infiniti e spazi vuoti che sembrano estendersi all'infinito. La luce è fioca e proviene da fonti artificiali intermittenti; crea ombre minacciose che sembrano danzare sulle superfici metalliche e sui pavimenti impolverati.
+
+Mentre avanzi, il tuo percorso viene improvvisamente interrotto da un vasto burrone. Il ponte di megaplast che stai attraversando è danneggiato. Entrambe le sponde continuano ad esistere. Il baratro si apre sotto di te, per circa 10 metri, come una bocca affamata, e guardando oltre il bordo, non riesci a vedere il fondo. Le pareti del burrone sono lisce e ripide, impossibili da scalare a mani nude. Tuttavia, il tuo respiro si fa più calmo mentre ti ricordi della tua abilità speciale: un algoritmo che risiede nella tua memoria, capace di alterare la realtà stessa.
+
+Ma c'è un problema: non riesci a ricordare come funziona l'algoritmo. La conoscenza è lì, nascosta nei recessi della tua mente e sembra sfuggirti ogni volta che provi a concentrarti. Cerchi di decifrare i frammenti di codice che potrebbero sbloccare l'enorme potere che risiede nel tuo mondo interiore:
+
+SECTION .data
+my_code:
+db 'The first bridge you must build is the bridge that leads to yourself', 0
+my_bridge:
+db 'xxxxxxxxxx__________', 0
+SECTION .text
+GLOBAL _start
+_start:
+nop
+push byte 'x'
+push dword my_bridge
+call func
+add esp, 8
+mov ebx,0
+mov eax,1
+int 080h
+
+func:
+push ebp
+mov ebp, esp
+mov edi, [ebp+8]
+mov edx, edi
+xor eax, eax
+or ecx, 0xFFFFFFFF
+repne scasb
+add ecx, 2
+neg ecx
+mov al, [ebp+0Ch]
+mov edi, edx
+rep stosb
+mov eax, edx
+mov esp, ebp
+pop ebp
+ret`
+        ],
+
+        exits: [
+
+            {
+                id: "hole",
+                label: "REBUILD THE BRIDGE",
+                x: 35,
+	        y: 80
+            },
+	    {
+                id: "death_d",
+                label: "JUMP INTO THE VOID",
+                x: 70,
+	        y: 80
+            }
+
+        ]
+
+    },
+
+hole: {
+
+        number: "004",
+        title: "HOLE",
+        subtitle: "UNKNOWN TERRITORY",
+
+        image: "images/hole.png",
+
+        audio: "",
+
+        description: [
+			`Ti trovi davanti a un varco angusto, incastonato tra le strutture ciclopiche della Città. I muri attorno a te sono un mosaico di metallo corroso, cavi fossilizzati e polimeri fusi, come se il tempo avesse stratificato ere tecnologiche una sopra l’altra senza alcuna logica. Il buio oltre l'apertura è assoluto, inghiotte ogni riflesso dei neon sfarfallanti alle tue spalle. Il passaggio è stretto, troppo stretto. Non sembra fatto per esseri umani. Forse un tempo serviva ad autoreiv di manutenzione, forse è solo un difetto nella geometria senza senso di questo luogo. Il soffitto si abbassa progressivamente, costringendoti prima ad abbassarti sulle ginocchia, poi a strisciare. Il pavimento sotto di te è freddo, coperto da uno strato di polvere secca e frammenti di Megaplast. Mentre avanzi, senti il suono distante di qualcosa, alle tue spalle, un ronzio appena percettibile, il respiro elettrico della Città stessa. Oppure no. Potrebbe essere qualcos'altro. Una Safeguard, una Creature di Silicio, un Gelworm, non hai tempo. Devi fare in fretta, trovare un modo per superare il passaggio. Forse questa vecchia Mem può aiutarti:
+
+func:
+movzx edx,BYTE PTR [rdi]
+mov rax,rdi
+mov rcx,rdi
+test dl,dl
+je 29
+nop DWORD PTR [rax]
+lea esi,[rdx-0x41]
+cmp sil,0x19
+ja 1e
+add edx,0x20
+mov BYTE PTR [rcx],dl
+add rcx,0x1
+movzx edx,BYTE PTR [rcx]
+test dl,dl
+jne 10
+repz ret `
+        ],
+
+        exits: [
+
+            {
+                id: "gate",
+                label: "BE LITTLE",
+                x: 35,
+	        y: 80
+            },
+	    {
+                id: "bridge",
+                label: "BACK TO THE BRIDGE",
+                x: 50,
+	        y: 90
+            },
+	    {
+                id: "death_e",
+                label: "BE BIG",
+                x: 70,
+	        y: 80
+            }
+
+        ]
+
+    },
+
+
+    /* --------------------------------------
+       ROOM 04
+    -------------------------------------- */
+
+    sound: {
+
+        number: "04",
+        title: "SOUND ROOM",
+        subtitle: "FREQUENCIES FROM ANOTHER PLACE",
+
+        image: "",
+
+        audio: "",
+
+        description: [
+            "Un vecchio studio di registrazione.",
+            "Mixer analogici, registratori a nastro e apparecchiature elettroniche occupano quasi tutta la stanza.",
+            "Qualcuno ha lasciato una traccia audio in riproduzione."
+        ],
+
+        exits: [
+
+            {
+                id: "corridor_a",
+                label: "BACK TO THE CORRIDOR",
+                back: true
+            },
+
+            {
+                id: "deadend",
+                label: "OPEN THE LAST DOOR"
+            }
+
+        ]
+
+    },
+
+
+    /* --------------------------------------
+       ROOM 05
+    -------------------------------------- */
+
+    lab: {
+
+        number: "05",
+        title: "HACKING LAB",
+        subtitle: "REVERSE ENGINEERING FACILITY",
+
+        image: "",
+
+        audio: "",
+
+        description: [
+            "Un laboratorio informatico.",
+            "Terminali, circuiti, binari ELF e frammenti di codice sono sparsi ovunque.",
+            "Un computer sembra essere ancora funzionante."
+        ],
+
+        exits: [
+
+            {
+                id: "corridor_b",
+                label: "BACK TO THE CORRIDOR",
+                back: true
+            },
+
+            {
+                id: "archive",
+                label: "ENTER THE DIGITAL ARCHIVE"
+            }
+
+        ]
+
+    },
+
+
+    /* --------------------------------------
+       ROOM 06
+    -------------------------------------- */
+
+    deadend: {
+
+        number: "06",
+        title: "DEAD END",
+        subtitle: "NO FURTHER ACCESS",
+
+        image: "",
+
+        audio: "",
+
+        description: [
+            "La porta si chiude alle tue spalle.",
+            "Non sembra esserci un'altra uscita.",
+            "Per tornare indietro dovrai ripercorrere la strada."
+        ],
+
+        exits: [
+
+            {
+                id: "sound",
+                label: "RETURN TO SOUND ROOM",
+                back: true
+            }
+
+        ]
+
+    },
+
+
+    /* --------------------------------------
+       ROOM 07
+    -------------------------------------- */
+
+    archive: {
+
+        number: "07",
+        title: "DIGITAL ARCHIVE",
+        subtitle: "FRAGMENTS OF A LOST SYSTEM",
+
+        image: "",
+
+        audio: "",
+
+        description: [
+            "Un archivio pieno di vecchi documenti digitali.",
+            "File corrotti, fotografie, registrazioni e frammenti di codice.",
+            "Sembra che qualcuno abbia cercato di nascondere qualcosa."
+        ],
+
+        exits: [
+
+            {
+                id: "lab",
+                label: "BACK TO HACKING LAB",
+                back: true
+            }
+
+        ]
+
+    }
+
+};
+
+
+/* ==========================================
+   NAVIGATION ENGINE
+========================================== */
+
+
+const FADE_MS = 500;   /* stessa durata della transition CSS di #room */
+
+let fadeTimer = null;
+let transitionId = 0;
+
+
+function enterRoom(id, addHistory = true) {
+
+    if (!rooms[id]) return;
+
+    // URL / HISTORY
+
+    if (addHistory) {
+
+        history.pushState(
+            { room: id },
+            "",
+            "#" + id
+        );
+
+    }
+
+
+    // FADE OUT -> CAMBIO STANZA -> FADE IN
+
+    const main = document.getElementById("room");
+    const current = ++transitionId;   // vince sempre l'ultima richiesta
+
+    clearTimeout(fadeTimer);
+    main.classList.add("fading");
+    document.getElementById("room-audio").pause();
+
+    fadeTimer = setTimeout(function() {
+
+        renderRoom(id);
+
+        // aspetta la nuova immagine (al massimo 1,5 secondi)
+        const img = document.getElementById("room-image");
+
+        const ready = img.getAttribute("src")
+            ? img.decode().catch(function() {})
+            : Promise.resolve();
+
+        const limit = new Promise(function(resolve) {
+            setTimeout(resolve, 1500);
+        });
+
+        Promise.race([ready, limit]).then(function() {
+
+            if (current === transitionId) {
+                main.classList.remove("fading");
+            }
+
+        });
+
+    }, FADE_MS);
+
+}
+
+
+function renderRoom(id) {
+
+    const room = rooms[id];
+
+
+    // ROOM HEADER
+
+    document.getElementById("room-id").textContent =
+        "LOG." + room.number;
+
+    document.getElementById("room-title").textContent =
+        room.title;
+
+    document.getElementById("room-subtitle").textContent =
+        room.subtitle || "";
+
+
+    // ROOM IMAGE
+
+    const img = document.getElementById("room-image");
+
+    const placeholder =
+        document.getElementById("placeholder");
+
+    const hotspots =
+        document.getElementById("hotspots");
+
+    hotspots.replaceChildren();
+
+    if (room.image) {
+
+        img.src = room.image;
+        img.alt = room.title;
+        img.hidden = false;
+
+        placeholder.hidden = true;
+
+        // CREATE CLICKABLE DOORS
+
+        room.exits.forEach(exit => {
+
+            if (exit.x === undefined || exit.y === undefined) {
+                return;
+            }
+
+            const door = document.createElement("a");
+
+            door.href = "#" + exit.id;
+            door.className = "hotspot";
+            door.textContent = "[" + exit.label + "]";
+
+            door.style.left = exit.x + "%";
+            door.style.top = exit.y + "%";
+
+            door.addEventListener("click", function(e) {
+
+                e.preventDefault();
+                enterRoom(exit.id);
+
+            });
+
+            hotspots.appendChild(door);
+
+        });
+
+    } else {
+
+        img.hidden = true;
+        img.removeAttribute("src");
+
+        placeholder.hidden = false;
+
+    }
+
+
+    // NARRATIVE
+
+    const description =
+        document.getElementById("description");
+
+    description.replaceChildren();
+
+    room.description.forEach(paragraph => {
+
+        const p = document.createElement("p");
+
+        p.textContent = paragraph;
+
+        description.appendChild(p);
+
+    });
+
+
+    // AUDIO
+
+    const audioArea =
+        document.getElementById("audio-area");
+
+    const audio =
+        document.getElementById("room-audio");
+
+    audio.pause();
+    audio.removeAttribute("src");
+    audio.load();
+
+    if (room.audio) {
+
+        audio.src = room.audio;
+        audioArea.hidden = false;
+
+    } else {
+
+        audioArea.hidden = true;
+
+    }
+
+
+    // AUDIO LINK
+
+    const audioLink =
+        document.getElementById("audio-link");
+
+    audioLink.replaceChildren();
+
+    if (room.audio && room.audioLink) {
+
+        const a = document.createElement("a");
+
+        a.href = room.audioLink.url;
+        a.textContent = "[" + room.audioLink.label + "]";
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+
+        audioLink.appendChild(a);
+        audioLink.hidden = false;
+
+    } else {
+
+        audioLink.hidden = true;
+
+    }
+
+        // PAGE TITLE
+
+    document.title =
+        room.title + " :: HCF";
+
+    // SCROLL TOP
+
+    window.scrollTo(0, 0);
+
+}
+
+
+/* ==========================================
+   BROWSER BACK / FORWARD
+========================================== */
+
+window.addEventListener("popstate", function() {
+
+    const id = location.hash.substring(1);
+
+    if (rooms[id]) {
+        enterRoom(id, false);
+    }
+
+});
+
+
+/* ==========================================
+   INITIALIZATION
+========================================== */
+
+const initialRoom = location.hash.substring(1);
+
+renderRoom(
+    rooms[initialRoom] ? initialRoom : "gate"
+);
+
+/* ==========================================
+   INTRO SCREEN
+========================================== */
+
+const intro = document.getElementById("intro");
+
+function closeIntro() {
+
+    window.removeEventListener("keydown", closeIntro);
+    window.removeEventListener("pointerdown", closeIntro);
+
+    // FADE OUT della scritta
+    intro.classList.add("fading");
+
+    setTimeout(function() {
+
+        // FADE IN del gate
+        intro.classList.add("reveal");
+
+        setTimeout(function() {
+            intro.remove();
+        }, FADE_MS);
+
+    }, FADE_MS);
+
+    // l'utente ha interagito: ora l'audio può partire
+    const audio = document.getElementById("room-audio");
+
+    if (audio.getAttribute("src")) {
+        audio.play().catch(function() {});
+    }
+
+}
+
+window.addEventListener("keydown", closeIntro);
+window.addEventListener("pointerdown", closeIntro);
+
+</script>
+
+</body>
+</html>
