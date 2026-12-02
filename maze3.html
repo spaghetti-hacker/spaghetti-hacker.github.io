@@ -28,7 +28,7 @@ _Ingresso_e_Verifica_argc:
 
 8049009: 2e 2f                cs das
 804900b: 6c                   ins    BYTE PTR es:[edi],dx
-804900c: 65 76 65             gs jbe 8049074 <d1+0x9>
+804900c: 65 76 65             gs jbe 8049074 <code>&lt;d1+0x9&gt;</code>
 
 ;questi sono byte che fanno pensare a dati (una stringa) scambiati per codice: 2e 2f → ./, 6c 65 76 65 6c → level, etc.
 
@@ -53,7 +53,7 @@ section .SETUP_MEMORIA
 
 _Preparazione_mprotect:
 
-08049036 <fine>:
+08049036 <code>&lt;fine&gt;</code>:
  8049036:	58                   	pop    eax
  8049037:	b8 7d 00 00 00       	mov    eax,0x7d
  804903c:	bb 00 90 04 08       	mov    ebx,0x8049000
@@ -73,23 +73,23 @@ _Ciclo_XOR:
  804905b:	b9 38 00 00 00       	mov    ecx,0x38
  8049060:	ba 78 56 34 12       	mov    edx,0x12345678
 
-08049065 <l1>:
+08049065 <code>&lt;l1&gt;</code>:
  8049065:	ad                   	lods   eax,DWORD PTR ds:[esi]
  8049066:	31 d0                	xor    eax,edx
  8049068:	ab                   	stos   DWORD PTR es:[edi],eax
- 8049069:	e2 fa                	loop   8049065 <l1>
+ 8049069:	e2 fa                	loop   8049065 <code>&lt;l1&gt;</code>
 
 ;esi ed edi puntano entrambi a 0x804906b, l'inizio del blocco cifrato (d1); ecx=0x38 (56) e' il numero di iterazioni del loop: lods/stos lavorano su DWORD (4 byte alla volta), quindi il ciclo elabora in realta' 56*4=224 byte, da 0x804906b fino a 0x8049143; edx e' la chiave 0x12345678; il ciclo legge una DWORD, la xor-a con la chiave e la riscrive sul posto, avanzando sia lettura che scrittura sullo stesso buffer: e' una decifratura XOR in-place, resa possibile dai permessi RWX impostati da mprotect subito prima.
  
-;dei 224 byte elaborati, solo i primi 56 (fino a 0x80490a2) appartengono al payload <d1> realmente presente nel file: la sezione .text e' lunga esattamente 0xa3=163 byte (0x8049000-0x80490a2), la stessa lunghezza passata a mprotect, e d1 ne occupa gli ultimi 56; i restanti 168 byte elaborati dal ciclo cadono oltre la fine della sezione, dentro la porzione della pagina di memoria (allineata da mprotect) riempita a zero da mmap: il loop li xor-a comunque con la chiave senza causare crash, ma il risultato e' codice spazzatura mai raggiunto dall'esecuzione.
+;dei 224 byte elaborati, solo i primi 56 (fino a 0x80490a2) appartengono al payload <code>&lt;d1&gt;</code> realmente presente nel file: la sezione .text e' lunga esattamente 0xa3=163 byte (0x8049000-0x80490a2), la stessa lunghezza passata a mprotect, e d1 ne occupa gli ultimi 56; i restanti 168 byte elaborati dal ciclo cadono oltre la fine della sezione, dentro la porzione della pagina di memoria (allineata da mprotect) riempita a zero da mmap: il loop li xor-a comunque con la chiave senza causare crash, ma il risultato e' codice spazzatura mai raggiunto dall'esecuzione.
 
 section .SHELLCODE_DECIFRATO
 
 _Verifica_argomento:
 
-0x0804906c <d1+1>:	cmp    DWORD PTR [eax],0x1337c0de
-0x08049072 <d1+7>:	jne    0x8049099 <d1+46>
-0x08049074 <d1+9>:	mov    ebx,0x3a9c
+0x0804906c <code>&lt;d1+1&gt;</code>:	cmp    DWORD PTR [eax],0x1337c0de
+0x08049072 <code>&lt;d1+7&gt;</code>:	jne    0x8049099 <code>&lt;d1+46&gt;</code>
+0x08049074 <code>&lt;d1+9&gt;</code>:	mov    ebx,0x3a9c
 
 ;una volta decifrato, il blocco confronta i primi 4 byte puntati da eax con la costante 0x1337c0de; eax a questo punto contiene l'indirizzo di argv[1] (lo si deduce dal fatto che il valore osservato a runtime, 0xffffd607, punta in memoria a una stringa ASCII, i byte "A\x00SHELL="); se il confronto fallisce si salta a 0x8049099, (sys_exit standard); se invece l'argomento passato dall'utente, interpretato come intero a 32 bit little-endian, coincide con 0x1337c0de, l'esecuzione prosegue.
 
