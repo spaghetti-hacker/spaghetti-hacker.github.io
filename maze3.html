@@ -91,7 +91,7 @@ _Verifica_argomento:
 0x08049072 <code>&lt;d1+7&gt;</code>:	jne    0x8049099 <code>&lt;d1+46&gt;</code>
 0x08049074 <code>&lt;d1+9&gt;</code>:	mov    ebx,0x3a9c
 
-;una volta decifrato, il blocco confronta i primi 4 byte puntati da eax con la costante 0x1337c0de; eax a questo punto contiene l'indirizzo di argv[1] (lo si deduce dal fatto che il valore osservato a runtime, 0xffffd607, punta in memoria a una stringa ASCII, i byte "A\x00SHELL="); se il confronto fallisce si salta a 0x8049099, (sys_exit standard); se invece l'argomento passato dall'utente, interpretato come intero a 32 bit little-endian, coincide con 0x1337c0de, l'esecuzione prosegue.
+;una volta decifrato, il blocco confronta i primi 4 byte puntati da eax con la costante 0x1337c0de; eax a questo punto contiene l'indirizzo di argv[1] (lo si deduce dal fatto che il valore osservato a runtime (gdb, run A, 0xffffd607), punta in memoria a una stringa ASCII, i byte "A\x00SHELL="); se il confronto fallisce si salta a 0x8049099, (sys_exit standard); se invece l'argomento passato dall'utente, interpretato come intero a 32 bit little-endian, coincide con 0x1337c0de, l'esecuzione prosegue.
 
 _Success:
 
@@ -124,4 +124,4 @@ maze4
 
 section .CONCLUSIONE
 
-;il binario e' un piccolo "maze": una catena di controlli sullo stack (argc), un self-modifying code protetto da mprotect e decifrato con un XOR a chiave fissa, che nasconde la vera logica del programma fino all'ultimo istante. La condizione per ottenere la shell si riduce a passare come primo argomento un valore il cui interpretazione a 32 bit little-endian sia 0x1337c0de, cioe' i quattro byte de c0 37 13 nello stesso ordine.
+;il binario e' un piccolo "maze": una catena di controlli sullo stack (argc), un self-modifying code protetto da mprotect e decifrato con un XOR a chiave fissa, che nasconde la vera logica del programma fino all'ultimo istante. La condizione per ottenere la shell si riduce a passare come primo argomento un valore la cui interpretazione a 32 bit little-endian sia 0x1337c0de.
