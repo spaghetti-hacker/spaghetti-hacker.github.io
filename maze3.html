@@ -91,9 +91,9 @@ _Verifica_argomento:
 0x08049072 <d1+7>:	jne    0x8049099 <d1+46>
 0x08049074 <d1+9>:	mov    ebx,0x3a9c
 
-;una volta decifrato, il blocco confronta i primi 4 byte puntati da eax con la costante 0x1337c0de; eax a questo punto contiene l'indirizzo di argv[1] (lo si deduce dal fatto che il valore osservato a runtime, 0xffffd607, punta in memoria a una stringa ASCII, i byte "A\x00SHELL="); se il confronto fallisce si salta a 0x8049099, che e' la way "fallita" (sys_exit standard); se invece l'argomento passato dall'utente, interpretato come intero a 32 bit little-endian, coincide con 0x1337c0de, l'esecuzione prosegue nel ramo "riuscito".
+;una volta decifrato, il blocco confronta i primi 4 byte puntati da eax con la costante 0x1337c0de; eax a questo punto contiene l'indirizzo di argv[1] (lo si deduce dal fatto che il valore osservato a runtime, 0xffffd607, punta in memoria a una stringa ASCII, i byte "A\x00SHELL="); se il confronto fallisce si salta a 0x8049099, (sys_exit standard); se invece l'argomento passato dall'utente, interpretato come intero a 32 bit little-endian, coincide con 0x1337c0de, l'esecuzione prosegue.
 
-_Ramo_di_successo:
+_Success:
 
 ;sys_setreuid(0x3a9c, 0x3a9c) seguito da execve("/bin/sh", ...): il blocco imposta uid reale ed effettivo al valore 0x3a9c (che, come conferma whoami nella PoC, corrisponde all'utente maze4) tramite la syscall 70, poi costruisce sullo stack la stringa "/bin//sh", la passa come argv[0] a execve, ottenendo una shell; e' lo schema standard dello shellcode execve("/bin/sh") per materializzare un accesso interattivo una volta superato il controllo.
 
