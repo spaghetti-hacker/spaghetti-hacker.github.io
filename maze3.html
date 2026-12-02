@@ -42,7 +42,7 @@ _Routine_write_exit:
  804902f:	b8 01 00 00 00       	mov    eax,0x1
  8049034:	cd 80                	int    0x80
 
-;sequenza classica write(1, buf, 20) + exit(0) in syscall Linux a 32 bit (eax=4 e' sys_write, eax=1 e' sys_exit); ecx viene riempito con il pop che recupera dallo stack l'indirizzo di ritorno della call precedente, cioe' il puntatore alla stringa stessa: un trucco comune in shellcode compatto per ottenere l'indirizzo di una stringa senza riferimenti assoluti ne' sezioni dati separate; i 20 byte scritti (edx=0x14) sono il messaggio situato subito dopo la call, nell'area che objdump mostra come istruzioni spurie (la cs das, gs jbe, ecc. sono in realta' testo ASCII interpretato erroneamente come codice).
+;sequenza classica write(1, buf, 20) + exit(0) in syscall Linux a 32 bit (eax=4 e' sys_write, eax=1 e' sys_exit); ecx viene riempito con il pop che recupera dallo stack l'indirizzo di ritorno della call precedente, cioe' il puntatore alla stringa stessa: un trucco comune per ottenere l'indirizzo di una stringa senza riferimenti assoluti ne' sezioni dati separate; i 20 byte scritti (edx=0x14) sono il messaggio situato subito dopo la call, nell'area che objdump mostra come istruzioni spurie (la cs das, gs jbe, ecc. sono in realta' testo ASCII interpretato erroneamente come codice).
 
 _Verifica_empirica:
 
