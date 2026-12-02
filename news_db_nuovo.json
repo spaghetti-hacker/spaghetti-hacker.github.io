@@ -1,9 +1,53 @@
 {
-  "updated": "2026-12-02T12:25:03Z",
+  "updated": "2026-12-02T14:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-02-001",
+      "published": "2026-12-02",
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Chrome",
+        "Patch",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-002",
+      "published": "2026-12-02",
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Ransomware",
+        "data breach",
+        "healthcare",
+        "Omni Insurance",
+        "Proliance Surgeons"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-003",
       "published": "2026-12-02",
       "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
       "category": "breach",
@@ -24,7 +68,7 @@
       ]
     },
     {
-      "id": "2026-12-02-002",
+      "id": "2026-12-02-004",
       "published": "2026-12-02",
       "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
       "category": "breach",
@@ -44,7 +88,44 @@
       ]
     },
     {
-      "id": "2026-12-02-003",
+      "id": "2026-12-02-005",
+      "published": "2026-12-02",
+      "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
+      "tags": [
+        "CISO Strategy",
+        "CISO"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-006",
+      "published": "2026-12-02",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-007",
       "published": "2026-12-02",
       "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
       "category": "malware",
@@ -67,7 +148,7 @@
       ]
     },
     {
-      "id": "2026-12-02-004",
+      "id": "2026-12-02-008",
       "published": "2026-12-02",
       "title": "HPE warns of hardcoded credentials in Networking COP platform",
       "category": "vuln",
@@ -85,7 +166,7 @@
       ]
     },
     {
-      "id": "2026-12-02-005",
+      "id": "2026-12-02-009",
       "published": "2026-12-02",
       "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
       "category": "general",
@@ -108,7 +189,7 @@
       ]
     },
     {
-      "id": "2026-12-02-006",
+      "id": "2026-12-02-010",
       "published": "2026-12-02",
       "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
       "category": "general",
@@ -131,7 +212,7 @@
       ]
     },
     {
-      "id": "2026-12-02-007",
+      "id": "2026-12-02-011",
       "published": "2026-12-02",
       "title": "FBI warns of scammers impersonating European venture capitalists",
       "category": "general",
@@ -149,7 +230,7 @@
       ]
     },
     {
-      "id": "2026-12-02-008",
+      "id": "2026-12-02-012",
       "published": "2026-12-02",
       "title": "Google upgrades Android security and scam protection features",
       "category": "general",
@@ -163,6 +244,27 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-013",
+      "published": "2026-12-02",
+      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
+      "tags": [
+        "AI",
+        "emerge from stealth",
+        "funding",
+        "Mint Security"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/"
         }
       ]
     },
@@ -354,51 +456,6 @@
     {
       "id": "2026-12-01-011",
       "published": "2026-12-01",
-      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "CMS",
-        "exploited",
-        "Typo3",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-012",
-      "published": "2026-12-01",
-      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Data Protection",
-        "Anthropic",
-        "encryption",
-        "PQC"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-013",
-      "published": "2026-12-01",
       "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
       "category": "general",
       "severity": "MEDIUM",
@@ -415,30 +472,7 @@
       ]
     },
     {
-      "id": "2026-12-01-014",
-      "published": "2026-12-01",
-      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "data leak",
-        "exploited",
-        "React2Keys",
-        "React2Shell",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-015",
+      "id": "2026-12-01-012",
       "published": "2026-12-01",
       "title": "CISA warns of hackers using AI tools to target federal agencies",
       "category": "general",
@@ -452,45 +486,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-016",
-      "published": "2026-12-01",
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-017",
-      "published": "2026-12-01",
-      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "AI",
-        "Canada",
-        "cyberattack"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
         }
       ]
     },
