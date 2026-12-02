@@ -1,7 +1,82 @@
 {
-  "updated": "2026-12-01T08:10:35Z",
+  "updated": "2026-12-02T08:10:35Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "729d1a5737",
+      "published": "2026-12-01",
+      "title": "Exploits and vulnerabilities in Q3 2026",
+      "topic": "vuln",
+      "source": "Securelist",
+      "summary": "This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools. It is no exaggeration to say that in Q3 2026 AI tools became a routine way to find and track vulnerabilities.",
+      "tags": [
+        "vulnerabilities",
+        "vulnerability",
+        "exploits",
+        "exploitation",
+        "privilege escalation"
+      ],
+      "cves": [
+        "CVE-2017-0199",
+        "CVE-2017-11882",
+        "CVE-2018-0802",
+        "CVE-2019-13272",
+        "CVE-2021-22555",
+        "CVE-2021-3156",
+        "CVE-2021-4034",
+        "CVE-2022-0847"
+      ],
+      "read_min": 14,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124"
+        }
+      ]
+    },
+    {
+      "id": "efcf6ecb29",
+      "published": "2026-12-01",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "topic": "kernel",
+      "source": "Unit 42",
+      "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise.",
+      "tags": [
+        "edr",
+        "poc"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost"
+        }
+      ]
+    },
+    {
+      "id": "b98e63f56d",
+      "published": "2026-12-01",
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "topic": "exploit",
+      "source": "Talos",
+      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance. Security product testing requirements are changing rapidly. AI agents change how vulnerabilities are discovered, validated, and weaponized.",
+      "tags": [
+        "exploitation",
+        "vulnerabilities"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Talos",
+          "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era"
+        }
+      ]
+    },
     {
       "id": "2662ec7709",
       "published": "2026-11-29",
