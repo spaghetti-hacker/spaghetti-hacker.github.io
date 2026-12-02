@@ -12,7 +12,7 @@ _Ingresso_e_Verifica_argc:
 
  8049000:	58                   	pop    eax
  8049001:	48                   	dec    eax
- 8049002:	75 32                	jne    8049036 <fine>
+ 8049002:	75 32                	jne    8049036 &lt;fine&gt;
 
 ;all'ingresso in _start, in cima allo stack si trova argc; il pop lo preleva in eax, il dec lo decrementa di uno e il jne salta a <fine> se il risultato non e' zero, cioe' se argc e' diverso da 1; in altre parole il programma prosegue solo se e' stato passato esattamente un argomento oltre al nome del binario (argc=2)
 
