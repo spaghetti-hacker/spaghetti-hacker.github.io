@@ -81,7 +81,7 @@ _Ciclo_XOR:
 
 ;esi ed edi puntano entrambi a 0x804906b, l'inizio del blocco cifrato (d1); ecx=0x38 (56) e' il numero di iterazioni del loop: lods/stos lavorano su DWORD (4 byte alla volta), quindi il ciclo elabora in realta' 56*4=224 byte, da 0x804906b fino a 0x8049143; edx e' la chiave 0x12345678; il ciclo legge una DWORD, la xor-a con la chiave e la riscrive sul posto, avanzando sia lettura che scrittura sullo stesso buffer: e' una decifratura XOR in-place, resa possibile dai permessi RWX impostati da mprotect subito prima.
  
-;dei 224 byte elaborati, solo i primi 56 (fino a 0x80490a2) appartengono al payload <code>&lt;d1&gt;</code> realmente presente nel file: la sezione .text e' lunga esattamente 0xa3=163 byte (0x8049000-0x80490a2), la stessa lunghezza passata a mprotect, e d1 ne occupa gli ultimi 56; i restanti 168 byte elaborati dal ciclo cadono oltre la fine della sezione, dentro la porzione della pagina di memoria (allineata da mprotect) riempita a zero da mmap: il loop li xor-a comunque con la chiave senza causare crash, ma il risultato e' codice spazzatura mai raggiunto dall'esecuzione.
+;dei 224 byte elaborati, solo i primi 56 (fino a 0x80490a2) appartengono al payload <code>&lt;d1&gt;</code> realmente presente nel file: la sezione .text e' lunga esattamente 0xa3=163 byte (0x8049000-0x80490a2), la stessa lunghezza passata a mprotect, e d1 ne occupa gli ultimi 56; i restanti 168 byte elaborati dal ciclo cadono oltre la fine della sezione, dentro la porzione della pagina di memoria (allineata da mprotect): il loop li xor-a comunque con la chiave senza causare crash, ma il risultato e' codice spazzatura mai raggiunto dall'esecuzione.
 
 section .SHELLCODE_DECIFRATO
 
