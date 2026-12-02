@@ -62,7 +62,7 @@ _Preparazione_mprotect:
  804904c:	ba 07 00 00 00       	mov    edx,0x7
  8049051:	cd 80                	int    0x80
 
-;eax=0x7d (125) e' sys_mprotect; il primo pop eax scarta il valore iniziale e viene subito sovrascritto, quindi serve solo ad allineare lo stack dopo il salto precedente; ebx viene impostato all'indirizzo di base del segmento (0x8049000) e poi allineato a pagina con l'and; ecx=0xa3 (163 byte) e' la lunghezza della regione, edx=7 (PROT_READ|PROT_WRITE|PROT_EXEC) rende la pagina scrivibile ed eseguibile: passo necessario perche' il codice seguente riscrive se stesso.
+;eax=0x7d (125) e' sys_mprotect; il primo pop eax scarta il valore iniziale e viene subito sovrascritto, quindi serve solo ad allineare lo stack dopo il salto precedente; ebx viene inizializzato con l'indirizzo di base del segmento (0x8049000) e successivamente azzerato nei 12 bit meno significativi tramite una maschera AND (0xfffff000), ottenendo così un indirizzo allineato a una pagina da 4 KiB. ; ecx=0xa3 (163 byte) e' la lunghezza della regione, edx=7 (PROT_READ|PROT_WRITE|PROT_EXEC) rende la pagina scrivibile ed eseguibile: passo necessario perche' il codice seguente riscrive se stesso.
 
 section .DECIFRATURA
 
