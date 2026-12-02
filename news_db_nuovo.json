@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:26:03Z",
+  "updated": "2026-12-02T07:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -106,6 +106,61 @@
     {
       "id": "2026-12-01-006",
       "published": "2026-12-01",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-007",
+      "published": "2026-12-01",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-008",
+      "published": "2026-12-01",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "tags": [
+        "Artificial Intelligence",
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-009",
+      "published": "2026-12-01",
       "title": "Canada says AI-driven attack breached its export permit system",
       "category": "general",
       "severity": "MEDIUM",
@@ -123,7 +178,7 @@
       ]
     },
     {
-      "id": "2026-12-01-007",
+      "id": "2026-12-01-010",
       "published": "2026-12-01",
       "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
       "category": "general",
@@ -141,7 +196,7 @@
       ]
     },
     {
-      "id": "2026-12-01-008",
+      "id": "2026-12-01-011",
       "published": "2026-12-01",
       "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
       "category": "general",
@@ -160,7 +215,7 @@
       ]
     },
     {
-      "id": "2026-12-01-009",
+      "id": "2026-12-01-012",
       "published": "2026-12-01",
       "title": "Why the Service Desk Must Rethink Identity Verification",
       "category": "general",
@@ -178,7 +233,7 @@
       ]
     },
     {
-      "id": "2026-12-01-010",
+      "id": "2026-12-01-013",
       "published": "2026-12-01",
       "title": "Typo3 CMS Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -201,7 +256,7 @@
       ]
     },
     {
-      "id": "2026-12-01-011",
+      "id": "2026-12-01-014",
       "published": "2026-12-01",
       "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
       "category": "general",
@@ -222,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-01-012",
+      "id": "2026-12-01-015",
       "published": "2026-12-01",
       "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
       "category": "general",
@@ -240,7 +295,7 @@
       ]
     },
     {
-      "id": "2026-12-01-013",
+      "id": "2026-12-01-016",
       "published": "2026-12-01",
       "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
       "category": "vuln",
@@ -263,7 +318,7 @@
       ]
     },
     {
-      "id": "2026-12-01-014",
+      "id": "2026-12-01-017",
       "published": "2026-12-01",
       "title": "CISA warns of hackers using AI tools to target federal agencies",
       "category": "general",
@@ -281,7 +336,7 @@
       ]
     },
     {
-      "id": "2026-12-01-015",
+      "id": "2026-12-01-018",
       "published": "2026-12-01",
       "title": "Xerox replacing UK printer QR labels after old domain serves porn",
       "category": "general",
@@ -299,7 +354,7 @@
       ]
     },
     {
-      "id": "2026-12-01-016",
+      "id": "2026-12-01-019",
       "published": "2026-12-01",
       "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
       "category": "general",
@@ -320,7 +375,7 @@
       ]
     },
     {
-      "id": "2026-12-01-017",
+      "id": "2026-12-01-020",
       "published": "2026-12-01",
       "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
       "category": "policy",
@@ -399,26 +454,6 @@
     {
       "id": "2026-11-30-004",
       "published": "2026-11-30",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-125812"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-005",
-      "published": "2026-11-30",
       "title": "New Google Authenticator update locks iOS 27 users out of accounts",
       "category": "general",
       "severity": "MEDIUM",
@@ -435,7 +470,7 @@
       ]
     },
     {
-      "id": "2026-11-30-006",
+      "id": "2026-11-30-005",
       "published": "2026-11-30",
       "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -452,42 +487,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-007",
-      "published": "2026-11-30",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-008",
-      "published": "2026-11-30",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
         }
       ]
     },
