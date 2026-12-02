@@ -10,13 +10,13 @@ section .CONTROLLO_ARGOMENTI
 
 _Ingresso_e_Verifica_argc:
 
- 8049000:	58                   	pop    eax
- 8049001:	48                   	dec    eax
- 8049002:	75 32                	jne    8049036 <code>&lt;fine&gt;</code>
+8049000:	58                   	pop    eax
+8049001:	48                   	dec    eax
+8049002:	75 32                	jne    8049036 <code>&lt;fine&gt;</code>
 
 ;all'ingresso in _start, in cima allo stack si trova argc; il pop lo preleva in eax, il dec lo decrementa di uno e il jne salta a <code>&lt;fine&gt;</code> se il risultato non e' zero, cioe' se argc e' diverso da 1; in altre parole il programma prosegue solo se e' stato passato esattamente un argomento oltre al nome del binario (argc=2)
 
- 8049004:	e8 14 00 00 00       	call   804901d <_start+0x1d>
+8049004:	e8 14 00 00 00       	call   804901d <_start+0x1d>
 
 ;chiamata a una funzione che gestisce il caso "nessun argomento"; la call mette sullo stack l'indirizzo di ritorno 8049009, che pero' non e' codice valido ma l'inizio della stringa del messaggio d'errore. 
 
@@ -34,13 +34,13 @@ _Ingresso_e_Verifica_argc:
 
 _Routine_write_exit:
 
- 804901d:	b8 04 00 00 00       	mov    eax,0x4
- 8049022:	bb 01 00 00 00       	mov    ebx,0x1
- 8049027:	59                   	pop    ecx
- 8049028:	ba 14 00 00 00       	mov    edx,0x14
- 804902d:	cd 80                	int    0x80
- 804902f:	b8 01 00 00 00       	mov    eax,0x1
- 8049034:	cd 80                	int    0x80
+804901d:	b8 04 00 00 00       	mov    eax,0x4
+8049022:	bb 01 00 00 00       	mov    ebx,0x1
+8049027:	59                   	pop    ecx
+8049028:	ba 14 00 00 00       	mov    edx,0x14
+804902d:	cd 80                	int    0x80
+804902f:	b8 01 00 00 00       	mov    eax,0x1
+8049034:	cd 80                	int    0x80
 
 ;sequenza classica write(1, buf, 20) + exit(0) in syscall Linux a 32 bit (eax=4 e' sys_write, eax=1 e' sys_exit); ecx viene riempito con il pop che recupera dallo stack l'indirizzo di ritorno della call precedente, cioe' il puntatore alla stringa stessa: un trucco comune per ottenere l'indirizzo di una stringa senza riferimenti assoluti ne' sezioni dati separate; i 20 byte scritti (edx=0x14) sono il messaggio situato subito dopo la call, nell'area che objdump mostra come istruzioni spurie (la cs das, gs jbe, ecc. sono in realta' testo ASCII interpretato erroneamente come codice).
 
@@ -54,13 +54,13 @@ section .SETUP_MEMORIA
 _Preparazione_mprotect:
 
 08049036 <code>&lt;fine&gt;</code>:
- 8049036:	58                   	pop    eax
- 8049037:	b8 7d 00 00 00       	mov    eax,0x7d
- 804903c:	bb 00 90 04 08       	mov    ebx,0x8049000
- 8049041:	81 e3 00 f0 ff ff    	and    ebx,0xfffff000
- 8049047:	b9 a3 00 00 00       	mov    ecx,0xa3
- 804904c:	ba 07 00 00 00       	mov    edx,0x7
- 8049051:	cd 80                	int    0x80
+8049036:	58                   	pop    eax
+8049037:	b8 7d 00 00 00       	mov    eax,0x7d
+804903c:	bb 00 90 04 08       	mov    ebx,0x8049000
+8049041:	81 e3 00 f0 ff ff    	and    ebx,0xfffff000
+8049047:	b9 a3 00 00 00       	mov    ecx,0xa3
+804904c:	ba 07 00 00 00       	mov    edx,0x7
+8049051:	cd 80                	int    0x80
 
 ;eax=0x7d (125) e' sys_mprotect; il primo pop eax scarta il valore iniziale e viene subito sovrascritto, quindi serve solo ad allineare lo stack dopo il salto precedente; ebx viene inizializzato con l'indirizzo di base del segmento (0x8049000) e successivamente azzerato nei 12 bit meno significativi tramite una maschera AND (0xfffff000), ottenendo così un indirizzo allineato a una pagina da 4 KiB. ; ecx=0xa3 (163 byte) e' la lunghezza della regione, edx=7 (PROT_READ|PROT_WRITE|PROT_EXEC) rende la pagina scrivibile ed eseguibile: passo necessario perche' il codice seguente riscrive se stesso.
 
@@ -68,16 +68,16 @@ section .DECIFRATURA
 
 _Ciclo_XOR:
 
- 8049053:	8d 35 6b 90 04 08    	lea    esi,ds:0x804906b
- 8049059:	89 f7                	mov    edi,esi
- 804905b:	b9 38 00 00 00       	mov    ecx,0x38
- 8049060:	ba 78 56 34 12       	mov    edx,0x12345678
+8049053:	8d 35 6b 90 04 08    	lea    esi,ds:0x804906b
+8049059:	89 f7                	mov    edi,esi
+804905b:	b9 38 00 00 00       	mov    ecx,0x38
+8049060:	ba 78 56 34 12       	mov    edx,0x12345678
 
 08049065 <code>&lt;l1&gt;</code>:
- 8049065:	ad                   	lods   eax,DWORD PTR ds:[esi]
- 8049066:	31 d0                	xor    eax,edx
- 8049068:	ab                   	stos   DWORD PTR es:[edi],eax
- 8049069:	e2 fa                	loop   8049065 <code>&lt;l1&gt;</code>
+8049065:	ad                   	lods   eax,DWORD PTR ds:[esi]
+8049066:	31 d0                	xor    eax,edx
+8049068:	ab                   	stos   DWORD PTR es:[edi],eax
+8049069:	e2 fa                	loop   8049065 <code>&lt;l1&gt;</code>
 
 ;esi ed edi puntano entrambi a 0x804906b, l'inizio del blocco cifrato (d1); ecx=0x38 (56) e' il numero di iterazioni del loop: lods/stos lavorano su DWORD (4 byte alla volta), quindi il ciclo elabora in realta' 56*4=224 byte, da 0x804906b fino a 0x8049143; edx e' la chiave 0x12345678; il ciclo legge una DWORD, la xor-a con la chiave e la riscrive sul posto, avanzando sia lettura che scrittura sullo stesso buffer: e' una decifratura XOR in-place, resa possibile dai permessi RWX impostati da mprotect subito prima.
  
