@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:26:03Z",
+  "updated": "2026-12-02T07:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -115,6 +115,42 @@
     {
       "id": "2026-12-01-007",
       "published": "2026-12-01",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-008",
+      "published": "2026-12-01",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-009",
+      "published": "2026-12-01",
       "title": "Japan's largest power company JERA hacked, operations unaffected",
       "category": "breach",
       "severity": "HIGH",
@@ -131,7 +167,26 @@
       ]
     },
     {
-      "id": "2026-12-01-008",
+      "id": "2026-12-01-010",
+      "published": "2026-12-01",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "tags": [
+        "Artificial Intelligence",
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-011",
       "published": "2026-12-01",
       "title": "Why the Service Desk Must Rethink Identity Verification",
       "category": "general",
@@ -149,7 +204,7 @@
       ]
     },
     {
-      "id": "2026-12-01-009",
+      "id": "2026-12-01-012",
       "published": "2026-12-01",
       "title": "Xerox replacing UK printer QR labels after old domain serves porn",
       "category": "general",
@@ -167,7 +222,7 @@
       ]
     },
     {
-      "id": "2026-12-01-010",
+      "id": "2026-12-01-013",
       "published": "2026-12-01",
       "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
       "category": "general",
@@ -188,7 +243,7 @@
       ]
     },
     {
-      "id": "2026-12-01-011",
+      "id": "2026-12-01-014",
       "published": "2026-12-01",
       "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
       "category": "general",
@@ -209,7 +264,7 @@
       ]
     },
     {
-      "id": "2026-12-01-012",
+      "id": "2026-12-01-015",
       "published": "2026-12-01",
       "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
       "category": "policy",
@@ -230,7 +285,7 @@
       ]
     },
     {
-      "id": "2026-12-01-013",
+      "id": "2026-12-01-016",
       "published": "2026-12-01",
       "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
       "category": "vuln",
@@ -252,7 +307,7 @@
       ]
     },
     {
-      "id": "2026-12-01-014",
+      "id": "2026-12-01-017",
       "published": "2026-12-01",
       "title": "easyDNS Data Breach Impacts Customer Information",
       "category": "breach",
@@ -272,7 +327,7 @@
       ]
     },
     {
-      "id": "2026-12-01-015",
+      "id": "2026-12-01-018",
       "published": "2026-12-01",
       "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
       "category": "breach",
@@ -295,7 +350,7 @@
       ]
     },
     {
-      "id": "2026-12-01-016",
+      "id": "2026-12-01-019",
       "published": "2026-12-01",
       "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
       "category": "vuln",
@@ -318,7 +373,7 @@
       ]
     },
     {
-      "id": "2026-12-01-017",
+      "id": "2026-12-01-020",
       "published": "2026-12-01",
       "title": "Typo3 CMS Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -1551,400 +1606,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-001",
-      "published": "2026-11-24",
-      "title": "European Commission confirms data theft in EU Academy breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The European Commission, the European Union's main executive body, has confirmed that attackers breached its EU Academy online learning hub and stole the personal data of an undisclosed number of users. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-002",
-      "published": "2026-11-24",
-      "title": "From Vulnerability Noise to Resilience: Rethinking Security in the AI Era",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "AI-driven development is adding complexity to software supply chains, leaving security teams overwhelmed by vulnerabilities that may pose little actual risk. RapidFort explains how runtime visibility, container hardening, and automated remediation can reduce vulnerability noise and improve software resilience. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/from-vulnerability-noise-to-resilience-rethinking-security-in-the-ai-era/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-003",
-      "published": "2026-11-24",
-      "title": "Hackers compromise Check Point Servers in 22 organizations",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Threat actors have exploited multiple vulnerabilities to compromise two dozen Check Point Security management servers in an ongoing campaign targeting 22 organizations. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-004",
-      "published": "2026-11-24",
-      "title": "McDonald's Japan data breach exposes customer location information",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "McDonald's Japan, the fast-food giant's Japanese subsidiary, has disclosed a data breach after attackers accessed a database containing sensitive information for users of the company's official smartphone app. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-005",
-      "published": "2026-11-24",
-      "title": "New Inception extortion gang launches large-scale vishing campaign",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A newly formed data extortion group named 'Inception' has been linked to a large-scale campaign that targets single sign-on (SSO) credentials of multiple global brands and firms. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-006",
-      "published": "2026-11-24",
-      "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "OpenAI and Cisco launched an open-source Linux security tool named Shirudo that deploys temporary runtime protections to block vulnerability exploitation while administrators prepare and roll out patches, without restarting services. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Linux"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-007",
-      "published": "2026-11-24",
-      "title": "Police disrupt 57 illegal streaming services with 7.3 million visits",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Law enforcement authorities from 11 countries have disrupted 57 illegal streaming services that operated hundreds of websites and drew over 7.3 million visits each year. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/police-disrupt-57-illegal-streaming-services-with-73-million-visits/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-008",
-      "published": "2026-11-24",
-      "title": "Rackspace shuts down Spot cloud platform after security breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate their services and download their data. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-009",
-      "published": "2026-11-24",
-      "title": "Radware discloses breach exposing customer cloud access keys",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Cybersecurity company Radware says attackers gained access to some of its customers' account details and cloud access keys through an unsecured internal Cloud WAF (Web Application Firewall) management API that was left exposed online. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-010",
-      "published": "2026-11-24",
-      "title": "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The ShinyHunters extortion gang claims to have returned in posts on a new data leak site after a series of arrests over the past two months targeting alleged members. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-011",
-      "published": "2026-11-24",
-      "title": "Turnitin discloses cyberattack affecting customer-facing systems",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Turnitin disclosed via a statement from its CEO, Chris Caren, that it recently detected unauthorized activity involving certain customer-facing systems. [...]",
-      "tags": [
-        "Education"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-012",
-      "published": "2026-11-24",
-      "title": "1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers stole personal information from the company’s customer portal and supplier relationship management platform. The post 1.5 Million Impacted by Data Breach at South Korean Electric Company KEPCO appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "electric grid",
-        "energy",
-        "KEPCO",
-        "South Korea"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-013",
-      "published": "2026-11-24",
-      "title": "An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "It was not clear what specific information was compromised or who was responsible. The post An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says appeared first on SecurityWeek .",
-      "tags": [
-        "Cyberwarfare",
-        "Incident Response",
-        "CIA"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-014",
-      "published": "2026-11-24",
-      "title": "Anthropic Expands Enterprise Safeguards for Detecting AI Misuse",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "EFS helps zero-retention customers spot Claude misuse spread across many requests while keeping conversation data in their own cloud. The post Anthropic Expands Enterprise Safeguards for Detecting AI Misuse appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Data Protection",
-        "AI",
-        "Anthropic",
-        "EFS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/anthropic-expands-enterprise-safeguards-for-detecting-ai-misuse/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-015",
-      "published": "2026-11-24",
-      "title": "Check Point Security Management Servers Hacked in AI-Assisted Campaign",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The attacks were launched from 99 IP addresses and targeted organizations across multiple industries and countries. The post Check Point Security Management Servers Hacked in AI-Assisted Campaign appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "AI",
-        "Check Point"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-016",
-      "published": "2026-11-24",
-      "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek .",
-      "tags": [
-        "ICS/OT",
-        "Vulnerabilities",
-        "Bluetooth",
-        "braking",
-        "ICS",
-        "truck"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-017",
-      "published": "2026-11-24",
-      "title": "European Commission Uncovers Data Breach in Cyberattack Investigation",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Names and email addresses of EU Academy users were exposed in the AI-assisted cyberattack the European Commission detected in October. The post European Commission Uncovers Data Breach in Cyberattack Investigation appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "AI",
-        "cyberattack",
-        "data breach",
-        "EC",
-        "EU"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-018",
-      "published": "2026-11-24",
-      "title": "OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "OpenAI and Cisco’s Shirudo uses AI-generated shields to block Linux exploits while patches are prepared, but it’s not yet production-ready. The post OpenAI, Cisco Unveil Open Source Tool to Shield Unpatched Linux Systems appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "agentic AI",
-        "AI",
-        "Cisco",
-        "open source",
-        "OpenAI"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-019",
-      "published": "2026-11-24",
-      "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations. The post Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine appeared first on SecurityWeek .",
-      "tags": [
-        "ICS/OT",
-        "Australia",
-        "cyberattack",
-        "mining",
-        "Peninsula Energy"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-24-020",
-      "published": "2026-11-24",
-      "title": "VMware Updates Patch Critical ESX, vCenter Vulnerabilities",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The critical bugs include an authentication bypass in vCenter and flaws that could allow code execution on ESX hosts. The post VMware Updates Patch Critical ESX, vCenter Vulnerabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "VMware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/"
         }
       ]
     }
