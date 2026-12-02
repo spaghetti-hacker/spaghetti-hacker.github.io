@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:25:03Z",
+  "updated": "2026-12-02T14:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -59,6 +59,43 @@
     {
       "id": "2026-12-02-004",
       "published": "2026-12-02",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-005",
+      "published": "2026-12-02",
+      "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
+      "tags": [
+        "CISO Strategy",
+        "CISO"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-006",
+      "published": "2026-12-02",
       "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
       "category": "breach",
       "severity": "HIGH",
@@ -78,7 +115,28 @@
       ]
     },
     {
-      "id": "2026-12-02-005",
+      "id": "2026-12-02-007",
+      "published": "2026-12-02",
+      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Chrome",
+        "Patch",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-008",
       "published": "2026-12-02",
       "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
       "category": "general",
@@ -101,7 +159,28 @@
       ]
     },
     {
-      "id": "2026-12-02-006",
+      "id": "2026-12-02-009",
+      "published": "2026-12-02",
+      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
+      "tags": [
+        "AI",
+        "emerge from stealth",
+        "funding",
+        "Mint Security"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-010",
       "published": "2026-12-02",
       "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
       "category": "breach",
@@ -121,7 +200,30 @@
       ]
     },
     {
-      "id": "2026-12-02-007",
+      "id": "2026-12-02-011",
+      "published": "2026-12-02",
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Ransomware",
+        "data breach",
+        "healthcare",
+        "Omni Insurance",
+        "Proliance Surgeons"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-012",
       "published": "2026-12-02",
       "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
       "category": "malware",
@@ -144,7 +246,7 @@
       ]
     },
     {
-      "id": "2026-12-02-008",
+      "id": "2026-12-02-013",
       "published": "2026-12-02",
       "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
       "category": "general",
