@@ -1,56 +1,56 @@
 {
- "source": "GENERAL",
+ "source": "ICS-OT",
  "updated": "2026-12-02",
  "items": [
   {
-   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-   "date": "2026-12-02"
+   "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
+   "link": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
+   "date": "2026-11-24"
   },
   {
-   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-   "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-   "date": "2026-12-02"
+   "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
+   "link": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+   "date": "2026-11-24"
   },
   {
-   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-   "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-   "date": "2026-12-02"
+   "title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
+   "link": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
+   "date": "2026-11-16"
   },
   {
-   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-   "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "date": "2026-12-02"
+   "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
+   "link": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
+   "date": "2026-11-14"
   },
   {
-   "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
-   "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
-   "date": "2026-12-02"
+   "title": "ICS Patch Tuesday: Siemens Flags High-Severity Flaws, Node2Shell Exposure",
+   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-flags-high-severity-flaws-node2shell-exposure/",
+   "date": "2026-11-11"
   },
   {
-   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-   "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-   "date": "2026-12-02"
+   "title": "US Agencies Urge Organizations to Harden Refrigeration Controllers",
+   "link": "https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/",
+   "date": "2026-11-06"
   },
   {
-   "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-   "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
-   "date": "2026-12-02"
+   "title": "Cyberattack Hits French Blood Bank Site but No Blood Products Are Compromised",
+   "link": "https://www.securityweek.com/cyberattack-hits-french-blood-bank-site-but-no-blood-products-are-compromised/",
+   "date": "2026-11-05"
   },
   {
-   "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-   "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-   "date": "2026-12-02"
+   "title": "Critical Node-RED Flaw Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-node-red-flaw-exploited-in-attacks/",
+   "date": "2026-11-03"
   },
   {
-   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-   "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-   "date": "2026-12-02"
+   "title": "Over 100 European Stores Hit as Supermarket Fridge Attacks Return",
+   "link": "https://www.securityweek.com/over-100-european-stores-hit-as-supermarket-fridge-attacks-resume/",
+   "date": "2026-11-03"
   },
   {
-   "title": "easyDNS Data Breach Impacts Customer Information",
-   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-   "date": "2026-12-01"
+   "title": "Long-Hidden Flaws Patched in EPICS Research Facility Control Software",
+   "link": "https://www.securityweek.com/long-hidden-flaws-patched-in-epics-research-facility-control-software/",
+   "date": "2026-10-28"
   }
  ]
 }

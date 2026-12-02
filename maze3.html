@@ -1,0 +1,127 @@
+section .INTRODUZIONE
+
+;il binario maze3 e' un ELF a 32 bit che, dopo aver verificato la presenza di un argomento da linea di comando, decifra a runtime un piccolo blocco di shellcode e vi salta dentro. L'obiettivo dell'analisi e' ricostruire il flusso di controllo e il contenuto del blocco decifrato.
+
+_Nota_Metodologica:
+
+;l'analisi e' stata condotta staticamente con objdump sul binario fornito, e il blocco cifrato e' stato decifrato offline applicando lo stesso algoritmo XOR usato dal programma, per poi disassemblarlo.
+
+section .CONTROLLO_ARGOMENTI
+
+_Ingresso_e_Verifica_argc:
+
+ 8049000:	58                   	pop    eax
+ 8049001:	48                   	dec    eax
+ 8049002:	75 32                	jne    8049036 <fine>
+
+;all'ingresso in _start, in cima allo stack si trova argc; il pop lo preleva in eax, il dec lo decrementa di uno e il jne salta a <fine> se il risultato non e' zero, cioe' se argc e' diverso da 1; in altre parole il programma prosegue solo se e' stato passato esattamente un argomento oltre al nome del binario (argc=2)
+
+ 8049004:	e8 14 00 00 00       	call   804901d <_start+0x1d>
+
+;chiamata a una funzione che gestisce il caso "nessun argomento"; la call mette sullo stack l'indirizzo di ritorno 8049009, che pero' non e' codice valido ma l'inizio della stringa del messaggio d'errore. 
+
+;una call con operando a 32 bit occupa 5 byte: 1 byte di opcode (e8) + 4 byte di offset (14 00 00 00). Quindi occupa gli indirizzi 8049004–8049008, e l'istruzione successiva inizia a 8049004 + 5 = 8049009.
+
+;la CPU, eseguendo call, mette sullo stack proprio l'indirizzo dell'istruzione successiva (l'indirizzo di ritorno), cioè 8049009, è il comportamento standard di una call in x86.
+
+;guardando il disassemblato fornito, a 8049009 infatti non c'è un'istruzione sensata ma l'inizio dei byte che objdump prova comunque a decodificare come codice:
+
+8049009: 2e 2f                cs das
+804900b: 6c                   ins    BYTE PTR es:[edi],dx
+804900c: 65 76 65             gs jbe 8049074 <d1+0x9>
+
+;questi sono byte che fanno pensare a dati (una stringa) scambiati per codice: 2e 2f → ./, 6c 65 76 65 6c → level, etc.
+
+_Routine_write_exit:
+
+ 804901d:	b8 04 00 00 00       	mov    eax,0x4
+ 8049022:	bb 01 00 00 00       	mov    ebx,0x1
+ 8049027:	59                   	pop    ecx
+ 8049028:	ba 14 00 00 00       	mov    edx,0x14
+ 804902d:	cd 80                	int    0x80
+ 804902f:	b8 01 00 00 00       	mov    eax,0x1
+ 8049034:	cd 80                	int    0x80
+
+;sequenza classica write(1, buf, 20) + exit(0) in syscall Linux a 32 bit (eax=4 e' sys_write, eax=1 e' sys_exit); ecx viene riempito con il pop che recupera dallo stack l'indirizzo di ritorno della call precedente, cioe' il puntatore alla stringa stessa: un trucco comune in shellcode compatto per ottenere l'indirizzo di una stringa senza riferimenti assoluti ne' sezioni dati separate; i 20 byte scritti (edx=0x14) sono il messaggio situato subito dopo la call, nell'area che objdump mostra come istruzioni spurie (la cs das, gs jbe, ecc. sono in realta' testo ASCII interpretato erroneamente come codice).
+
+_Verifica_empirica:
+
+$./maze3 
+./level4 ev0lcmds!
+
+section .SETUP_MEMORIA
+
+_Preparazione_mprotect:
+
+08049036 <fine>:
+ 8049036:	58                   	pop    eax
+ 8049037:	b8 7d 00 00 00       	mov    eax,0x7d
+ 804903c:	bb 00 90 04 08       	mov    ebx,0x8049000
+ 8049041:	81 e3 00 f0 ff ff    	and    ebx,0xfffff000
+ 8049047:	b9 a3 00 00 00       	mov    ecx,0xa3
+ 804904c:	ba 07 00 00 00       	mov    edx,0x7
+ 8049051:	cd 80                	int    0x80
+
+;eax=0x7d (125) e' sys_mprotect; il primo pop eax scarta il valore iniziale e viene subito sovrascritto, quindi serve solo ad allineare lo stack dopo il salto precedente; ebx viene impostato all'indirizzo di base del segmento (0x8049000) e poi allineato a pagina con l'and; ecx=0xa3 (163 byte) e' la lunghezza della regione, edx=7 (PROT_READ|PROT_WRITE|PROT_EXEC) rende la pagina scrivibile ed eseguibile: passo necessario perche' il codice seguente riscrive se stesso.
+
+section .DECIFRATURA
+
+_Ciclo_XOR:
+
+ 8049053:	8d 35 6b 90 04 08    	lea    esi,ds:0x804906b
+ 8049059:	89 f7                	mov    edi,esi
+ 804905b:	b9 38 00 00 00       	mov    ecx,0x38
+ 8049060:	ba 78 56 34 12       	mov    edx,0x12345678
+
+08049065 <l1>:
+ 8049065:	ad                   	lods   eax,DWORD PTR ds:[esi]
+ 8049066:	31 d0                	xor    eax,edx
+ 8049068:	ab                   	stos   DWORD PTR es:[edi],eax
+ 8049069:	e2 fa                	loop   8049065 <l1>
+
+;esi ed edi puntano entrambi a 0x804906b, l'inizio del blocco cifrato (d1); ecx=0x38 (56) e' il numero di iterazioni del loop: lods/stos lavorano su DWORD (4 byte alla volta), quindi il ciclo elabora in realta' 56*4=224 byte, da 0x804906b fino a 0x8049143; edx e' la chiave 0x12345678; il ciclo legge una DWORD, la xor-a con la chiave e la riscrive sul posto, avanzando sia lettura che scrittura sullo stesso buffer: e' una decifratura XOR in-place, resa possibile dai permessi RWX impostati da mprotect subito prima.
+ 
+;dei 224 byte elaborati, solo i primi 56 (fino a 0x80490a2) appartengono al payload <d1> realmente presente nel file: la sezione .text e' lunga esattamente 0xa3=163 byte (0x8049000-0x80490a2), la stessa lunghezza passata a mprotect, e d1 ne occupa gli ultimi 56; i restanti 168 byte elaborati dal ciclo cadono oltre la fine della sezione, dentro la porzione della pagina di memoria (allineata da mprotect) riempita a zero da mmap: il loop li xor-a comunque con la chiave senza causare crash, ma il risultato e' codice spazzatura mai raggiunto dall'esecuzione.
+
+section .SHELLCODE_DECIFRATO
+
+_Verifica_argomento:
+
+0x0804906c <d1+1>:	cmp    DWORD PTR [eax],0x1337c0de
+0x08049072 <d1+7>:	jne    0x8049099 <d1+46>
+0x08049074 <d1+9>:	mov    ebx,0x3a9c
+
+;una volta decifrato, il blocco confronta i primi 4 byte puntati da eax con la costante 0x1337c0de; eax a questo punto contiene l'indirizzo di argv[1] (lo si deduce dal fatto che il valore osservato a runtime, 0xffffd607, punta in memoria a una stringa ASCII, i byte "A\x00SHELL="); se il confronto fallisce si salta a 0x8049099, che e' la way "fallita" (sys_exit standard); se invece l'argomento passato dall'utente, interpretato come intero a 32 bit little-endian, coincide con 0x1337c0de, l'esecuzione prosegue nel ramo "riuscito".
+
+_Ramo_di_successo:
+
+;sys_setreuid(0x3a9c, 0x3a9c) seguito da execve("/bin/sh", ...): il blocco imposta uid reale ed effettivo al valore 0x3a9c (che, come conferma whoami nella PoC, corrisponde all'utente maze4) tramite la syscall 70, poi costruisce sullo stack la stringa "/bin//sh", la passa come argv[0] a execve, ottenendo una shell; e' lo schema standard dello shellcode execve("/bin/sh") per materializzare un accesso interattivo una volta superato il controllo.
+
+;dopo aver decifrato il blocco con lo XOR (chiave 0x12345678) e averlo disassemblato, questi sono i byte ottenuti a partire da 8049074:
+
+08049074  bb9c3a0000   mov ebx,0x3a9c
+08049079  6a46         push byte +0x46
+0804907B  58           pop eax
+0804907C  89d9         mov ecx,ebx
+0804907E  cd80         int 0x80
+08049080  31c0         xor eax,eax
+08049082  50           push eax
+08049083  682f2f7368   push dword 0x68732f2f
+08049088  682f62696e   push dword 0x6e69622f
+0804908D  89e3         mov ebx,esp
+0804908F  50           push eax
+08049090  53           push ebx
+08049091  89e1         mov ecx,esp
+08049093  31d2         xor edx,edx
+08049095  b00b         mov al,0xb
+08049097  cd80         int 0x80
+
+_Verifica_empirica:
+
+$ ./maze3 $(python3 -c 'import sys; sys.stdout.buffer.write(b"\xde\xc0\x37\x13")')
+$ whoami
+maze4
+
+section .CONCLUSIONE
+
+;il binario e' un piccolo "maze": una catena di controlli sullo stack (argc), un self-modifying code protetto da mprotect e decifrato con un XOR a chiave fissa, che nasconde la vera logica del programma fino all'ultimo istante. La condizione per ottenere la shell si riduce a passare come primo argomento un valore il cui interpretazione a 32 bit little-endian sia 0x1337c0de, cioe' i quattro byte de c0 37 13 nello stesso ordine.
