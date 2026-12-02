@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-02T07:25:03Z",
+  "updated": "2026-12-02T08:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-02-001",
+      "published": "2026-12-02",
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Osaic Wealth"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+        }
+      ]
+    },
     {
       "id": "2026-12-01-001",
       "published": "2026-12-01",

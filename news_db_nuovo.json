@@ -1,9 +1,30 @@
 {
-  "updated": "2026-12-02T08:25:03Z",
+  "updated": "2026-12-02T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-02-001",
+      "published": "2026-12-02",
+      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Government",
+        "Canada",
+        "data breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-002",
       "published": "2026-12-02",
       "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
       "category": "breach",
@@ -19,6 +40,129 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-003",
+      "published": "2026-12-02",
+      "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
+      "tags": [
+        "Malware & Threats",
+        "Mobile & Wireless",
+        "iOS",
+        "iPhone",
+        "malware",
+        "Telegram"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-004",
+      "published": "2026-12-02",
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-005",
+      "published": "2026-12-02",
+      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Government",
+        "Artex",
+        "CISA",
+        "FBI",
+        "guidance"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-006",
+      "published": "2026-12-02",
+      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "AI",
+        "AISI",
+        "GPT-6 Astra",
+        "OpenAI",
+        "OpenAI Astra"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-007",
+      "published": "2026-12-02",
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+      "tags": [
+        "CryptoCurrency"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-008",
+      "published": "2026-12-02",
+      "title": "Google upgrades Android security and scam protection features",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+      "tags": [
+        "Google"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
         }
       ]
     },
@@ -81,51 +225,6 @@
     {
       "id": "2026-12-01-004",
       "published": "2026-12-01",
-      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "vulnerability",
-        "WordPress",
-        "WP Rocket"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-005",
-      "published": "2026-12-01",
-      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "electric",
-        "energy",
-        "Japan",
-        "power"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-006",
-      "published": "2026-12-01",
       "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -142,7 +241,7 @@
       ]
     },
     {
-      "id": "2026-12-01-007",
+      "id": "2026-12-01-005",
       "published": "2026-12-01",
       "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
       "category": "malware",
@@ -160,7 +259,7 @@
       ]
     },
     {
-      "id": "2026-12-01-008",
+      "id": "2026-12-01-006",
       "published": "2026-12-01",
       "title": "UK probes suspected AI-powered cyberattack on pensions department",
       "category": "general",
@@ -179,7 +278,7 @@
       ]
     },
     {
-      "id": "2026-12-01-009",
+      "id": "2026-12-01-007",
       "published": "2026-12-01",
       "title": "Canada says AI-driven attack breached its export permit system",
       "category": "general",
@@ -198,7 +297,7 @@
       ]
     },
     {
-      "id": "2026-12-01-010",
+      "id": "2026-12-01-008",
       "published": "2026-12-01",
       "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
       "category": "general",
@@ -216,7 +315,7 @@
       ]
     },
     {
-      "id": "2026-12-01-011",
+      "id": "2026-12-01-009",
       "published": "2026-12-01",
       "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
       "category": "general",
@@ -235,7 +334,7 @@
       ]
     },
     {
-      "id": "2026-12-01-012",
+      "id": "2026-12-01-010",
       "published": "2026-12-01",
       "title": "Why the Service Desk Must Rethink Identity Verification",
       "category": "general",
@@ -253,7 +352,7 @@
       ]
     },
     {
-      "id": "2026-12-01-013",
+      "id": "2026-12-01-011",
       "published": "2026-12-01",
       "title": "Typo3 CMS Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -276,13 +375,14 @@
       ]
     },
     {
-      "id": "2026-12-01-014",
+      "id": "2026-12-01-012",
       "published": "2026-12-01",
       "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
       "category": "general",
       "severity": "MEDIUM",
       "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
       "tags": [
+        "Artificial Intelligence",
         "Data Protection",
         "Anthropic",
         "encryption",
@@ -297,7 +397,7 @@
       ]
     },
     {
-      "id": "2026-12-01-015",
+      "id": "2026-12-01-013",
       "published": "2026-12-01",
       "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
       "category": "general",
@@ -315,7 +415,7 @@
       ]
     },
     {
-      "id": "2026-12-01-016",
+      "id": "2026-12-01-014",
       "published": "2026-12-01",
       "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
       "category": "vuln",
@@ -338,7 +438,7 @@
       ]
     },
     {
-      "id": "2026-12-01-017",
+      "id": "2026-12-01-015",
       "published": "2026-12-01",
       "title": "CISA warns of hackers using AI tools to target federal agencies",
       "category": "general",
@@ -356,7 +456,7 @@
       ]
     },
     {
-      "id": "2026-12-01-018",
+      "id": "2026-12-01-016",
       "published": "2026-12-01",
       "title": "Xerox replacing UK printer QR labels after old domain serves porn",
       "category": "general",
@@ -374,28 +474,7 @@
       ]
     },
     {
-      "id": "2026-12-01-019",
-      "published": "2026-12-01",
-      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "Anthropic",
-        "safety"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-020",
+      "id": "2026-12-01-017",
       "published": "2026-12-01",
       "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
       "category": "policy",
@@ -412,80 +491,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-001",
-      "published": "2026-11-30",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-      "tags": [
-        "Education"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-002",
-      "published": "2026-11-30",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-003",
-      "published": "2026-11-30",
-      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "pCloud"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-004",
-      "published": "2026-11-30",
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
         }
       ]
     },
