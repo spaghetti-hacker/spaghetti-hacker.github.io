@@ -78,11 +78,11 @@ _Individuazione_della_struttura_minimale:
 La struttura scelta e':
 
 Elemento             Dimensione    Offset
-ELF Header            52 byte       0x00
-Program Header        32 byte       0x34
-Shellcode             35 byte       0x54
-Padding NOP            4 byte       0x77
-Totale               123 byte       0x00-0x7A
+ELF Header           52  byte      0x00
+Program Header       32  byte      0x34
+Shellcode            35  byte      0x54
+Padding NOP          4   byte      0x77
+Totale               123 byte      0x00-0x7A
 
 ;le dimensioni di ELF Header e Program Header corrispondono rispettivamente a sizeof(Elf32_Ehdr)=52 e sizeof(Elf32_Phdr)=32. Lo shellcode inizia quindi all'offset 52+32=84, equivalente a 0x54.
 
