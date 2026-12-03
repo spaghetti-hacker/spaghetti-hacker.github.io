@@ -1,9 +1,69 @@
 {
-  "updated": "2026-12-02T18:25:06Z",
+  "updated": "2026-12-03T07:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-02-001",
+      "published": "2026-12-02",
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Osaic Wealth"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-002",
+      "published": "2026-12-02",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-003",
+      "published": "2026-12-02",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-004",
       "published": "2026-12-02",
       "title": "Chrome 158 Update Patches 229 Vulnerabilities",
       "category": "vuln",
@@ -24,7 +84,7 @@
       ]
     },
     {
-      "id": "2026-12-02-002",
+      "id": "2026-12-02-005",
       "published": "2026-12-02",
       "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
       "category": "breach",
@@ -47,7 +107,7 @@
       ]
     },
     {
-      "id": "2026-12-02-003",
+      "id": "2026-12-02-006",
       "published": "2026-12-02",
       "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
       "category": "breach",
@@ -68,27 +128,43 @@
       ]
     },
     {
-      "id": "2026-12-02-004",
+      "id": "2026-12-02-007",
       "published": "2026-12-02",
-      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
       "tags": [
-        "Data Breaches",
-        "data breach",
-        "Osaic Wealth"
+        "Artificial Intelligence"
       ],
       "cves": [],
       "sources": [
         {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
         }
       ]
     },
     {
-      "id": "2026-12-02-005",
+      "id": "2026-12-02-008",
+      "published": "2026-12-02",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "tags": [
+        "Mobile"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-009",
       "published": "2026-12-02",
       "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
       "category": "general",
@@ -106,7 +182,7 @@
       ]
     },
     {
-      "id": "2026-12-02-006",
+      "id": "2026-12-02-010",
       "published": "2026-12-02",
       "title": "pCloud confirms hackers accessed encrypted password vaults",
       "category": "general",
@@ -124,7 +200,7 @@
       ]
     },
     {
-      "id": "2026-12-02-007",
+      "id": "2026-12-02-011",
       "published": "2026-12-02",
       "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
       "category": "general",
@@ -143,7 +219,7 @@
       ]
     },
     {
-      "id": "2026-12-02-008",
+      "id": "2026-12-02-012",
       "published": "2026-12-02",
       "title": "WhatsApp blocks logins on iPhones running older iOS versions",
       "category": "general",
@@ -161,7 +237,7 @@
       ]
     },
     {
-      "id": "2026-12-02-009",
+      "id": "2026-12-02-013",
       "published": "2026-12-02",
       "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
       "category": "malware",
@@ -184,7 +260,7 @@
       ]
     },
     {
-      "id": "2026-12-02-010",
+      "id": "2026-12-02-014",
       "published": "2026-12-02",
       "title": "HPE warns of hardcoded credentials in Networking COP platform",
       "category": "vuln",
@@ -202,7 +278,7 @@
       ]
     },
     {
-      "id": "2026-12-02-011",
+      "id": "2026-12-02-015",
       "published": "2026-12-02",
       "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
       "category": "general",
@@ -225,7 +301,7 @@
       ]
     },
     {
-      "id": "2026-12-02-012",
+      "id": "2026-12-02-016",
       "published": "2026-12-02",
       "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
       "category": "general",
@@ -248,7 +324,7 @@
       ]
     },
     {
-      "id": "2026-12-02-013",
+      "id": "2026-12-02-017",
       "published": "2026-12-02",
       "title": "FBI warns of scammers impersonating European venture capitalists",
       "category": "general",
@@ -266,7 +342,7 @@
       ]
     },
     {
-      "id": "2026-12-02-014",
+      "id": "2026-12-02-018",
       "published": "2026-12-02",
       "title": "Google upgrades Android security and scam protection features",
       "category": "general",
@@ -284,7 +360,7 @@
       ]
     },
     {
-      "id": "2026-12-02-015",
+      "id": "2026-12-02-019",
       "published": "2026-12-02",
       "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
       "category": "business",
@@ -307,7 +383,7 @@
       ]
     },
     {
-      "id": "2026-12-02-016",
+      "id": "2026-12-02-020",
       "published": "2026-12-02",
       "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
       "category": "business",
@@ -332,42 +408,6 @@
     {
       "id": "2026-12-01-001",
       "published": "2026-12-01",
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-002",
-      "published": "2026-12-01",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-003",
-      "published": "2026-12-01",
       "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -384,7 +424,7 @@
       ]
     },
     {
-      "id": "2026-12-01-004",
+      "id": "2026-12-01-002",
       "published": "2026-12-01",
       "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
       "category": "malware",
@@ -402,7 +442,7 @@
       ]
     },
     {
-      "id": "2026-12-01-005",
+      "id": "2026-12-01-003",
       "published": "2026-12-01",
       "title": "UK probes suspected AI-powered cyberattack on pensions department",
       "category": "general",
@@ -421,7 +461,7 @@
       ]
     },
     {
-      "id": "2026-12-01-006",
+      "id": "2026-12-01-004",
       "published": "2026-12-01",
       "title": "Canada says AI-driven attack breached its export permit system",
       "category": "general",
@@ -436,61 +476,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-007",
-      "published": "2026-12-01",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-008",
-      "published": "2026-12-01",
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-      "tags": [
-        "Google",
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-009",
-      "published": "2026-12-01",
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/"
         }
       ]
     },

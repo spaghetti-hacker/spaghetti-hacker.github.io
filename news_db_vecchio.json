@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:25:03Z",
+  "updated": "2026-12-02T18:25:06Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,24 @@
     {
       "id": "2026-12-02-002",
       "published": "2026-12-02",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-003",
+      "published": "2026-12-02",
       "title": "FBI warns of scammers impersonating European venture capitalists",
       "category": "general",
       "severity": "MEDIUM",
@@ -39,7 +57,7 @@
       ]
     },
     {
-      "id": "2026-12-02-003",
+      "id": "2026-12-02-004",
       "published": "2026-12-02",
       "title": "HPE warns of hardcoded credentials in Networking COP platform",
       "category": "vuln",
@@ -57,7 +75,25 @@
       ]
     },
     {
-      "id": "2026-12-02-004",
+      "id": "2026-12-02-005",
+      "published": "2026-12-02",
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-006",
       "published": "2026-12-02",
       "title": "WhatsApp blocks logins on iPhones running older iOS versions",
       "category": "general",
@@ -75,7 +111,7 @@
       ]
     },
     {
-      "id": "2026-12-02-005",
+      "id": "2026-12-02-007",
       "published": "2026-12-02",
       "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
       "category": "general",
@@ -94,7 +130,7 @@
       ]
     },
     {
-      "id": "2026-12-02-006",
+      "id": "2026-12-02-008",
       "published": "2026-12-02",
       "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
       "category": "breach",
@@ -115,7 +151,7 @@
       ]
     },
     {
-      "id": "2026-12-02-007",
+      "id": "2026-12-02-009",
       "published": "2026-12-02",
       "title": "Chrome 158 Update Patches 229 Vulnerabilities",
       "category": "vuln",
@@ -136,7 +172,7 @@
       ]
     },
     {
-      "id": "2026-12-02-008",
+      "id": "2026-12-02-010",
       "published": "2026-12-02",
       "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
       "category": "general",
@@ -159,13 +195,15 @@
       ]
     },
     {
-      "id": "2026-12-02-009",
+      "id": "2026-12-02-011",
       "published": "2026-12-02",
       "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
       "category": "business",
       "severity": "LOW",
       "summary": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
       "tags": [
+        "Artificial Intelligence",
+        "Cybersecurity Funding",
         "AI",
         "emerge from stealth",
         "funding",
@@ -180,7 +218,7 @@
       ]
     },
     {
-      "id": "2026-12-02-010",
+      "id": "2026-12-02-012",
       "published": "2026-12-02",
       "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
       "category": "breach",
@@ -200,7 +238,7 @@
       ]
     },
     {
-      "id": "2026-12-02-011",
+      "id": "2026-12-02-013",
       "published": "2026-12-02",
       "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
       "category": "breach",
@@ -223,7 +261,30 @@
       ]
     },
     {
-      "id": "2026-12-02-012",
+      "id": "2026-12-02-014",
+      "published": "2026-12-02",
+      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Cybersecurity Funding",
+        "AI",
+        "emerge from stealth",
+        "funding",
+        "Rival Security"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-015",
       "published": "2026-12-02",
       "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
       "category": "malware",
@@ -246,7 +307,7 @@
       ]
     },
     {
-      "id": "2026-12-02-013",
+      "id": "2026-12-02-016",
       "published": "2026-12-02",
       "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
       "category": "general",
