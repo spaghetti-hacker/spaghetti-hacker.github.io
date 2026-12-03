@@ -1,9 +1,149 @@
 {
-  "updated": "2026-12-03T08:25:03Z",
+  "updated": "2026-12-03T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-03-001",
+      "published": "2026-12-03",
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Accenture",
+        "data breach",
+        "Inc Ransom",
+        "Ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-002",
+      "published": "2026-12-03",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-003",
+      "published": "2026-12-03",
+      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "HPE",
+        "patches",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-004",
+      "published": "2026-12-03",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-005",
+      "published": "2026-12-03",
+      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Django",
+        "Django4Shell",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-006",
+      "published": "2026-12-03",
+      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
+      "tags": [
+        "Mobile & Wireless",
+        "Vulnerabilities",
+        "Android",
+        "patches",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-007",
+      "published": "2026-12-03",
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-008",
       "published": "2026-12-03",
       "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
       "category": "general",
@@ -21,23 +161,39 @@
       ]
     },
     {
-      "id": "2026-12-02-001",
-      "published": "2026-12-02",
-      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
+      "id": "2026-12-03-009",
+      "published": "2026-12-03",
+      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
       "tags": [
-        "Data Breaches",
-        "data breach",
-        "Osaic Wealth"
+        "Application Security",
+        "Cybersecurity Funding",
+        "Aikido",
+        "funding",
+        "valuation"
       ],
       "cves": [],
       "sources": [
         {
           "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
-        },
+          "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-001",
+      "published": "2026-12-02",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
@@ -127,27 +283,6 @@
     {
       "id": "2026-12-02-006",
       "published": "2026-12-02",
-      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Government",
-        "Canada",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-007",
-      "published": "2026-12-02",
       "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
       "category": "general",
       "severity": "MEDIUM",
@@ -164,7 +299,7 @@
       ]
     },
     {
-      "id": "2026-12-02-008",
+      "id": "2026-12-02-007",
       "published": "2026-12-02",
       "title": "New TZRat Android malware silently livestreams victims’ screens",
       "category": "malware",
@@ -182,7 +317,7 @@
       ]
     },
     {
-      "id": "2026-12-02-009",
+      "id": "2026-12-02-008",
       "published": "2026-12-02",
       "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
       "category": "general",
@@ -200,7 +335,7 @@
       ]
     },
     {
-      "id": "2026-12-02-010",
+      "id": "2026-12-02-009",
       "published": "2026-12-02",
       "title": "pCloud confirms hackers accessed encrypted password vaults",
       "category": "general",
@@ -218,7 +353,7 @@
       ]
     },
     {
-      "id": "2026-12-02-011",
+      "id": "2026-12-02-010",
       "published": "2026-12-02",
       "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
       "category": "general",
@@ -237,7 +372,7 @@
       ]
     },
     {
-      "id": "2026-12-02-012",
+      "id": "2026-12-02-011",
       "published": "2026-12-02",
       "title": "WhatsApp blocks logins on iPhones running older iOS versions",
       "category": "general",
@@ -255,30 +390,7 @@
       ]
     },
     {
-      "id": "2026-12-02-013",
-      "published": "2026-12-02",
-      "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
-      "tags": [
-        "Malware & Threats",
-        "Mobile & Wireless",
-        "iOS",
-        "iPhone",
-        "malware",
-        "Telegram"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-014",
+      "id": "2026-12-02-012",
       "published": "2026-12-02",
       "title": "HPE warns of hardcoded credentials in Networking COP platform",
       "category": "vuln",
@@ -296,53 +408,7 @@
       ]
     },
     {
-      "id": "2026-12-02-015",
-      "published": "2026-12-02",
-      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Government",
-        "Artex",
-        "CISA",
-        "FBI",
-        "guidance"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-016",
-      "published": "2026-12-02",
-      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "AISI",
-        "GPT-6 Astra",
-        "OpenAI",
-        "OpenAI Astra"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-017",
+      "id": "2026-12-02-013",
       "published": "2026-12-02",
       "title": "FBI warns of scammers impersonating European venture capitalists",
       "category": "general",
@@ -360,7 +426,7 @@
       ]
     },
     {
-      "id": "2026-12-02-018",
+      "id": "2026-12-02-014",
       "published": "2026-12-02",
       "title": "Google upgrades Android security and scam protection features",
       "category": "general",
@@ -378,7 +444,7 @@
       ]
     },
     {
-      "id": "2026-12-02-019",
+      "id": "2026-12-02-015",
       "published": "2026-12-02",
       "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
       "category": "business",
@@ -401,7 +467,7 @@
       ]
     },
     {
-      "id": "2026-12-02-020",
+      "id": "2026-12-02-016",
       "published": "2026-12-02",
       "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
       "category": "business",
@@ -420,79 +486,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-001",
-      "published": "2026-12-01",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-002",
-      "published": "2026-12-01",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-003",
-      "published": "2026-12-01",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Government"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-001",
-      "published": "2026-11-26",
-      "title": "Se l’intelligenza artificiale scrive le nostre cartelle cliniche",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Gli scriba basati su AI promettono di liberare i medici dalle carte, ma possono omettere informazioni importanti, alterare il contenuto delle visite e introdurre errori nelle cartelle cliniche. Spesso è il paziente ad accorgersene per primo.",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "Guerre di Rete",
-          "url": "https://www.guerredirete.it/se-lintelligenza-artificiale-scrive-le-nostre-cartelle-cliniche"
         }
       ]
     }

@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-03T08:25:03Z",
+  "updated": "2026-12-03T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-03-001",
+      "published": "2026-12-03",
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-002",
       "published": "2026-12-03",
       "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
       "category": "general",
@@ -17,6 +35,150 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-003",
+      "published": "2026-12-03",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-004",
+      "published": "2026-12-03",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-005",
+      "published": "2026-12-03",
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Accenture",
+        "data breach",
+        "Inc Ransom",
+        "Ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-006",
+      "published": "2026-12-03",
+      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
+      "tags": [
+        "Application Security",
+        "Cybersecurity Funding",
+        "Aikido",
+        "funding",
+        "valuation"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-007",
+      "published": "2026-12-03",
+      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
+      "tags": [
+        "Mobile & Wireless",
+        "Vulnerabilities",
+        "Android",
+        "patches",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-008",
+      "published": "2026-12-03",
+      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Django",
+        "Django4Shell",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-009",
+      "published": "2026-12-03",
+      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "HPE",
+        "patches",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
         }
       ]
     },
@@ -167,6 +329,24 @@
     {
       "id": "2026-12-02-009",
       "published": "2026-12-02",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-010",
+      "published": "2026-12-02",
       "title": "pCloud confirms hackers accessed encrypted password vaults",
       "category": "general",
       "severity": "MEDIUM",
@@ -183,7 +363,7 @@
       ]
     },
     {
-      "id": "2026-12-02-010",
+      "id": "2026-12-02-011",
       "published": "2026-12-02",
       "title": "WhatsApp blocks logins on iPhones running older iOS versions",
       "category": "general",
@@ -201,7 +381,7 @@
       ]
     },
     {
-      "id": "2026-12-02-011",
+      "id": "2026-12-02-012",
       "published": "2026-12-02",
       "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
       "category": "general",
@@ -220,7 +400,7 @@
       ]
     },
     {
-      "id": "2026-12-02-012",
+      "id": "2026-12-02-013",
       "published": "2026-12-02",
       "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
       "category": "breach",
@@ -241,7 +421,7 @@
       ]
     },
     {
-      "id": "2026-12-02-013",
+      "id": "2026-12-02-014",
       "published": "2026-12-02",
       "title": "Chrome 158 Update Patches 229 Vulnerabilities",
       "category": "vuln",
@@ -262,7 +442,7 @@
       ]
     },
     {
-      "id": "2026-12-02-014",
+      "id": "2026-12-02-015",
       "published": "2026-12-02",
       "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
       "category": "general",
@@ -285,7 +465,7 @@
       ]
     },
     {
-      "id": "2026-12-02-015",
+      "id": "2026-12-02-016",
       "published": "2026-12-02",
       "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
       "category": "business",
@@ -308,7 +488,7 @@
       ]
     },
     {
-      "id": "2026-12-02-016",
+      "id": "2026-12-02-017",
       "published": "2026-12-02",
       "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
       "category": "breach",
@@ -332,7 +512,7 @@
       ]
     },
     {
-      "id": "2026-12-02-017",
+      "id": "2026-12-02-018",
       "published": "2026-12-02",
       "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
       "category": "breach",
@@ -355,7 +535,7 @@
       ]
     },
     {
-      "id": "2026-12-02-018",
+      "id": "2026-12-02-019",
       "published": "2026-12-02",
       "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
       "category": "business",
@@ -378,7 +558,7 @@
       ]
     },
     {
-      "id": "2026-12-02-019",
+      "id": "2026-12-02-020",
       "published": "2026-12-02",
       "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
       "category": "malware",
@@ -401,7 +581,7 @@
       ]
     },
     {
-      "id": "2026-12-02-020",
+      "id": "2026-12-02-021",
       "published": "2026-12-02",
       "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
       "category": "general",
