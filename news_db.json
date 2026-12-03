@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:25:03Z",
+  "updated": "2026-12-03T18:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -59,6 +59,24 @@
     {
       "id": "2026-12-03-004",
       "published": "2026-12-03",
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-005",
+      "published": "2026-12-03",
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
       "category": "breach",
       "severity": "HIGH",
@@ -75,7 +93,7 @@
       ]
     },
     {
-      "id": "2026-12-03-005",
+      "id": "2026-12-03-006",
       "published": "2026-12-03",
       "title": "UK announces ransomware payment ban for public sector orgs",
       "category": "ransomware",
@@ -93,7 +111,7 @@
       ]
     },
     {
-      "id": "2026-12-03-006",
+      "id": "2026-12-03-007",
       "published": "2026-12-03",
       "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
       "category": "breach",
@@ -111,7 +129,7 @@
       ]
     },
     {
-      "id": "2026-12-03-007",
+      "id": "2026-12-03-008",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",
@@ -129,7 +147,7 @@
       ]
     },
     {
-      "id": "2026-12-03-008",
+      "id": "2026-12-03-009",
       "published": "2026-12-03",
       "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
       "category": "ransomware",
@@ -151,7 +169,7 @@
       ]
     },
     {
-      "id": "2026-12-03-009",
+      "id": "2026-12-03-010",
       "published": "2026-12-03",
       "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
       "category": "business",
@@ -173,7 +191,7 @@
       ]
     },
     {
-      "id": "2026-12-03-010",
+      "id": "2026-12-03-011",
       "published": "2026-12-03",
       "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
       "category": "vuln",
@@ -195,7 +213,7 @@
       ]
     },
     {
-      "id": "2026-12-03-011",
+      "id": "2026-12-03-012",
       "published": "2026-12-03",
       "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
       "category": "general",
@@ -215,7 +233,7 @@
       ]
     },
     {
-      "id": "2026-12-03-012",
+      "id": "2026-12-03-013",
       "published": "2026-12-03",
       "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
       "category": "vuln",
@@ -236,7 +254,28 @@
       ]
     },
     {
-      "id": "2026-12-03-013",
+      "id": "2026-12-03-014",
+      "published": "2026-12-03",
+      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+      "category": "apt",
+      "severity": "HIGH",
+      "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+      "tags": [
+        "Malware & Threats",
+        "Nation-State",
+        "China",
+        "China APT"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-015",
       "published": "2026-12-03",
       "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
       "category": "general",
@@ -258,7 +297,7 @@
       ]
     },
     {
-      "id": "2026-12-03-014",
+      "id": "2026-12-03-016",
       "published": "2026-12-03",
       "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
       "category": "vuln",
@@ -371,18 +410,26 @@
     {
       "id": "2026-12-02-006",
       "published": "2026-12-02",
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
       "category": "breach",
       "severity": "HIGH",
-      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
       "tags": [
-        "breach"
+        "Data Breaches",
+        "Ransomware",
+        "data breach",
+        "Foxconn",
+        "WhiteArmor"
       ],
       "cves": [],
       "sources": [
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
         }
       ]
     },
