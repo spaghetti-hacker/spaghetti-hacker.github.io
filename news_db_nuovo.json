@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-03T07:25:04Z",
+  "updated": "2026-12-03T08:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-03-001",
+      "published": "2026-12-03",
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-001",
       "published": "2026-12-02",
@@ -457,25 +475,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-004",
-      "published": "2026-12-01",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Government"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
         }
       ]
     },

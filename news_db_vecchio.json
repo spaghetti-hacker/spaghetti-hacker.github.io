@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:25:06Z",
+  "updated": "2026-12-03T07:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -41,6 +41,42 @@
     {
       "id": "2026-12-02-003",
       "published": "2026-12-02",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-004",
+      "published": "2026-12-02",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-005",
+      "published": "2026-12-02",
       "title": "FBI warns of scammers impersonating European venture capitalists",
       "category": "general",
       "severity": "MEDIUM",
@@ -57,7 +93,25 @@
       ]
     },
     {
-      "id": "2026-12-02-004",
+      "id": "2026-12-02-006",
+      "published": "2026-12-02",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-007",
       "published": "2026-12-02",
       "title": "HPE warns of hardcoded credentials in Networking COP platform",
       "category": "vuln",
@@ -75,7 +129,25 @@
       ]
     },
     {
-      "id": "2026-12-02-005",
+      "id": "2026-12-02-008",
+      "published": "2026-12-02",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "tags": [
+        "Mobile"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-009",
       "published": "2026-12-02",
       "title": "pCloud confirms hackers accessed encrypted password vaults",
       "category": "general",
@@ -93,7 +165,7 @@
       ]
     },
     {
-      "id": "2026-12-02-006",
+      "id": "2026-12-02-010",
       "published": "2026-12-02",
       "title": "WhatsApp blocks logins on iPhones running older iOS versions",
       "category": "general",
@@ -111,7 +183,7 @@
       ]
     },
     {
-      "id": "2026-12-02-007",
+      "id": "2026-12-02-011",
       "published": "2026-12-02",
       "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
       "category": "general",
@@ -130,7 +202,7 @@
       ]
     },
     {
-      "id": "2026-12-02-008",
+      "id": "2026-12-02-012",
       "published": "2026-12-02",
       "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
       "category": "breach",
@@ -151,7 +223,7 @@
       ]
     },
     {
-      "id": "2026-12-02-009",
+      "id": "2026-12-02-013",
       "published": "2026-12-02",
       "title": "Chrome 158 Update Patches 229 Vulnerabilities",
       "category": "vuln",
@@ -172,7 +244,7 @@
       ]
     },
     {
-      "id": "2026-12-02-010",
+      "id": "2026-12-02-014",
       "published": "2026-12-02",
       "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
       "category": "general",
@@ -195,7 +267,7 @@
       ]
     },
     {
-      "id": "2026-12-02-011",
+      "id": "2026-12-02-015",
       "published": "2026-12-02",
       "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
       "category": "business",
@@ -218,7 +290,7 @@
       ]
     },
     {
-      "id": "2026-12-02-012",
+      "id": "2026-12-02-016",
       "published": "2026-12-02",
       "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
       "category": "breach",
@@ -234,11 +306,15 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
         }
       ]
     },
     {
-      "id": "2026-12-02-013",
+      "id": "2026-12-02-017",
       "published": "2026-12-02",
       "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
       "category": "breach",
@@ -261,7 +337,7 @@
       ]
     },
     {
-      "id": "2026-12-02-014",
+      "id": "2026-12-02-018",
       "published": "2026-12-02",
       "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
       "category": "business",
@@ -284,7 +360,7 @@
       ]
     },
     {
-      "id": "2026-12-02-015",
+      "id": "2026-12-02-019",
       "published": "2026-12-02",
       "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
       "category": "malware",
@@ -307,7 +383,7 @@
       ]
     },
     {
-      "id": "2026-12-02-016",
+      "id": "2026-12-02-020",
       "published": "2026-12-02",
       "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
       "category": "general",
@@ -1576,364 +1652,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-001",
-      "published": "2026-11-25",
-      "title": "Microsoft confirms authentication issues after November updates",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-002",
-      "published": "2026-11-25",
-      "title": "Microsoft fixes Microsoft 365 bug blocking access to Office apps",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Earlier this week, Microsoft resolved a known issue that was preventing some Microsoft 365 customers from accessing Office applications. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-003",
-      "published": "2026-11-25",
-      "title": "1Password customer data stolen after employee GitHub account breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-004",
-      "published": "2026-11-25",
-      "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning about a critical vulnerability in Danfoss AK-SM 8xxA Series controllers used by food retailers to manage commercial refrigeration, HVAC, and lighting systems. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-005",
-      "published": "2026-11-25",
-      "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The Drupal security team has confirmed that a critical vulnerability that lets attackers hijack unpatched sites has been actively exploited since at least Thursday. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-006",
-      "published": "2026-11-25",
-      "title": "Hackers reportedly breached CIA intelligence analysis system",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Unknown attackers have reportedly breached an open-source intelligence analysis system at the US Central Intelligence Agency (CIA) [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-007",
-      "published": "2026-11-25",
-      "title": "InfraTrust warns of exploited supply chain flaws in network appliances",
-      "category": "supply-chain",
-      "severity": "HIGH",
-      "summary": "Eclypsium's November InfraTrust report warns that most infrastructure security advisories addressing exploited vulnerabilities over the past month involve flaws in third-party software bundled into products rather than code developed by the vendors themselves. [...]",
-      "tags": [
-        "supply-chain"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-008",
-      "published": "2026-11-25",
-      "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-009",
-      "published": "2026-11-25",
-      "title": "More Pentests Without More Pentesters: Where AI Safely Helps",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Penetration testers spend a significant portion of their engagements on documentation, reporting, and other tasks outside of testing. PentestPad explains how AI can reduce this workload, help teams handle more engagements, and keep sensitive client data within their own infrastructure. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/more-pentests-without-more-pentesters-where-ai-safely-helps/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-010",
-      "published": "2026-11-25",
-      "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-011",
-      "published": "2026-11-25",
-      "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "CISA has added the vulnerability to its KEV catalog and instructed federal agencies to patch it within three days. The post Drupal Flaw Found by Anthropic Scanner Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Vulnerabilities",
-        "Drupal",
-        "exploited",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-012",
-      "published": "2026-11-25",
-      "title": "Ground Truth: CISO Matt Martin on Building a Real Security Program Without an Enterprise Budget",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Matthew Martin is Chief Information Security and Privacy Officer at Western Carolina University. The post Ground Truth: CISO Matt Martin on Building a Real Security Program Without an Enterprise Budget appeared first on SecurityWeek .",
-      "tags": [
-        "CISO Strategy",
-        "CISO"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ground-truth-ciso-matt-martin-on-building-a-real-security-program-without-an-enterprise-budget/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-013",
-      "published": "2026-11-25",
-      "title": "Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Attackers can exploit CVE-2026-131914 to achieve remote code execution via a single web request containing specially crafted data. The post Hackers Exploit Unpatched Flaw in Defunct Idunno AntiCsrf Library appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "Idunno",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-131914"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-014",
-      "published": "2026-11-25",
-      "title": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "A China-linked hacking group chained PHP2Shell with Fragnesia in AI-assisted attacks that hit 25 servers. The post Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Fragnesia",
-        "Linux vulnerability",
-        "Palo Alto Networks",
-        "PAN-OS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-015",
-      "published": "2026-11-25",
-      "title": "Plagiarism Checker Turnitin Investigating Cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The edtech company says the systems are fully operational and safe to use while it investigates the incident. The post Plagiarism Checker Turnitin Investigating Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Incident Response",
-        "cyberattack",
-        "education",
-        "Turnitin"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-016",
-      "published": "2026-11-25",
-      "title": "ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "An account tied to ShinyHunters announced the group’s return, as Okta spots possible links between Inception and ShinyHunters hackers. The post ShinyHunters Claims Comeback, New Inception Group Rejects Alleged Ties appeared first on SecurityWeek .",
-      "tags": [
-        "Cybercrime",
-        "Ransomware",
-        "data leak",
-        "Inception",
-        "ShinyHunters"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/shinyhunters-claims-comeback-new-inception-group-rejects-alleged-ties/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-017",
-      "published": "2026-11-25",
-      "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE. The post Two Newly Disclosed GeoServer Vulnerabilities Under Attack appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "GeoServer",
-        "RCE",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-25-018",
-      "published": "2026-11-25",
-      "title": "US Treasury’s FinCEN Disconnects Systems Following Cyber Incident",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "FinCEN has extended deadlines for filers affected by the disruptions while it is investigating the incident. The post US Treasury’s FinCEN Disconnects Systems Following Cyber Incident appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "cyberattack",
-        "FinCEN",
-        "US Treasury"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/"
         }
       ]
     }

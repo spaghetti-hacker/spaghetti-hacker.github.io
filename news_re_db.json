@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-02T08:10:35Z",
+  "updated": "2026-12-03T08:10:30Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "76bea4bde0",
+      "published": "2026-12-03",
+      "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+      "topic": "malware",
+      "source": "Securelist",
+      "summary": "How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains in Russia.",
+      "tags": [
+        "c2",
+        "backdoor",
+        "implant",
+        "loader",
+        "control flow"
+      ],
+      "cves": [],
+      "read_min": 33,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145"
+        }
+      ]
+    },
     {
       "id": "729d1a5737",
       "published": "2026-12-01",

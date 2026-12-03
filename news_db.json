@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-03T07:25:04Z",
+  "updated": "2026-12-03T08:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-03-001",
+      "published": "2026-12-03",
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-001",
       "published": "2026-12-02",
