@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-03T12:25:04Z",
+  "updated": "2026-12-03T14:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-03-001",
+      "published": "2026-12-03",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-002",
       "published": "2026-12-03",
       "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
       "category": "ransomware",
@@ -25,7 +43,7 @@
       ]
     },
     {
-      "id": "2026-12-03-002",
+      "id": "2026-12-03-003",
       "published": "2026-12-03",
       "title": "UK announces ransomware payment ban for public sector orgs",
       "category": "ransomware",
@@ -43,7 +61,7 @@
       ]
     },
     {
-      "id": "2026-12-03-003",
+      "id": "2026-12-03-004",
       "published": "2026-12-03",
       "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
       "category": "vuln",
@@ -64,7 +82,7 @@
       ]
     },
     {
-      "id": "2026-12-03-004",
+      "id": "2026-12-03-005",
       "published": "2026-12-03",
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
       "category": "breach",
@@ -82,7 +100,85 @@
       ]
     },
     {
-      "id": "2026-12-03-005",
+      "id": "2026-12-03-006",
+      "published": "2026-12-03",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-007",
+      "published": "2026-12-03",
+      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
+      "tags": [
+        "Data Protection",
+        "Government",
+        "NSA",
+        "PQC",
+        "Quantum"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-008",
+      "published": "2026-12-03",
+      "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Ci preoccupiamo di un'intelligenza artificiale che domani potrebbe sfuggire al controllo umano, mentre già oggi affidiamo a sistemi fallibili decisioni dalle conseguenze potenzialmente catastrofiche.",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "Guerre di Rete",
+          "url": "https://www.guerredirete.it/quando-le-allucinazioni-dellai-diventano-un-rischio-militare"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-009",
+      "published": "2026-12-03",
+      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
+      "tags": [
+        "CISO Conversations",
+        "CISO Strategy",
+        "CISO"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-010",
       "published": "2026-12-03",
       "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
       "category": "vuln",
@@ -103,7 +199,7 @@
       ]
     },
     {
-      "id": "2026-12-03-006",
+      "id": "2026-12-03-011",
       "published": "2026-12-03",
       "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
       "category": "vuln",
@@ -125,7 +221,7 @@
       ]
     },
     {
-      "id": "2026-12-03-007",
+      "id": "2026-12-03-012",
       "published": "2026-12-03",
       "title": "Microsoft: November Windows updates break Autodesk cloud sync",
       "category": "general",
@@ -143,7 +239,7 @@
       ]
     },
     {
-      "id": "2026-12-03-008",
+      "id": "2026-12-03-013",
       "published": "2026-12-03",
       "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
       "category": "general",
@@ -161,7 +257,7 @@
       ]
     },
     {
-      "id": "2026-12-03-009",
+      "id": "2026-12-03-014",
       "published": "2026-12-03",
       "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
       "category": "business",
@@ -239,50 +335,6 @@
     {
       "id": "2026-12-02-004",
       "published": "2026-12-02",
-      "title": "Chrome 158 Update Patches 229 Vulnerabilities",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Chrome",
-        "Patch",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-005",
-      "published": "2026-12-02",
-      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Ransomware",
-        "data breach",
-        "healthcare",
-        "Omni Insurance",
-        "Proliance Surgeons"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-006",
-      "published": "2026-12-02",
       "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
       "category": "general",
       "severity": "MEDIUM",
@@ -299,7 +351,7 @@
       ]
     },
     {
-      "id": "2026-12-02-007",
+      "id": "2026-12-02-005",
       "published": "2026-12-02",
       "title": "New TZRat Android malware silently livestreams victims’ screens",
       "category": "malware",
@@ -317,7 +369,7 @@
       ]
     },
     {
-      "id": "2026-12-02-008",
+      "id": "2026-12-02-006",
       "published": "2026-12-02",
       "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
       "category": "general",
@@ -335,7 +387,7 @@
       ]
     },
     {
-      "id": "2026-12-02-009",
+      "id": "2026-12-02-007",
       "published": "2026-12-02",
       "title": "pCloud confirms hackers accessed encrypted password vaults",
       "category": "general",
@@ -353,7 +405,7 @@
       ]
     },
     {
-      "id": "2026-12-02-010",
+      "id": "2026-12-02-008",
       "published": "2026-12-02",
       "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
       "category": "general",
@@ -372,7 +424,7 @@
       ]
     },
     {
-      "id": "2026-12-02-011",
+      "id": "2026-12-02-009",
       "published": "2026-12-02",
       "title": "WhatsApp blocks logins on iPhones running older iOS versions",
       "category": "general",
@@ -390,7 +442,7 @@
       ]
     },
     {
-      "id": "2026-12-02-012",
+      "id": "2026-12-02-010",
       "published": "2026-12-02",
       "title": "HPE warns of hardcoded credentials in Networking COP platform",
       "category": "vuln",
@@ -408,43 +460,7 @@
       ]
     },
     {
-      "id": "2026-12-02-013",
-      "published": "2026-12-02",
-      "title": "FBI warns of scammers impersonating European venture capitalists",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-      "tags": [
-        "CryptoCurrency"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-014",
-      "published": "2026-12-02",
-      "title": "Google upgrades Android security and scam protection features",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
-      "tags": [
-        "Google"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-015",
+      "id": "2026-12-02-011",
       "published": "2026-12-02",
       "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
       "category": "business",
@@ -467,7 +483,7 @@
       ]
     },
     {
-      "id": "2026-12-02-016",
+      "id": "2026-12-02-012",
       "published": "2026-12-02",
       "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
       "category": "business",
