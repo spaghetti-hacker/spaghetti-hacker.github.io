@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:25:04Z",
+  "updated": "2026-12-04T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -160,6 +160,65 @@
     {
       "id": "2026-12-04-009",
       "published": "2026-12-04",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-010",
+      "published": "2026-12-04",
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Protection",
+        "Management & Strategy",
+        "AI",
+        "encryption",
+        "Feedback Friday"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-011",
+      "published": "2026-12-04",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "tags": [
+        "Healthcare"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-012",
+      "published": "2026-12-04",
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -182,7 +241,7 @@
       ]
     },
     {
-      "id": "2026-12-04-010",
+      "id": "2026-12-04-013",
       "published": "2026-12-04",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "category": "general",
@@ -317,24 +376,6 @@
     {
       "id": "2026-12-03-007",
       "published": "2026-12-03",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-008",
-      "published": "2026-12-03",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "category": "general",
       "severity": "MEDIUM",
@@ -351,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-03-009",
+      "id": "2026-12-03-008",
       "published": "2026-12-03",
       "title": "American Bar Association battles AI-powered cyberattack",
       "category": "general",
@@ -369,7 +410,7 @@
       ]
     },
     {
-      "id": "2026-12-03-010",
+      "id": "2026-12-03-009",
       "published": "2026-12-03",
       "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
       "category": "malware",
@@ -387,7 +428,7 @@
       ]
     },
     {
-      "id": "2026-12-03-011",
+      "id": "2026-12-03-010",
       "published": "2026-12-03",
       "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
       "category": "general",
@@ -405,7 +446,7 @@
       ]
     },
     {
-      "id": "2026-12-03-012",
+      "id": "2026-12-03-011",
       "published": "2026-12-03",
       "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
       "category": "general",
@@ -427,7 +468,7 @@
       ]
     },
     {
-      "id": "2026-12-03-013",
+      "id": "2026-12-03-012",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",
@@ -441,44 +482,6 @@
         {
           "title": "Guerre di Rete",
           "url": "https://www.guerredirete.it/quando-le-allucinazioni-dellai-diventano-un-rischio-militare"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-014",
-      "published": "2026-12-03",
-      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
-      "tags": [
-        "CISO Conversations",
-        "CISO Strategy",
-        "CISO"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-015",
-      "published": "2026-12-03",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
         }
       ]
     }

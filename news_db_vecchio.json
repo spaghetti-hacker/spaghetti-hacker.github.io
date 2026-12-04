@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:25:03Z",
+  "updated": "2026-12-04T12:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -41,6 +41,80 @@
     {
       "id": "2026-12-04-003",
       "published": "2026-12-04",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-004",
+      "published": "2026-12-04",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-005",
+      "published": "2026-12-04",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-006",
+      "published": "2026-12-04",
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Acquia",
+        "data breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-007",
+      "published": "2026-12-04",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -57,6 +131,71 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-008",
+      "published": "2026-12-04",
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "DoorDash"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-009",
+      "published": "2026-12-04",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "JetBrains",
+        "TeamCity",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-010",
+      "published": "2026-12-04",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "Ransomware",
+        "ban",
+        "UK"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
         }
       ]
     },

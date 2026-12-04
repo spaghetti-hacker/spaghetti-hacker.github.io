@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:25:04Z",
+  "updated": "2026-12-04T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -59,6 +59,24 @@
     {
       "id": "2026-12-04-004",
       "published": "2026-12-04",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-005",
+      "published": "2026-12-04",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "category": "general",
       "severity": "MEDIUM",
@@ -75,7 +93,25 @@
       ]
     },
     {
-      "id": "2026-12-04-005",
+      "id": "2026-12-04-006",
+      "published": "2026-12-04",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "tags": [
+        "Healthcare"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-007",
       "published": "2026-12-04",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "category": "breach",
@@ -93,7 +129,7 @@
       ]
     },
     {
-      "id": "2026-12-04-006",
+      "id": "2026-12-04-008",
       "published": "2026-12-04",
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "category": "breach",
@@ -113,7 +149,7 @@
       ]
     },
     {
-      "id": "2026-12-04-007",
+      "id": "2026-12-04-009",
       "published": "2026-12-04",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "category": "vuln",
@@ -135,7 +171,7 @@
       ]
     },
     {
-      "id": "2026-12-04-008",
+      "id": "2026-12-04-010",
       "published": "2026-12-04",
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
       "category": "breach",
@@ -155,7 +191,30 @@
       ]
     },
     {
-      "id": "2026-12-04-009",
+      "id": "2026-12-04-011",
+      "published": "2026-12-04",
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Protection",
+        "Management & Strategy",
+        "AI",
+        "encryption",
+        "Feedback Friday"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-012",
       "published": "2026-12-04",
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "category": "vuln",
@@ -179,7 +238,7 @@
       ]
     },
     {
-      "id": "2026-12-04-010",
+      "id": "2026-12-04-013",
       "published": "2026-12-04",
       "title": "UK Advances Targeted Ransomware Payment Ban",
       "category": "ransomware",
