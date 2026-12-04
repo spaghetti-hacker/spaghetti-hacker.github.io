@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-04T07:25:03Z",
+  "updated": "2026-12-04T08:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-04-001",
+      "published": "2026-12-04",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-002",
       "published": "2026-12-04",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "category": "breach",
@@ -17,6 +35,28 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-003",
+      "published": "2026-12-04",
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Acronis",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
         }
       ]
     },

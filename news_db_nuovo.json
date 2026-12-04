@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-04T08:25:03Z",
+  "updated": "2026-12-04T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-04-001",
+      "published": "2026-12-04",
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-002",
       "published": "2026-12-04",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "category": "vuln",
@@ -25,7 +43,7 @@
       ]
     },
     {
-      "id": "2026-12-04-002",
+      "id": "2026-12-04-003",
       "published": "2026-12-04",
       "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
       "category": "vuln",
@@ -43,7 +61,86 @@
       ]
     },
     {
-      "id": "2026-12-04-003",
+      "id": "2026-12-04-004",
+      "published": "2026-12-04",
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "DoorDash"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-005",
+      "published": "2026-12-04",
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Acquia",
+        "data breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-006",
+      "published": "2026-12-04",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "Ransomware",
+        "ban",
+        "UK"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-007",
+      "published": "2026-12-04",
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-008",
       "published": "2026-12-04",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "category": "breach",
@@ -57,6 +154,48 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-009",
+      "published": "2026-12-04",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "JetBrains",
+        "TeamCity",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-010",
+      "published": "2026-12-04",
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
         }
       ]
     },
@@ -160,28 +299,6 @@
     {
       "id": "2026-12-03-006",
       "published": "2026-12-03",
-      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Accenture",
-        "data breach",
-        "Inc Ransom",
-        "Ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-007",
-      "published": "2026-12-03",
       "title": "UK announces ransomware payment ban for public sector orgs",
       "category": "ransomware",
       "severity": "HIGH",
@@ -198,28 +315,7 @@
       ]
     },
     {
-      "id": "2026-12-03-008",
-      "published": "2026-12-03",
-      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "HPE",
-        "patches",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-009",
+      "id": "2026-12-03-007",
       "published": "2026-12-03",
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
       "category": "breach",
@@ -237,7 +333,7 @@
       ]
     },
     {
-      "id": "2026-12-03-010",
+      "id": "2026-12-03-008",
       "published": "2026-12-03",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "category": "general",
@@ -255,7 +351,7 @@
       ]
     },
     {
-      "id": "2026-12-03-011",
+      "id": "2026-12-03-009",
       "published": "2026-12-03",
       "title": "American Bar Association battles AI-powered cyberattack",
       "category": "general",
@@ -273,7 +369,7 @@
       ]
     },
     {
-      "id": "2026-12-03-012",
+      "id": "2026-12-03-010",
       "published": "2026-12-03",
       "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
       "category": "malware",
@@ -291,7 +387,7 @@
       ]
     },
     {
-      "id": "2026-12-03-013",
+      "id": "2026-12-03-011",
       "published": "2026-12-03",
       "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
       "category": "general",
@@ -309,7 +405,7 @@
       ]
     },
     {
-      "id": "2026-12-03-014",
+      "id": "2026-12-03-012",
       "published": "2026-12-03",
       "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
       "category": "general",
@@ -331,7 +427,7 @@
       ]
     },
     {
-      "id": "2026-12-03-015",
+      "id": "2026-12-03-013",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",
@@ -349,7 +445,7 @@
       ]
     },
     {
-      "id": "2026-12-03-016",
+      "id": "2026-12-03-014",
       "published": "2026-12-03",
       "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
       "category": "general",
@@ -369,50 +465,7 @@
       ]
     },
     {
-      "id": "2026-12-03-017",
-      "published": "2026-12-03",
-      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Django",
-        "Django4Shell",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-018",
-      "published": "2026-12-03",
-      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
-      "tags": [
-        "Mobile & Wireless",
-        "Vulnerabilities",
-        "Android",
-        "patches",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-019",
+      "id": "2026-12-03-015",
       "published": "2026-12-03",
       "title": "Microsoft: November Windows updates break Autodesk cloud sync",
       "category": "general",
@@ -426,82 +479,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-020",
-      "published": "2026-12-03",
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-021",
-      "published": "2026-12-03",
-      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
-      "tags": [
-        "Application Security",
-        "Cybersecurity Funding",
-        "Aikido",
-        "funding",
-        "valuation"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-001",
-      "published": "2026-12-02",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-002",
-      "published": "2026-12-02",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
         }
       ]
     }
