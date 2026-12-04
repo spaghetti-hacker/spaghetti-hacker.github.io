@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:25:04Z",
+  "updated": "2026-12-04T18:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -160,6 +160,42 @@
     {
       "id": "2026-12-04-009",
       "published": "2026-12-04",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "tags": [
+        "Google"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-010",
+      "published": "2026-12-04",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-011",
+      "published": "2026-12-04",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "category": "malware",
       "severity": "MEDIUM",
@@ -176,7 +212,7 @@
       ]
     },
     {
-      "id": "2026-12-04-010",
+      "id": "2026-12-04-012",
       "published": "2026-12-04",
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "category": "general",
@@ -199,7 +235,7 @@
       ]
     },
     {
-      "id": "2026-12-04-011",
+      "id": "2026-12-04-013",
       "published": "2026-12-04",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
       "category": "vuln",
@@ -217,7 +253,7 @@
       ]
     },
     {
-      "id": "2026-12-04-012",
+      "id": "2026-12-04-014",
       "published": "2026-12-04",
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "category": "vuln",
@@ -241,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-04-013",
+      "id": "2026-12-04-015",
       "published": "2026-12-04",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "category": "general",
@@ -340,42 +376,6 @@
     {
       "id": "2026-12-03-005",
       "published": "2026-12-03",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-006",
-      "published": "2026-12-03",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-007",
-      "published": "2026-12-03",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "category": "general",
       "severity": "MEDIUM",
@@ -392,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-03-008",
+      "id": "2026-12-03-006",
       "published": "2026-12-03",
       "title": "American Bar Association battles AI-powered cyberattack",
       "category": "general",
@@ -410,7 +410,7 @@
       ]
     },
     {
-      "id": "2026-12-03-009",
+      "id": "2026-12-03-007",
       "published": "2026-12-03",
       "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
       "category": "malware",
@@ -428,7 +428,7 @@
       ]
     },
     {
-      "id": "2026-12-03-010",
+      "id": "2026-12-03-008",
       "published": "2026-12-03",
       "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
       "category": "general",
@@ -446,29 +446,7 @@
       ]
     },
     {
-      "id": "2026-12-03-011",
-      "published": "2026-12-03",
-      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
-      "tags": [
-        "Data Protection",
-        "Government",
-        "NSA",
-        "PQC",
-        "Quantum"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-012",
+      "id": "2026-12-03-009",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",
