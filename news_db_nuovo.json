@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-04T07:25:03Z",
+  "updated": "2026-12-04T08:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-04-001",
+      "published": "2026-12-04",
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Acronis",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-002",
+      "published": "2026-12-04",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-003",
       "published": "2026-12-04",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "category": "breach",
@@ -462,47 +502,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-003",
-      "published": "2026-12-02",
-      "title": "New TZRat Android malware silently livestreams victims’ screens",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
-      "tags": [
-        "Mobile"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-004",
-      "published": "2026-12-02",
-      "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Cybersecurity Funding",
-        "AI",
-        "emerge from stealth",
-        "funding",
-        "Rival Security"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/"
         }
       ]
     }

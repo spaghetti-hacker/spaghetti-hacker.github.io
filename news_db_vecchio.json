@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-03T18:25:04Z",
+  "updated": "2026-12-04T07:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-04-001",
+      "published": "2026-12-04",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+        }
+      ]
+    },
     {
       "id": "2026-12-03-001",
       "published": "2026-12-03",
@@ -41,6 +59,60 @@
     {
       "id": "2026-12-03-003",
       "published": "2026-12-03",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+      "tags": [
+        "Legal"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-004",
+      "published": "2026-12-03",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-005",
+      "published": "2026-12-03",
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-006",
+      "published": "2026-12-03",
       "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
       "category": "general",
       "severity": "MEDIUM",
@@ -57,7 +129,25 @@
       ]
     },
     {
-      "id": "2026-12-03-004",
+      "id": "2026-12-03-007",
+      "published": "2026-12-03",
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-008",
       "published": "2026-12-03",
       "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
       "category": "malware",
@@ -75,7 +165,7 @@
       ]
     },
     {
-      "id": "2026-12-03-005",
+      "id": "2026-12-03-009",
       "published": "2026-12-03",
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
       "category": "breach",
@@ -93,7 +183,7 @@
       ]
     },
     {
-      "id": "2026-12-03-006",
+      "id": "2026-12-03-010",
       "published": "2026-12-03",
       "title": "UK announces ransomware payment ban for public sector orgs",
       "category": "ransomware",
@@ -111,7 +201,7 @@
       ]
     },
     {
-      "id": "2026-12-03-007",
+      "id": "2026-12-03-011",
       "published": "2026-12-03",
       "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
       "category": "breach",
@@ -129,7 +219,7 @@
       ]
     },
     {
-      "id": "2026-12-03-008",
+      "id": "2026-12-03-012",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",
@@ -147,7 +237,7 @@
       ]
     },
     {
-      "id": "2026-12-03-009",
+      "id": "2026-12-03-013",
       "published": "2026-12-03",
       "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
       "category": "ransomware",
@@ -169,7 +259,7 @@
       ]
     },
     {
-      "id": "2026-12-03-010",
+      "id": "2026-12-03-014",
       "published": "2026-12-03",
       "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
       "category": "business",
@@ -191,7 +281,7 @@
       ]
     },
     {
-      "id": "2026-12-03-011",
+      "id": "2026-12-03-015",
       "published": "2026-12-03",
       "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
       "category": "vuln",
@@ -213,7 +303,7 @@
       ]
     },
     {
-      "id": "2026-12-03-012",
+      "id": "2026-12-03-016",
       "published": "2026-12-03",
       "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
       "category": "general",
@@ -233,7 +323,7 @@
       ]
     },
     {
-      "id": "2026-12-03-013",
+      "id": "2026-12-03-017",
       "published": "2026-12-03",
       "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
       "category": "vuln",
@@ -254,7 +344,29 @@
       ]
     },
     {
-      "id": "2026-12-03-014",
+      "id": "2026-12-03-018",
+      "published": "2026-12-03",
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Ransomware",
+        "data breach",
+        "Foxconn",
+        "WhiteArmor"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-019",
       "published": "2026-12-03",
       "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
       "category": "apt",
@@ -275,7 +387,7 @@
       ]
     },
     {
-      "id": "2026-12-03-015",
+      "id": "2026-12-03-020",
       "published": "2026-12-03",
       "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
       "category": "general",
@@ -297,7 +409,7 @@
       ]
     },
     {
-      "id": "2026-12-03-016",
+      "id": "2026-12-03-021",
       "published": "2026-12-03",
       "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
       "category": "vuln",
@@ -1794,205 +1906,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-001",
-      "published": "2026-11-26",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "tags": [
-        "Apple"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-002",
-      "published": "2026-11-26",
-      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-003",
-      "published": "2026-11-26",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-004",
-      "published": "2026-11-26",
-      "title": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "A new version of the SYS01 infostealer malware delivered through Meta ads is enrolling browsers into enterprise-style management to force the installation of an extension that steals sensitive data, including Gmail and Outlook emails. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-005",
-      "published": "2026-11-26",
-      "title": "Se l’intelligenza artificiale scrive le nostre cartelle cliniche",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Gli scriba basati su AI promettono di liberare i medici dalle carte, ma possono omettere informazioni importanti, alterare il contenuto delle visite e introdurre errori nelle cartelle cliniche. Spesso è il paziente ad accorgersene per primo.",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "Guerre di Rete",
-          "url": "https://www.guerredirete.it/se-lintelligenza-artificiale-scrive-le-nostre-cartelle-cliniche"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-006",
-      "published": "2026-11-26",
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "1Password",
-        "data breach",
-        "source code"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-007",
-      "published": "2026-11-26",
-      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Juniper",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-103406"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-008",
-      "published": "2026-11-26",
-      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Drupal",
-        "exploited",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-009",
-      "published": "2026-11-26",
-      "title": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’ appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "FIFA"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-26-010",
-      "published": "2026-11-26",
-      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "MiCollab",
-        "Mitel",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
         }
       ]
     }
