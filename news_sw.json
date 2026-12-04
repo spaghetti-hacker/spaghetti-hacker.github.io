@@ -3,6 +3,11 @@
  "updated": "2026-12-04",
  "items": [
   {
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "date": "2026-12-04"
+  },
+  {
    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
    "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
    "date": "2026-12-04"
@@ -45,11 +50,6 @@
   {
    "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
    "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-   "link": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
    "date": "2026-12-03"
   }
  ]
