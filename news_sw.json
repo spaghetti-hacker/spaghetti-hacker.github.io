@@ -3,6 +3,16 @@
  "updated": "2026-12-04",
  "items": [
   {
+   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+   "date": "2026-12-04"
+  },
+  {
+   "title": "UK Advances Targeted Ransomware Payment Ban",
+   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+   "date": "2026-12-04"
+  },
+  {
    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
    "date": "2026-12-04"
@@ -40,16 +50,6 @@
   {
    "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
    "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-   "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-   "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
    "date": "2026-12-03"
   }
  ]
