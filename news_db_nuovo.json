@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:25:03Z",
+  "updated": "2026-12-05T12:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -63,6 +63,34 @@
     {
       "id": "2026-12-04-004",
       "published": "2026-12-04",
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "JetBrains",
+        "TeamCity",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-005",
+      "published": "2026-12-04",
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
       "category": "breach",
       "severity": "HIGH",
@@ -81,7 +109,7 @@
       ]
     },
     {
-      "id": "2026-12-04-005",
+      "id": "2026-12-04-006",
       "published": "2026-12-04",
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "category": "breach",
@@ -101,7 +129,7 @@
       ]
     },
     {
-      "id": "2026-12-04-006",
+      "id": "2026-12-04-007",
       "published": "2026-12-04",
       "title": "UK Advances Targeted Ransomware Payment Ban",
       "category": "ransomware",
@@ -122,7 +150,7 @@
       ]
     },
     {
-      "id": "2026-12-04-007",
+      "id": "2026-12-04-008",
       "published": "2026-12-04",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "category": "breach",
@@ -140,7 +168,7 @@
       ]
     },
     {
-      "id": "2026-12-04-008",
+      "id": "2026-12-04-009",
       "published": "2026-12-04",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "category": "breach",
@@ -158,7 +186,25 @@
       ]
     },
     {
-      "id": "2026-12-04-009",
+      "id": "2026-12-04-010",
+      "published": "2026-12-04",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-011",
       "published": "2026-12-04",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "category": "general",
@@ -176,7 +222,7 @@
       ]
     },
     {
-      "id": "2026-12-04-010",
+      "id": "2026-12-04-012",
       "published": "2026-12-04",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
       "category": "general",
@@ -194,7 +240,7 @@
       ]
     },
     {
-      "id": "2026-12-04-011",
+      "id": "2026-12-04-013",
       "published": "2026-12-04",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "category": "malware",
@@ -212,7 +258,7 @@
       ]
     },
     {
-      "id": "2026-12-04-012",
+      "id": "2026-12-04-014",
       "published": "2026-12-04",
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "category": "general",
@@ -235,7 +281,7 @@
       ]
     },
     {
-      "id": "2026-12-04-013",
+      "id": "2026-12-04-015",
       "published": "2026-12-04",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
       "category": "vuln",
@@ -253,31 +299,7 @@
       ]
     },
     {
-      "id": "2026-12-04-014",
-      "published": "2026-12-04",
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "JetBrains",
-        "TeamCity",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-136858"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-015",
+      "id": "2026-12-04-016",
       "published": "2026-12-04",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "category": "general",
@@ -411,42 +433,6 @@
     },
     {
       "id": "2026-12-03-007",
-      "published": "2026-12-03",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-008",
-      "published": "2026-12-03",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-009",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",

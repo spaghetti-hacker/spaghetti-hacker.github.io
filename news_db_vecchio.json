@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:25:04Z",
+  "updated": "2026-12-04T18:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -41,6 +41,24 @@
     {
       "id": "2026-12-04-003",
       "published": "2026-12-04",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "tags": [
+        "Google"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-004",
+      "published": "2026-12-04",
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -57,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-04-004",
+      "id": "2026-12-04-005",
       "published": "2026-12-04",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "category": "malware",
@@ -75,7 +93,7 @@
       ]
     },
     {
-      "id": "2026-12-04-005",
+      "id": "2026-12-04-006",
       "published": "2026-12-04",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "category": "general",
@@ -93,7 +111,7 @@
       ]
     },
     {
-      "id": "2026-12-04-006",
+      "id": "2026-12-04-007",
       "published": "2026-12-04",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
       "category": "vuln",
@@ -111,7 +129,25 @@
       ]
     },
     {
-      "id": "2026-12-04-007",
+      "id": "2026-12-04-008",
+      "published": "2026-12-04",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-009",
       "published": "2026-12-04",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "category": "breach",
@@ -129,7 +165,7 @@
       ]
     },
     {
-      "id": "2026-12-04-008",
+      "id": "2026-12-04-010",
       "published": "2026-12-04",
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "category": "breach",
@@ -149,7 +185,7 @@
       ]
     },
     {
-      "id": "2026-12-04-009",
+      "id": "2026-12-04-011",
       "published": "2026-12-04",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "category": "vuln",
@@ -171,7 +207,7 @@
       ]
     },
     {
-      "id": "2026-12-04-010",
+      "id": "2026-12-04-012",
       "published": "2026-12-04",
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
       "category": "breach",
@@ -191,7 +227,7 @@
       ]
     },
     {
-      "id": "2026-12-04-011",
+      "id": "2026-12-04-013",
       "published": "2026-12-04",
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "category": "general",
@@ -214,7 +250,7 @@
       ]
     },
     {
-      "id": "2026-12-04-012",
+      "id": "2026-12-04-014",
       "published": "2026-12-04",
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "category": "vuln",
@@ -238,7 +274,7 @@
       ]
     },
     {
-      "id": "2026-12-04-013",
+      "id": "2026-12-04-015",
       "published": "2026-12-04",
       "title": "UK Advances Targeted Ransomware Payment Ban",
       "category": "ransomware",
