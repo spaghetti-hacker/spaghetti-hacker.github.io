@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-05T14:25:04Z",
+  "updated": "2026-12-05T18:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-05-001",
+      "published": "2026-12-05",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-002",
       "published": "2026-12-05",
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
       "category": "general",
@@ -337,24 +355,6 @@
     {
       "id": "2026-12-03-001",
       "published": "2026-12-03",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-002",
-      "published": "2026-12-03",
       "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
       "category": "ransomware",
       "severity": "HIGH",
@@ -375,7 +375,7 @@
       ]
     },
     {
-      "id": "2026-12-03-003",
+      "id": "2026-12-03-002",
       "published": "2026-12-03",
       "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
       "category": "apt",
@@ -396,7 +396,7 @@
       ]
     },
     {
-      "id": "2026-12-03-004",
+      "id": "2026-12-03-003",
       "published": "2026-12-03",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "category": "general",
@@ -414,7 +414,7 @@
       ]
     },
     {
-      "id": "2026-12-03-005",
+      "id": "2026-12-03-004",
       "published": "2026-12-03",
       "title": "American Bar Association battles AI-powered cyberattack",
       "category": "general",
@@ -432,7 +432,7 @@
       ]
     },
     {
-      "id": "2026-12-03-006",
+      "id": "2026-12-03-005",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",
