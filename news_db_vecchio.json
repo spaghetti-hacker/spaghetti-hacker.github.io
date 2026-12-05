@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:25:04Z",
+  "updated": "2026-12-05T18:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -17,6 +17,24 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-002",
+      "published": "2026-12-05",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
         }
       ]
     },

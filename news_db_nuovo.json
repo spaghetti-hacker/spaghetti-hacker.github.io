@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-05T18:25:03Z",
+  "updated": "2026-12-05T20:25:12Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-05-001",
+      "published": "2026-12-05",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-002",
+      "published": "2026-12-05",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-003",
       "published": "2026-12-05",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "category": "malware",
@@ -21,7 +57,7 @@
       ]
     },
     {
-      "id": "2026-12-05-002",
+      "id": "2026-12-05-004",
       "published": "2026-12-05",
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
       "category": "general",
@@ -377,27 +413,6 @@
     {
       "id": "2026-12-03-002",
       "published": "2026-12-03",
-      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-      "category": "apt",
-      "severity": "HIGH",
-      "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
-      "tags": [
-        "Malware & Threats",
-        "Nation-State",
-        "China",
-        "China APT"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-003",
-      "published": "2026-12-03",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "category": "general",
       "severity": "MEDIUM",
@@ -414,25 +429,7 @@
       ]
     },
     {
-      "id": "2026-12-03-004",
-      "published": "2026-12-03",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "tags": [
-        "Legal"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-005",
+      "id": "2026-12-03-003",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",
