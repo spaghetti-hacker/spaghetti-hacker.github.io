@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:25:03Z",
+  "updated": "2026-12-05T12:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -59,6 +59,24 @@
     {
       "id": "2026-12-04-004",
       "published": "2026-12-04",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-005",
+      "published": "2026-12-04",
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -75,7 +93,7 @@
       ]
     },
     {
-      "id": "2026-12-04-005",
+      "id": "2026-12-04-006",
       "published": "2026-12-04",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "category": "malware",
@@ -93,7 +111,7 @@
       ]
     },
     {
-      "id": "2026-12-04-006",
+      "id": "2026-12-04-007",
       "published": "2026-12-04",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "category": "general",
@@ -111,7 +129,7 @@
       ]
     },
     {
-      "id": "2026-12-04-007",
+      "id": "2026-12-04-008",
       "published": "2026-12-04",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
       "category": "vuln",
@@ -129,7 +147,7 @@
       ]
     },
     {
-      "id": "2026-12-04-008",
+      "id": "2026-12-04-009",
       "published": "2026-12-04",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
       "category": "general",
@@ -147,7 +165,7 @@
       ]
     },
     {
-      "id": "2026-12-04-009",
+      "id": "2026-12-04-010",
       "published": "2026-12-04",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "category": "breach",
@@ -165,7 +183,7 @@
       ]
     },
     {
-      "id": "2026-12-04-010",
+      "id": "2026-12-04-011",
       "published": "2026-12-04",
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "category": "breach",
@@ -185,7 +203,7 @@
       ]
     },
     {
-      "id": "2026-12-04-011",
+      "id": "2026-12-04-012",
       "published": "2026-12-04",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "category": "vuln",
@@ -207,7 +225,7 @@
       ]
     },
     {
-      "id": "2026-12-04-012",
+      "id": "2026-12-04-013",
       "published": "2026-12-04",
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
       "category": "breach",
@@ -227,7 +245,7 @@
       ]
     },
     {
-      "id": "2026-12-04-013",
+      "id": "2026-12-04-014",
       "published": "2026-12-04",
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "category": "general",
@@ -250,11 +268,11 @@
       ]
     },
     {
-      "id": "2026-12-04-014",
+      "id": "2026-12-04-015",
       "published": "2026-12-04",
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "category": "vuln",
-      "severity": "MEDIUM",
+      "severity": "HIGH",
       "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
       "tags": [
         "Vulnerabilities",
@@ -270,11 +288,15 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
         }
       ]
     },
     {
-      "id": "2026-12-04-015",
+      "id": "2026-12-04-016",
       "published": "2026-12-04",
       "title": "UK Advances Targeted Ransomware Payment Ban",
       "category": "ransomware",
@@ -1929,257 +1951,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-001",
-      "published": "2026-11-27",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-002",
-      "published": "2026-11-27",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-003",
-      "published": "2026-11-27",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-004",
-      "published": "2026-11-27",
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-005",
-      "published": "2026-11-27",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-99362"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-006",
-      "published": "2026-11-27",
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-007",
-      "published": "2026-11-27",
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-008",
-      "published": "2026-11-27",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-009",
-      "published": "2026-11-27",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-010",
-      "published": "2026-11-27",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-011",
-      "published": "2026-11-27",
-      "title": "100,000 Potentially Impacted by Colorado Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Colorado",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-012",
-      "published": "2026-11-27",
-      "title": "Hex Package Manager Warns of Potential Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Vulnerabilities",
-        "data breach",
-        "Elixir and Erlang",
-        "exploited",
-        "Hex"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-27-013",
-      "published": "2026-11-27",
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "cyberattack",
-        "data breach",
-        "SAP"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/"
         }
       ]
     }

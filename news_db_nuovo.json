@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-05T12:25:03Z",
+  "updated": "2026-12-05T14:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-05-001",
+      "published": "2026-12-05",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "[...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-001",
       "published": "2026-12-04",
@@ -337,24 +355,6 @@
     {
       "id": "2026-12-03-002",
       "published": "2026-12-03",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "tags": [
-        "Linux"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-003",
-      "published": "2026-12-03",
       "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
       "category": "ransomware",
       "severity": "HIGH",
@@ -375,7 +375,7 @@
       ]
     },
     {
-      "id": "2026-12-03-004",
+      "id": "2026-12-03-003",
       "published": "2026-12-03",
       "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
       "category": "apt",
@@ -396,7 +396,7 @@
       ]
     },
     {
-      "id": "2026-12-03-005",
+      "id": "2026-12-03-004",
       "published": "2026-12-03",
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "category": "general",
@@ -414,7 +414,7 @@
       ]
     },
     {
-      "id": "2026-12-03-006",
+      "id": "2026-12-03-005",
       "published": "2026-12-03",
       "title": "American Bar Association battles AI-powered cyberattack",
       "category": "general",
@@ -432,7 +432,7 @@
       ]
     },
     {
-      "id": "2026-12-03-007",
+      "id": "2026-12-03-006",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",

@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-05T12:25:03Z",
+  "updated": "2026-12-05T14:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-05-001",
+      "published": "2026-12-05",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "[...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-001",
       "published": "2026-12-04",
