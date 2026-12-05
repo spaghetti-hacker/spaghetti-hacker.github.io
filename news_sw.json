@@ -1,5 +1,5 @@
 {
- "source": "GENERAL",
+ "source": "VULNERABILITIES",
  "updated": "2026-12-05",
  "items": [
   {
@@ -8,33 +8,8 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "date": "2026-12-04"
-  },
-  {
    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
    "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "UK Advances Targeted Ransomware Payment Ban",
-   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
    "date": "2026-12-04"
   },
   {
@@ -43,14 +18,39 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
    "date": "2026-12-03"
   },
   {
-   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-   "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+   "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
    "date": "2026-12-03"
+  },
+  {
+   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+   "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+   "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+   "date": "2026-12-01"
   }
  ]
 }
