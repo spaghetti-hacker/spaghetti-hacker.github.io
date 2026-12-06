@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-06T14:25:03Z",
+  "updated": "2026-12-06T18:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-06-001",
+      "published": "2026-12-06",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "tags": [
+        "Healthcare"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-002",
+      "published": "2026-12-06",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-001",
       "published": "2026-12-05",
@@ -135,24 +171,6 @@
     {
       "id": "2026-12-04-003",
       "published": "2026-12-04",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-004",
-      "published": "2026-12-04",
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "category": "vuln",
       "severity": "HIGH",
@@ -179,7 +197,7 @@
       ]
     },
     {
-      "id": "2026-12-04-005",
+      "id": "2026-12-04-004",
       "published": "2026-12-04",
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
       "category": "breach",
@@ -199,7 +217,7 @@
       ]
     },
     {
-      "id": "2026-12-04-006",
+      "id": "2026-12-04-005",
       "published": "2026-12-04",
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "category": "breach",
@@ -219,7 +237,7 @@
       ]
     },
     {
-      "id": "2026-12-04-007",
+      "id": "2026-12-04-006",
       "published": "2026-12-04",
       "title": "UK Advances Targeted Ransomware Payment Ban",
       "category": "ransomware",
@@ -240,7 +258,7 @@
       ]
     },
     {
-      "id": "2026-12-04-008",
+      "id": "2026-12-04-007",
       "published": "2026-12-04",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "category": "breach",
@@ -258,25 +276,7 @@
       ]
     },
     {
-      "id": "2026-12-04-009",
-      "published": "2026-12-04",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-010",
+      "id": "2026-12-04-008",
       "published": "2026-12-04",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "category": "malware",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "id": "2026-12-04-011",
+      "id": "2026-12-04-009",
       "published": "2026-12-04",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "category": "general",
@@ -312,7 +312,7 @@
       ]
     },
     {
-      "id": "2026-12-04-012",
+      "id": "2026-12-04-010",
       "published": "2026-12-04",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
       "category": "general",
@@ -330,7 +330,7 @@
       ]
     },
     {
-      "id": "2026-12-04-013",
+      "id": "2026-12-04-011",
       "published": "2026-12-04",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "category": "malware",
@@ -348,7 +348,7 @@
       ]
     },
     {
-      "id": "2026-12-04-014",
+      "id": "2026-12-04-012",
       "published": "2026-12-04",
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "category": "general",
@@ -371,7 +371,7 @@
       ]
     },
     {
-      "id": "2026-12-04-015",
+      "id": "2026-12-04-013",
       "published": "2026-12-04",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
       "category": "vuln",
@@ -389,7 +389,7 @@
       ]
     },
     {
-      "id": "2026-12-04-016",
+      "id": "2026-12-04-014",
       "published": "2026-12-04",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "category": "general",
