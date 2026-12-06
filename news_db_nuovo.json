@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-05T20:25:12Z",
+  "updated": "2026-12-06T08:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-05-001",
+      "published": "2026-12-05",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-002",
       "published": "2026-12-05",
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
       "category": "vuln",
@@ -21,7 +39,7 @@
       ]
     },
     {
-      "id": "2026-12-05-002",
+      "id": "2026-12-05-003",
       "published": "2026-12-05",
       "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
       "category": "general",
@@ -39,7 +57,7 @@
       ]
     },
     {
-      "id": "2026-12-05-003",
+      "id": "2026-12-05-004",
       "published": "2026-12-05",
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "category": "malware",
@@ -57,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-05-004",
+      "id": "2026-12-05-005",
       "published": "2026-12-05",
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
       "category": "general",
@@ -412,24 +430,6 @@
     },
     {
       "id": "2026-12-03-002",
-      "published": "2026-12-03",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-003",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",

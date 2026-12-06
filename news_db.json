@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:25:12Z",
+  "updated": "2026-12-06T08:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -58,6 +58,24 @@
     },
     {
       "id": "2026-12-05-004",
+      "published": "2026-12-05",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-005",
       "published": "2026-12-05",
       "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
       "category": "general",
@@ -1987,42 +2005,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-001",
-      "published": "2026-11-28",
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-28-002",
-      "published": "2026-11-28",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "tags": [
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
         }
       ]
     }
