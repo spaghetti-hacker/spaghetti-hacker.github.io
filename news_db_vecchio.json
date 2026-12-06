@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-06T14:25:03Z",
+  "updated": "2026-12-06T18:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-06-001",
+      "published": "2026-12-06",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-002",
+      "published": "2026-12-06",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "tags": [
+        "Healthcare"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-001",
       "published": "2026-12-05",
