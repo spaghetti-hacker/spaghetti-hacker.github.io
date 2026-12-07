@@ -3,6 +3,11 @@
  "updated": "2026-12-07",
  "items": [
   {
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "date": "2026-12-07"
+  },
+  {
    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
    "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
    "date": "2026-12-07"
@@ -45,11 +50,6 @@
   {
    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
    "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
    "date": "2026-12-04"
   }
  ]
