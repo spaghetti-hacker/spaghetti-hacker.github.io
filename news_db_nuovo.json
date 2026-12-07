@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:25:03Z",
+  "updated": "2026-12-07T20:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -138,6 +138,24 @@
     {
       "id": "2026-12-07-007",
       "published": "2026-12-07",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-008",
+      "published": "2026-12-07",
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "category": "malware",
       "severity": "MEDIUM",
@@ -154,7 +172,7 @@
       ]
     },
     {
-      "id": "2026-12-07-008",
+      "id": "2026-12-07-009",
       "published": "2026-12-07",
       "title": "DoorDash hack allegedly exposed 274 million email addresses",
       "category": "general",
@@ -172,7 +190,7 @@
       ]
     },
     {
-      "id": "2026-12-07-009",
+      "id": "2026-12-07-010",
       "published": "2026-12-07",
       "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
       "category": "general",
@@ -193,7 +211,7 @@
       ]
     },
     {
-      "id": "2026-12-07-010",
+      "id": "2026-12-07-011",
       "published": "2026-12-07",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "category": "vuln",
@@ -211,7 +229,7 @@
       ]
     },
     {
-      "id": "2026-12-07-011",
+      "id": "2026-12-07-012",
       "published": "2026-12-07",
       "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
       "category": "vuln",
@@ -233,7 +251,7 @@
       ]
     },
     {
-      "id": "2026-12-07-012",
+      "id": "2026-12-07-013",
       "published": "2026-12-07",
       "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
       "category": "business",
@@ -413,24 +431,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-005",
-      "published": "2026-12-05",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "[...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
         }
       ]
     },

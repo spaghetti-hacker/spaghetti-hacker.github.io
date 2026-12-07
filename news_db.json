@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:25:03Z",
+  "updated": "2026-12-07T20:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -102,6 +102,24 @@
     {
       "id": "2026-12-07-005",
       "published": "2026-12-07",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-006",
+      "published": "2026-12-07",
       "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -118,7 +136,7 @@
       ]
     },
     {
-      "id": "2026-12-07-006",
+      "id": "2026-12-07-007",
       "published": "2026-12-07",
       "title": "NRG Energy discloses data breach exposing customer information",
       "category": "breach",
@@ -136,7 +154,7 @@
       ]
     },
     {
-      "id": "2026-12-07-007",
+      "id": "2026-12-07-008",
       "published": "2026-12-07",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "category": "vuln",
@@ -154,7 +172,7 @@
       ]
     },
     {
-      "id": "2026-12-07-008",
+      "id": "2026-12-07-009",
       "published": "2026-12-07",
       "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
       "category": "vuln",
@@ -177,7 +195,7 @@
       ]
     },
     {
-      "id": "2026-12-07-009",
+      "id": "2026-12-07-010",
       "published": "2026-12-07",
       "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
       "category": "general",
@@ -198,7 +216,7 @@
       ]
     },
     {
-      "id": "2026-12-07-010",
+      "id": "2026-12-07-011",
       "published": "2026-12-07",
       "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
       "category": "business",
@@ -220,7 +238,7 @@
       ]
     },
     {
-      "id": "2026-12-07-011",
+      "id": "2026-12-07-012",
       "published": "2026-12-07",
       "title": "Microsoft Warns of Exploited Exchange Zero-Day",
       "category": "vuln",
@@ -242,7 +260,7 @@
       ]
     },
     {
-      "id": "2026-12-07-012",
+      "id": "2026-12-07-013",
       "published": "2026-12-07",
       "title": "Mixpanel Resets Credentials in Response to Cyberattack",
       "category": "breach",
@@ -262,7 +280,7 @@
       ]
     },
     {
-      "id": "2026-12-07-013",
+      "id": "2026-12-07-014",
       "published": "2026-12-07",
       "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
       "category": "vuln",
@@ -284,7 +302,7 @@
       ]
     },
     {
-      "id": "2026-12-07-014",
+      "id": "2026-12-07-015",
       "published": "2026-12-07",
       "title": "US Power Giant NRG Reveals Customer Data Theft",
       "category": "breach",
