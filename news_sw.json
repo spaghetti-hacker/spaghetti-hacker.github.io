@@ -1,40 +1,15 @@
 {
- "source": "GENERAL",
+ "source": "VULNERABILITIES",
  "updated": "2026-12-07",
  "items": [
-  {
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "date": "2026-12-07"
-  },
   {
    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
    "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
    "date": "2026-12-07"
   },
   {
-   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-   "date": "2026-12-05"
-  },
-  {
    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
    "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
    "date": "2026-12-04"
   },
   {
@@ -43,14 +18,39 @@
    "date": "2026-12-04"
   },
   {
-   "title": "UK Advances Targeted Ransomware Payment Ban",
-   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
    "date": "2026-12-04"
   },
   {
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "date": "2026-12-04"
+   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+   "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+   "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "date": "2026-12-01"
   }
  ]
 }
