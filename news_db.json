@@ -1,9 +1,196 @@
 {
-  "updated": "2026-12-06T20:25:05Z",
+  "updated": "2026-12-07T12:25:06Z",
   "window_days": 7,
   "items": [
     {
+      "id": "2026-12-07-001",
+      "published": "2026-12-07",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "tags": [
+        "Vulnerabilities",
+        "Azure",
+        "CISA KEV",
+        "exploited",
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-002",
+      "published": "2026-12-07",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-003",
+      "published": "2026-12-07",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-004",
+      "published": "2026-12-07",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-005",
+      "published": "2026-12-07",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Ping Identity",
+        "PingIDM",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-006",
+      "published": "2026-12-07",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Exchange",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-007",
+      "published": "2026-12-07",
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Mixpanel"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-008",
+      "published": "2026-12-07",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Protection",
+        "AI",
+        "cryptography",
+        "PQC"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-001",
+      "published": "2026-12-06",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "tags": [
+        "Software"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-002",
       "published": "2026-12-06",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
       "category": "general",
@@ -21,7 +208,25 @@
       ]
     },
     {
-      "id": "2026-12-06-002",
+      "id": "2026-12-06-003",
+      "published": "2026-12-06",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-004",
       "published": "2026-12-06",
       "title": "Monash IVF data breach exposes fertility, patient data",
       "category": "breach",
@@ -39,7 +244,7 @@
       ]
     },
     {
-      "id": "2026-12-06-003",
+      "id": "2026-12-06-005",
       "published": "2026-12-06",
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
       "category": "general",
@@ -167,6 +372,26 @@
     {
       "id": "2026-12-04-002",
       "published": "2026-12-04",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-003",
+      "published": "2026-12-04",
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
       "category": "breach",
       "severity": "HIGH",
@@ -183,7 +408,7 @@
       ]
     },
     {
-      "id": "2026-12-04-003",
+      "id": "2026-12-04-004",
       "published": "2026-12-04",
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "category": "general",
@@ -201,7 +426,7 @@
       ]
     },
     {
-      "id": "2026-12-04-004",
+      "id": "2026-12-04-005",
       "published": "2026-12-04",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "category": "malware",
@@ -219,7 +444,7 @@
       ]
     },
     {
-      "id": "2026-12-04-005",
+      "id": "2026-12-04-006",
       "published": "2026-12-04",
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
       "category": "vuln",
@@ -237,7 +462,7 @@
       ]
     },
     {
-      "id": "2026-12-04-006",
+      "id": "2026-12-04-007",
       "published": "2026-12-04",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
       "category": "malware",
@@ -255,7 +480,7 @@
       ]
     },
     {
-      "id": "2026-12-04-007",
+      "id": "2026-12-04-008",
       "published": "2026-12-04",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "category": "general",
@@ -273,7 +498,7 @@
       ]
     },
     {
-      "id": "2026-12-04-008",
+      "id": "2026-12-04-009",
       "published": "2026-12-04",
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
       "category": "vuln",
@@ -291,7 +516,7 @@
       ]
     },
     {
-      "id": "2026-12-04-009",
+      "id": "2026-12-04-010",
       "published": "2026-12-04",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
       "category": "general",
@@ -309,7 +534,7 @@
       ]
     },
     {
-      "id": "2026-12-04-010",
+      "id": "2026-12-04-011",
       "published": "2026-12-04",
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
       "category": "breach",
@@ -327,7 +552,7 @@
       ]
     },
     {
-      "id": "2026-12-04-011",
+      "id": "2026-12-04-012",
       "published": "2026-12-04",
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "category": "breach",
@@ -347,7 +572,7 @@
       ]
     },
     {
-      "id": "2026-12-04-012",
+      "id": "2026-12-04-013",
       "published": "2026-12-04",
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "category": "vuln",
@@ -369,7 +594,7 @@
       ]
     },
     {
-      "id": "2026-12-04-013",
+      "id": "2026-12-04-014",
       "published": "2026-12-04",
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
       "category": "breach",
@@ -389,7 +614,7 @@
       ]
     },
     {
-      "id": "2026-12-04-014",
+      "id": "2026-12-04-015",
       "published": "2026-12-04",
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "category": "general",
@@ -412,7 +637,7 @@
       ]
     },
     {
-      "id": "2026-12-04-015",
+      "id": "2026-12-04-016",
       "published": "2026-12-04",
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
       "category": "vuln",
@@ -440,7 +665,7 @@
       ]
     },
     {
-      "id": "2026-12-04-016",
+      "id": "2026-12-04-017",
       "published": "2026-12-04",
       "title": "UK Advances Targeted Ransomware Payment Ban",
       "category": "ransomware",
@@ -2002,63 +2227,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-001",
-      "published": "2026-11-29",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-002",
-      "published": "2026-11-29",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-29-003",
-      "published": "2026-11-29",
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
-      "tags": [
-        "Cloud Security",
-        "Government",
-        "Air Force",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
         }
       ]
     }

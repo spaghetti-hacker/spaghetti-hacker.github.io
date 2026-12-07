@@ -1,9 +1,196 @@
 {
-  "updated": "2026-12-06T20:25:05Z",
+  "updated": "2026-12-07T12:25:06Z",
   "window_days": 7,
   "items": [
     {
+      "id": "2026-12-07-001",
+      "published": "2026-12-07",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "tags": [
+        "Vulnerabilities",
+        "Azure",
+        "CISA KEV",
+        "exploited",
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-002",
+      "published": "2026-12-07",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-003",
+      "published": "2026-12-07",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Exchange",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-004",
+      "published": "2026-12-07",
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Mixpanel"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-005",
+      "published": "2026-12-07",
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-006",
+      "published": "2026-12-07",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Ping Identity",
+        "PingIDM",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-007",
+      "published": "2026-12-07",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-008",
+      "published": "2026-12-07",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Protection",
+        "AI",
+        "cryptography",
+        "PQC"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-001",
+      "published": "2026-12-06",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-002",
       "published": "2026-12-06",
       "title": "Monash IVF data breach exposes fertility, patient data",
       "category": "breach",
@@ -21,7 +208,25 @@
       ]
     },
     {
-      "id": "2026-12-06-002",
+      "id": "2026-12-06-003",
+      "published": "2026-12-06",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "tags": [
+        "Software"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-004",
       "published": "2026-12-06",
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
       "category": "general",
@@ -39,7 +244,7 @@
       ]
     },
     {
-      "id": "2026-12-06-003",
+      "id": "2026-12-06-005",
       "published": "2026-12-06",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
       "category": "general",
@@ -149,65 +354,17 @@
     {
       "id": "2026-12-04-001",
       "published": "2026-12-04",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-002",
-      "published": "2026-12-04",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Acronis",
-        "exploited",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-003",
-      "published": "2026-12-04",
-      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
       "category": "vuln",
       "severity": "HIGH",
-      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
       "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "JetBrains",
-        "TeamCity",
-        "vulnerability"
+        "vuln"
       ],
       "cves": [
         "CVE-2026-136858"
       ],
       "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
-        },
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
@@ -215,7 +372,7 @@
       ]
     },
     {
-      "id": "2026-12-04-004",
+      "id": "2026-12-04-002",
       "published": "2026-12-04",
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
       "category": "breach",
@@ -235,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-04-005",
+      "id": "2026-12-04-003",
       "published": "2026-12-04",
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "category": "breach",
@@ -255,28 +412,7 @@
       ]
     },
     {
-      "id": "2026-12-04-006",
-      "published": "2026-12-04",
-      "title": "UK Advances Targeted Ransomware Payment Ban",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "Ransomware",
-        "ban",
-        "UK"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-007",
+      "id": "2026-12-04-004",
       "published": "2026-12-04",
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "category": "malware",
@@ -294,61 +430,7 @@
       ]
     },
     {
-      "id": "2026-12-04-008",
-      "published": "2026-12-04",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-      "tags": [
-        "Google"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-009",
-      "published": "2026-12-04",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-010",
-      "published": "2026-12-04",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-011",
+      "id": "2026-12-04-005",
       "published": "2026-12-04",
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "category": "general",
@@ -371,65 +453,7 @@
       ]
     },
     {
-      "id": "2026-12-04-012",
-      "published": "2026-12-04",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "tags": [
-        "Healthcare"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-013",
-      "published": "2026-12-04",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
-        }
-      ]
-    },
-    {
       "id": "2026-12-03-001",
-      "published": "2026-12-03",
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Ransomware",
-        "data breach",
-        "Foxconn",
-        "WhiteArmor"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-002",
       "published": "2026-12-03",
       "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
       "category": "general",

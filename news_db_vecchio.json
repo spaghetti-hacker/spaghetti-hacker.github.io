@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:25:04Z",
+  "updated": "2026-12-06T20:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -35,6 +35,24 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-003",
+      "published": "2026-12-06",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
         }
       ]
     },
