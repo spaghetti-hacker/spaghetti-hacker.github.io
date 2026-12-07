@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:25:06Z",
+  "updated": "2026-12-07T14:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -110,6 +110,27 @@
     {
       "id": "2026-12-07-006",
       "published": "2026-12-07",
+      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "AI",
+        "DOJ",
+        "guidance"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-007",
+      "published": "2026-12-07",
       "title": "Microsoft Warns of Exploited Exchange Zero-Day",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -130,7 +151,7 @@
       ]
     },
     {
-      "id": "2026-12-07-007",
+      "id": "2026-12-07-008",
       "published": "2026-12-07",
       "title": "Mixpanel Resets Credentials in Response to Cyberattack",
       "category": "breach",
@@ -150,7 +171,7 @@
       ]
     },
     {
-      "id": "2026-12-07-008",
+      "id": "2026-12-07-009",
       "published": "2026-12-07",
       "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
       "category": "vuln",
@@ -168,6 +189,28 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-010",
+      "published": "2026-12-07",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Ransomware",
+        "data breach",
+        "energy",
+        "NRG Energy"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
         }
       ]
     },

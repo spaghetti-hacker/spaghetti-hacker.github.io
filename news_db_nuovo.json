@@ -1,37 +1,9 @@
 {
-  "updated": "2026-12-07T14:25:03Z",
+  "updated": "2026-12-07T18:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-07-001",
-      "published": "2026-12-07",
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "tags": [
-        "Vulnerabilities",
-        "Azure",
-        "CISA KEV",
-        "exploited",
-        "Microsoft"
-      ],
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-002",
       "published": "2026-12-07",
       "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
       "category": "vuln",
@@ -49,7 +21,7 @@
       ]
     },
     {
-      "id": "2026-12-07-003",
+      "id": "2026-12-07-002",
       "published": "2026-12-07",
       "title": "Microsoft Warns of Exploited Exchange Zero-Day",
       "category": "vuln",
@@ -67,6 +39,39 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-003",
+      "published": "2026-12-07",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "tags": [
+        "Vulnerabilities",
+        "Azure",
+        "CISA KEV",
+        "exploited",
+        "Microsoft",
+        "Ping Identity"
+      ],
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
         }
       ]
     },
@@ -133,28 +138,41 @@
     {
       "id": "2026-12-07-007",
       "published": "2026-12-07",
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
       "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "Ping Identity",
-        "PingIDM",
-        "vulnerability"
+        "malware"
       ],
       "cves": [],
       "sources": [
         {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
         }
       ]
     },
     {
       "id": "2026-12-07-008",
+      "published": "2026-12-07",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-009",
       "published": "2026-12-07",
       "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
       "category": "general",
@@ -175,7 +193,7 @@
       ]
     },
     {
-      "id": "2026-12-07-009",
+      "id": "2026-12-07-010",
       "published": "2026-12-07",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "category": "vuln",
@@ -193,7 +211,7 @@
       ]
     },
     {
-      "id": "2026-12-07-010",
+      "id": "2026-12-07-011",
       "published": "2026-12-07",
       "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
       "category": "vuln",
@@ -211,6 +229,28 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-012",
+      "published": "2026-12-07",
+      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek .",
+      "tags": [
+        "Cybersecurity Funding",
+        "AI",
+        "funding",
+        "Method Security",
+        "valuation"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
         }
       ]
     },
@@ -391,67 +431,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-001",
-      "published": "2026-12-04",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-136858"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-002",
-      "published": "2026-12-04",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-04-003",
-      "published": "2026-12-04",
-      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Data Protection",
-        "Management & Strategy",
-        "AI",
-        "encryption",
-        "Feedback Friday"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
         }
       ]
     },
