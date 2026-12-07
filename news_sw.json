@@ -3,6 +3,11 @@
  "updated": "2026-12-07",
  "items": [
   {
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "date": "2026-12-07"
+  },
+  {
    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
    "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
    "date": "2026-12-07"
@@ -45,11 +50,6 @@
   {
    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
    "date": "2026-12-04"
   }
  ]
