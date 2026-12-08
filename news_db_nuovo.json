@@ -1,9 +1,148 @@
 {
-  "updated": "2026-12-08T08:25:04Z",
+  "updated": "2026-12-08T12:25:08Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-08-001",
+      "published": "2026-12-08",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-002",
+      "published": "2026-12-08",
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Ransomware",
+        "data breach",
+        "Emperador",
+        "Nestle",
+        "The Cabal"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-003",
+      "published": "2026-12-08",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-004",
+      "published": "2026-12-08",
+      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "DoorDash"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-005",
+      "published": "2026-12-08",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-006",
+      "published": "2026-12-08",
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Cybercrime",
+        "cyberattack",
+        "disruption",
+        "LG Energy Solution"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-007",
+      "published": "2026-12-08",
+      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "bug bounty program",
+        "google",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-008",
       "published": "2026-12-08",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "category": "malware",
@@ -21,7 +160,7 @@
       ]
     },
     {
-      "id": "2026-12-08-002",
+      "id": "2026-12-08-009",
       "published": "2026-12-08",
       "title": "AARP takes systems offline over AI-related security concerns",
       "category": "general",
@@ -59,61 +198,6 @@
     {
       "id": "2026-12-07-002",
       "published": "2026-12-07",
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Exchange",
-        "exploited",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-003",
-      "published": "2026-12-07",
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "tags": [
-        "Vulnerabilities",
-        "Azure",
-        "CISA KEV",
-        "exploited",
-        "Microsoft",
-        "Ping Identity"
-      ],
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-004",
-      "published": "2026-12-07",
       "title": "US Power Giant NRG Reveals Customer Data Theft",
       "category": "breach",
       "severity": "HIGH",
@@ -134,7 +218,7 @@
       ]
     },
     {
-      "id": "2026-12-07-005",
+      "id": "2026-12-07-003",
       "published": "2026-12-07",
       "title": "Mixpanel Resets Credentials in Response to Cyberattack",
       "category": "breach",
@@ -154,7 +238,7 @@
       ]
     },
     {
-      "id": "2026-12-07-006",
+      "id": "2026-12-07-004",
       "published": "2026-12-07",
       "title": "NRG Energy discloses data breach exposing customer information",
       "category": "breach",
@@ -172,7 +256,35 @@
       ]
     },
     {
-      "id": "2026-12-07-007",
+      "id": "2026-12-07-005",
+      "published": "2026-12-07",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "tags": [
+        "Vulnerabilities",
+        "Azure",
+        "CISA KEV",
+        "exploited",
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-006",
       "published": "2026-12-07",
       "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
       "category": "malware",
@@ -190,7 +302,7 @@
       ]
     },
     {
-      "id": "2026-12-07-008",
+      "id": "2026-12-07-007",
       "published": "2026-12-07",
       "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
       "category": "vuln",
@@ -208,7 +320,7 @@
       ]
     },
     {
-      "id": "2026-12-07-009",
+      "id": "2026-12-07-008",
       "published": "2026-12-07",
       "title": "LG Energy Solution cyberattack disrupts global production",
       "category": "general",
@@ -226,7 +338,7 @@
       ]
     },
     {
-      "id": "2026-12-07-010",
+      "id": "2026-12-07-009",
       "published": "2026-12-07",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "category": "general",
@@ -244,7 +356,7 @@
       ]
     },
     {
-      "id": "2026-12-07-011",
+      "id": "2026-12-07-010",
       "published": "2026-12-07",
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "category": "malware",
@@ -262,7 +374,7 @@
       ]
     },
     {
-      "id": "2026-12-07-012",
+      "id": "2026-12-07-011",
       "published": "2026-12-07",
       "title": "DoorDash hack allegedly exposed 274 million email addresses",
       "category": "general",
@@ -280,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-07-013",
+      "id": "2026-12-07-012",
       "published": "2026-12-07",
       "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
       "category": "general",
@@ -301,7 +413,7 @@
       ]
     },
     {
-      "id": "2026-12-07-014",
+      "id": "2026-12-07-013",
       "published": "2026-12-07",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "category": "vuln",
@@ -319,29 +431,7 @@
       ]
     },
     {
-      "id": "2026-12-07-015",
-      "published": "2026-12-07",
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Data Protection",
-        "AI",
-        "cryptography",
-        "PQC"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-016",
+      "id": "2026-12-07-014",
       "published": "2026-12-07",
       "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
       "category": "business",
@@ -359,78 +449,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-001",
-      "published": "2026-12-06",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-002",
-      "published": "2026-12-06",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "tags": [
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-003",
-      "published": "2026-12-06",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-001",
-      "published": "2026-12-05",
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
         }
       ]
     },

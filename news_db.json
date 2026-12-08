@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:25:04Z",
+  "updated": "2026-12-08T12:25:08Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,42 @@
     {
       "id": "2026-12-08-002",
       "published": "2026-12-08",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-003",
+      "published": "2026-12-08",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-004",
+      "published": "2026-12-08",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "category": "malware",
       "severity": "MEDIUM",
@@ -35,6 +71,109 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-005",
+      "published": "2026-12-08",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-006",
+      "published": "2026-12-08",
+      "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "DoorDash"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-007",
+      "published": "2026-12-08",
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Ransomware",
+        "data breach",
+        "Emperador",
+        "Nestle",
+        "The Cabal"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-008",
+      "published": "2026-12-08",
+      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "bug bounty program",
+        "google",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-009",
+      "published": "2026-12-08",
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Cybercrime",
+        "cyberattack",
+        "disruption",
+        "LG Energy Solution"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
         }
       ]
     },
@@ -71,15 +210,14 @@
       "published": "2026-12-07",
       "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
       "category": "vuln",
-      "severity": "HIGH",
+      "severity": "MEDIUM",
       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
       "tags": [
         "Vulnerabilities",
         "Azure",
         "CISA KEV",
         "exploited",
-        "Microsoft",
-        "Ping Identity"
+        "Microsoft"
       ],
       "cves": [
         "CVE-2026-139934"
@@ -88,10 +226,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
         },
         {
           "title": "SecurityWeek",
