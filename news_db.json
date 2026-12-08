@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-07T20:25:04Z",
+  "updated": "2026-12-08T08:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-08-001",
+      "published": "2026-12-08",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-002",
+      "published": "2026-12-08",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-001",
       "published": "2026-12-07",
@@ -102,6 +138,42 @@
     {
       "id": "2026-12-07-005",
       "published": "2026-12-07",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "tags": [
+        "Cloud"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-006",
+      "published": "2026-12-07",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-007",
+      "published": "2026-12-07",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "category": "general",
       "severity": "MEDIUM",
@@ -118,7 +190,25 @@
       ]
     },
     {
-      "id": "2026-12-07-006",
+      "id": "2026-12-07-008",
+      "published": "2026-12-07",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-009",
       "published": "2026-12-07",
       "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
       "category": "vuln",
@@ -136,7 +226,7 @@
       ]
     },
     {
-      "id": "2026-12-07-007",
+      "id": "2026-12-07-010",
       "published": "2026-12-07",
       "title": "NRG Energy discloses data breach exposing customer information",
       "category": "breach",
@@ -154,7 +244,7 @@
       ]
     },
     {
-      "id": "2026-12-07-008",
+      "id": "2026-12-07-011",
       "published": "2026-12-07",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "category": "vuln",
@@ -172,7 +262,7 @@
       ]
     },
     {
-      "id": "2026-12-07-009",
+      "id": "2026-12-07-012",
       "published": "2026-12-07",
       "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
       "category": "vuln",
@@ -195,7 +285,7 @@
       ]
     },
     {
-      "id": "2026-12-07-010",
+      "id": "2026-12-07-013",
       "published": "2026-12-07",
       "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
       "category": "general",
@@ -216,7 +306,7 @@
       ]
     },
     {
-      "id": "2026-12-07-011",
+      "id": "2026-12-07-014",
       "published": "2026-12-07",
       "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
       "category": "business",
@@ -238,7 +328,7 @@
       ]
     },
     {
-      "id": "2026-12-07-012",
+      "id": "2026-12-07-015",
       "published": "2026-12-07",
       "title": "Microsoft Warns of Exploited Exchange Zero-Day",
       "category": "vuln",
@@ -260,7 +350,7 @@
       ]
     },
     {
-      "id": "2026-12-07-013",
+      "id": "2026-12-07-016",
       "published": "2026-12-07",
       "title": "Mixpanel Resets Credentials in Response to Cyberattack",
       "category": "breach",
@@ -280,7 +370,7 @@
       ]
     },
     {
-      "id": "2026-12-07-014",
+      "id": "2026-12-07-017",
       "published": "2026-12-07",
       "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
       "category": "vuln",
@@ -302,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-07-015",
+      "id": "2026-12-07-018",
       "published": "2026-12-07",
       "title": "US Power Giant NRG Reveals Customer Data Theft",
       "category": "breach",
@@ -2066,319 +2156,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-001",
-      "published": "2026-11-30",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-002",
-      "published": "2026-11-30",
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-003",
-      "published": "2026-11-30",
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-004",
-      "published": "2026-11-30",
-      "title": "easyDNS Data Breach Impacts Customer Information",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "easyDNS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-005",
-      "published": "2026-11-30",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-006",
-      "published": "2026-11-30",
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-007",
-      "published": "2026-11-30",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-125812"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-008",
-      "published": "2026-11-30",
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-009",
-      "published": "2026-11-30",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-010",
-      "published": "2026-11-30",
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-      "tags": [
-        "Education"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-011",
-      "published": "2026-11-30",
-      "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "4HTTP2SHELL",
-        "Cacti",
-        "exploited"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-012",
-      "published": "2026-11-30",
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-013",
-      "published": "2026-11-30",
-      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "pCloud"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-014",
-      "published": "2026-11-30",
-      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
-      "tags": [
-        "Data Protection",
-        "Management & Strategy",
-        "Post quantum cryptography",
-        "PQC",
-        "Quantum",
-        "Quantum cryptography"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-015",
-      "published": "2026-11-30",
-      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "College Board",
-        "data breach",
-        "education"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-30-016",
-      "published": "2026-11-30",
-      "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "cyberattack",
-        "disruption",
-        "UK"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
         }
       ]
     }

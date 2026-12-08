@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-07T20:25:04Z",
+  "updated": "2026-12-08T08:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-08-001",
+      "published": "2026-12-08",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-002",
+      "published": "2026-12-08",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-001",
       "published": "2026-12-07",
@@ -138,6 +174,60 @@
     {
       "id": "2026-12-07-007",
       "published": "2026-12-07",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-008",
+      "published": "2026-12-07",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "tags": [
+        "Cloud"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-009",
+      "published": "2026-12-07",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-010",
+      "published": "2026-12-07",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "category": "general",
       "severity": "MEDIUM",
@@ -154,7 +244,7 @@
       ]
     },
     {
-      "id": "2026-12-07-008",
+      "id": "2026-12-07-011",
       "published": "2026-12-07",
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "category": "malware",
@@ -172,7 +262,7 @@
       ]
     },
     {
-      "id": "2026-12-07-009",
+      "id": "2026-12-07-012",
       "published": "2026-12-07",
       "title": "DoorDash hack allegedly exposed 274 million email addresses",
       "category": "general",
@@ -190,7 +280,7 @@
       ]
     },
     {
-      "id": "2026-12-07-010",
+      "id": "2026-12-07-013",
       "published": "2026-12-07",
       "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
       "category": "general",
@@ -211,7 +301,7 @@
       ]
     },
     {
-      "id": "2026-12-07-011",
+      "id": "2026-12-07-014",
       "published": "2026-12-07",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "category": "vuln",
@@ -229,7 +319,7 @@
       ]
     },
     {
-      "id": "2026-12-07-012",
+      "id": "2026-12-07-015",
       "published": "2026-12-07",
       "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
       "category": "vuln",
@@ -251,7 +341,7 @@
       ]
     },
     {
-      "id": "2026-12-07-013",
+      "id": "2026-12-07-016",
       "published": "2026-12-07",
       "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
       "category": "business",
@@ -293,24 +383,6 @@
     {
       "id": "2026-12-06-002",
       "published": "2026-12-06",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-      "tags": [
-        "Healthcare"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-003",
-      "published": "2026-12-06",
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -327,7 +399,7 @@
       ]
     },
     {
-      "id": "2026-12-06-004",
+      "id": "2026-12-06-003",
       "published": "2026-12-06",
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
       "category": "general",
@@ -345,61 +417,7 @@
       ]
     },
     {
-      "id": "2026-12-06-005",
-      "published": "2026-12-06",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
-        }
-      ]
-    },
-    {
       "id": "2026-12-05-001",
-      "published": "2026-12-05",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-002",
-      "published": "2026-12-05",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-003",
       "published": "2026-12-05",
       "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
       "category": "general",
@@ -413,24 +431,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-004",
-      "published": "2026-12-05",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
         }
       ]
     },
