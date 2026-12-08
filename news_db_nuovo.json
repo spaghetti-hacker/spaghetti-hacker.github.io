@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-08T14:25:04Z",
+  "updated": "2026-12-08T18:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-08-001",
+      "published": "2026-12-08",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-002",
       "published": "2026-12-08",
       "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
       "category": "vuln",
@@ -21,7 +39,29 @@
       ]
     },
     {
-      "id": "2026-12-08-002",
+      "id": "2026-12-08-003",
+      "published": "2026-12-08",
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Patch",
+        "Patch Tuesday",
+        "SAP",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-004",
       "published": "2026-12-08",
       "title": "HashiCorp Restricts Software Releases Following Cyberattack",
       "category": "breach",
@@ -41,7 +81,7 @@
       ]
     },
     {
-      "id": "2026-12-08-003",
+      "id": "2026-12-08-005",
       "published": "2026-12-08",
       "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
       "category": "breach",
@@ -64,7 +104,7 @@
       ]
     },
     {
-      "id": "2026-12-08-004",
+      "id": "2026-12-08-006",
       "published": "2026-12-08",
       "title": "Australia Post discloses data breach affecting 5 million customers",
       "category": "breach",
@@ -82,7 +122,7 @@
       ]
     },
     {
-      "id": "2026-12-08-005",
+      "id": "2026-12-08-007",
       "published": "2026-12-08",
       "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
       "category": "breach",
@@ -102,7 +142,7 @@
       ]
     },
     {
-      "id": "2026-12-08-006",
+      "id": "2026-12-08-008",
       "published": "2026-12-08",
       "title": "Woolworths shuts down website, online shopping after new breach",
       "category": "breach",
@@ -120,7 +160,64 @@
       ]
     },
     {
-      "id": "2026-12-08-007",
+      "id": "2026-12-08-009",
+      "published": "2026-12-08",
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-010",
+      "published": "2026-12-08",
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
+      "tags": [
+        "ICS/OT",
+        "ICS",
+        "OT",
+        "Podcast"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-011",
+      "published": "2026-12-08",
+      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Incident Response"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-012",
       "published": "2026-12-08",
       "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
       "category": "general",
@@ -141,7 +238,7 @@
       ]
     },
     {
-      "id": "2026-12-08-008",
+      "id": "2026-12-08-013",
       "published": "2026-12-08",
       "title": "Researcher Earns $75,000 for Google.com Vulnerability",
       "category": "vuln",
@@ -162,7 +259,7 @@
       ]
     },
     {
-      "id": "2026-12-08-009",
+      "id": "2026-12-08-014",
       "published": "2026-12-08",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "category": "malware",
@@ -180,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-08-010",
+      "id": "2026-12-08-015",
       "published": "2026-12-08",
       "title": "AARP takes systems offline over AI-related security concerns",
       "category": "general",
@@ -198,67 +295,28 @@
       ]
     },
     {
+      "id": "2026-12-08-016",
+      "published": "2026-12-08",
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
+      "tags": [
+        "Cybersecurity Funding",
+        "emerge from stealth",
+        "funding",
+        "Kora Security"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-001",
-      "published": "2026-12-07",
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-002",
-      "published": "2026-12-07",
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Ransomware",
-        "data breach",
-        "energy",
-        "NRG Energy"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-003",
-      "published": "2026-12-07",
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Mixpanel"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-004",
       "published": "2026-12-07",
       "title": "NRG Energy discloses data breach exposing customer information",
       "category": "breach",
@@ -276,7 +334,7 @@
       ]
     },
     {
-      "id": "2026-12-07-005",
+      "id": "2026-12-07-002",
       "published": "2026-12-07",
       "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
       "category": "malware",
@@ -294,7 +352,7 @@
       ]
     },
     {
-      "id": "2026-12-07-006",
+      "id": "2026-12-07-003",
       "published": "2026-12-07",
       "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
       "category": "vuln",
@@ -312,7 +370,7 @@
       ]
     },
     {
-      "id": "2026-12-07-007",
+      "id": "2026-12-07-004",
       "published": "2026-12-07",
       "title": "LG Energy Solution cyberattack disrupts global production",
       "category": "general",
@@ -330,7 +388,7 @@
       ]
     },
     {
-      "id": "2026-12-07-008",
+      "id": "2026-12-07-005",
       "published": "2026-12-07",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "category": "general",
@@ -348,7 +406,7 @@
       ]
     },
     {
-      "id": "2026-12-07-009",
+      "id": "2026-12-07-006",
       "published": "2026-12-07",
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "category": "malware",
@@ -366,7 +424,7 @@
       ]
     },
     {
-      "id": "2026-12-07-010",
+      "id": "2026-12-07-007",
       "published": "2026-12-07",
       "title": "DoorDash hack allegedly exposed 274 million email addresses",
       "category": "general",
@@ -384,28 +442,7 @@
       ]
     },
     {
-      "id": "2026-12-07-011",
-      "published": "2026-12-07",
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "DOJ",
-        "guidance"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-012",
+      "id": "2026-12-07-008",
       "published": "2026-12-07",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "category": "vuln",
@@ -419,48 +456,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-013",
-      "published": "2026-12-07",
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-014",
-      "published": "2026-12-07",
-      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek .",
-      "tags": [
-        "Cybersecurity Funding",
-        "AI",
-        "funding",
-        "Method Security",
-        "valuation"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
         }
       ]
     },
