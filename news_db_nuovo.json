@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:25:08Z",
+  "updated": "2026-12-08T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,26 @@
     {
       "id": "2026-12-08-002",
       "published": "2026-12-08",
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "HashiCorp"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-003",
+      "published": "2026-12-08",
       "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
       "category": "breach",
       "severity": "HIGH",
@@ -44,7 +64,7 @@
       ]
     },
     {
-      "id": "2026-12-08-003",
+      "id": "2026-12-08-004",
       "published": "2026-12-08",
       "title": "Australia Post discloses data breach affecting 5 million customers",
       "category": "breach",
@@ -62,7 +82,7 @@
       ]
     },
     {
-      "id": "2026-12-08-004",
+      "id": "2026-12-08-005",
       "published": "2026-12-08",
       "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
       "category": "breach",
@@ -82,7 +102,7 @@
       ]
     },
     {
-      "id": "2026-12-08-005",
+      "id": "2026-12-08-006",
       "published": "2026-12-08",
       "title": "Woolworths shuts down website, online shopping after new breach",
       "category": "breach",
@@ -100,7 +120,7 @@
       ]
     },
     {
-      "id": "2026-12-08-006",
+      "id": "2026-12-08-007",
       "published": "2026-12-08",
       "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
       "category": "general",
@@ -121,7 +141,7 @@
       ]
     },
     {
-      "id": "2026-12-08-007",
+      "id": "2026-12-08-008",
       "published": "2026-12-08",
       "title": "Researcher Earns $75,000 for Google.com Vulnerability",
       "category": "vuln",
@@ -142,7 +162,7 @@
       ]
     },
     {
-      "id": "2026-12-08-008",
+      "id": "2026-12-08-009",
       "published": "2026-12-08",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "category": "malware",
@@ -160,7 +180,7 @@
       ]
     },
     {
-      "id": "2026-12-08-009",
+      "id": "2026-12-08-010",
       "published": "2026-12-08",
       "title": "AARP takes systems offline over AI-related security concerns",
       "category": "general",
@@ -258,34 +278,6 @@
     {
       "id": "2026-12-07-005",
       "published": "2026-12-07",
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "tags": [
-        "Vulnerabilities",
-        "Azure",
-        "CISA KEV",
-        "exploited",
-        "Microsoft"
-      ],
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-006",
-      "published": "2026-12-07",
       "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
       "category": "malware",
       "severity": "MEDIUM",
@@ -302,7 +294,7 @@
       ]
     },
     {
-      "id": "2026-12-07-007",
+      "id": "2026-12-07-006",
       "published": "2026-12-07",
       "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
       "category": "vuln",
@@ -320,7 +312,7 @@
       ]
     },
     {
-      "id": "2026-12-07-008",
+      "id": "2026-12-07-007",
       "published": "2026-12-07",
       "title": "LG Energy Solution cyberattack disrupts global production",
       "category": "general",
@@ -338,7 +330,7 @@
       ]
     },
     {
-      "id": "2026-12-07-009",
+      "id": "2026-12-07-008",
       "published": "2026-12-07",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "category": "general",
@@ -356,7 +348,7 @@
       ]
     },
     {
-      "id": "2026-12-07-010",
+      "id": "2026-12-07-009",
       "published": "2026-12-07",
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
       "category": "malware",
@@ -374,7 +366,7 @@
       ]
     },
     {
-      "id": "2026-12-07-011",
+      "id": "2026-12-07-010",
       "published": "2026-12-07",
       "title": "DoorDash hack allegedly exposed 274 million email addresses",
       "category": "general",
@@ -392,7 +384,7 @@
       ]
     },
     {
-      "id": "2026-12-07-012",
+      "id": "2026-12-07-011",
       "published": "2026-12-07",
       "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
       "category": "general",
@@ -413,7 +405,7 @@
       ]
     },
     {
-      "id": "2026-12-07-013",
+      "id": "2026-12-07-012",
       "published": "2026-12-07",
       "title": "TeamViewer urges customers to patch max severity RCE chain",
       "category": "vuln",
@@ -427,6 +419,26 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-013",
+      "published": "2026-12-07",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
         }
       ]
     },
