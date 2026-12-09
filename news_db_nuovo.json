@@ -1,7 +1,188 @@
 {
-  "updated": "2026-12-09T08:25:03Z",
+  "updated": "2026-12-09T12:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-09-001",
+      "published": "2026-12-09",
+      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Chrome",
+        "Firefox",
+        "patches"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-002",
+      "published": "2026-12-09",
+      "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+      "tags": [
+        "Vulnerabilities",
+        ".NET",
+        "exploited",
+        "Microsoft",
+        "NemesIIS",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-003",
+      "published": "2026-12-09",
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-004",
+      "published": "2026-12-09",
+      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-005",
+      "published": "2026-12-09",
+      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-006",
+      "published": "2026-12-09",
+      "title": "Cyberattacks Hit Several Munich Re Group Companies",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
+      "tags": [
+        "cyberattack",
+        "insurance",
+        "Munich Re"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-007",
+      "published": "2026-12-09",
+      "title": "Microsoft fixes boot issues caused by recent Windows updates",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-008",
+      "published": "2026-12-09",
+      "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Enterprise Patch Tuesday",
+        "Patch Tuesday",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-009",
+      "published": "2026-12-09",
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-001",
       "published": "2026-12-08",
@@ -29,42 +210,6 @@
     {
       "id": "2026-12-08-002",
       "published": "2026-12-08",
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-003",
-      "published": "2026-12-08",
-      "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-004",
-      "published": "2026-12-08",
       "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
       "category": "supply-chain",
       "severity": "HIGH",
@@ -81,7 +226,7 @@
       ]
     },
     {
-      "id": "2026-12-08-005",
+      "id": "2026-12-08-003",
       "published": "2026-12-08",
       "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
       "category": "vuln",
@@ -103,7 +248,7 @@
       ]
     },
     {
-      "id": "2026-12-08-006",
+      "id": "2026-12-08-004",
       "published": "2026-12-08",
       "title": "HashiCorp Restricts Software Releases Following Cyberattack",
       "category": "breach",
@@ -123,66 +268,7 @@
       ]
     },
     {
-      "id": "2026-12-08-007",
-      "published": "2026-12-08",
-      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Ransomware",
-        "data breach",
-        "Emperador",
-        "Nestle",
-        "The Cabal"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-008",
-      "published": "2026-12-08",
-      "title": "Australia Post discloses data breach affecting 5 million customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-009",
-      "published": "2026-12-08",
-      "title": "Woolworths shuts down website, online shopping after new breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-010",
+      "id": "2026-12-08-005",
       "published": "2026-12-08",
       "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
       "category": "general",
@@ -200,7 +286,7 @@
       ]
     },
     {
-      "id": "2026-12-08-011",
+      "id": "2026-12-08-006",
       "published": "2026-12-08",
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
       "category": "general",
@@ -218,7 +304,7 @@
       ]
     },
     {
-      "id": "2026-12-08-012",
+      "id": "2026-12-08-007",
       "published": "2026-12-08",
       "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
       "category": "general",
@@ -236,7 +322,7 @@
       ]
     },
     {
-      "id": "2026-12-08-013",
+      "id": "2026-12-08-008",
       "published": "2026-12-08",
       "title": "Microsoft releases Windows 10 KB5134642 extended security update",
       "category": "vuln",
@@ -254,7 +340,7 @@
       ]
     },
     {
-      "id": "2026-12-08-014",
+      "id": "2026-12-08-009",
       "published": "2026-12-08",
       "title": "Texas Workforce Commission down for days amid account hijack reports",
       "category": "general",
@@ -272,7 +358,7 @@
       ]
     },
     {
-      "id": "2026-12-08-015",
+      "id": "2026-12-08-010",
       "published": "2026-12-08",
       "title": "New macOS malware hides remote access behind virtual display",
       "category": "malware",
@@ -290,7 +376,7 @@
       ]
     },
     {
-      "id": "2026-12-08-016",
+      "id": "2026-12-08-011",
       "published": "2026-12-08",
       "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
       "category": "vuln",
@@ -309,25 +395,7 @@
       ]
     },
     {
-      "id": "2026-12-08-017",
-      "published": "2026-12-08",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-018",
+      "id": "2026-12-08-012",
       "published": "2026-12-08",
       "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
       "category": "general",
@@ -348,7 +416,7 @@
       ]
     },
     {
-      "id": "2026-12-08-019",
+      "id": "2026-12-08-013",
       "published": "2026-12-08",
       "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
       "category": "general",
@@ -366,67 +434,7 @@
       ]
     },
     {
-      "id": "2026-12-08-020",
-      "published": "2026-12-08",
-      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Cybercrime",
-        "cyberattack",
-        "disruption",
-        "LG Energy Solution"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-021",
-      "published": "2026-12-08",
-      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "bug bounty program",
-        "google",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-022",
-      "published": "2026-12-08",
-      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-023",
+      "id": "2026-12-08-014",
       "published": "2026-12-08",
       "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
       "category": "business",
