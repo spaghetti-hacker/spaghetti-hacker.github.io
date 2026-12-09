@@ -1,9 +1,30 @@
 {
-  "updated": "2026-12-09T14:25:04Z",
+  "updated": "2026-12-09T18:25:06Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-09-001",
+      "published": "2026-12-09",
+      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Ivanti",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-002",
       "published": "2026-12-09",
       "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
       "category": "vuln",
@@ -24,7 +45,7 @@
       ]
     },
     {
-      "id": "2026-12-09-002",
+      "id": "2026-12-09-003",
       "published": "2026-12-09",
       "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
       "category": "vuln",
@@ -53,7 +74,27 @@
       ]
     },
     {
-      "id": "2026-12-09-003",
+      "id": "2026-12-09-004",
+      "published": "2026-12-09",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-005",
       "published": "2026-12-09",
       "title": "Australia Post Data Breach Impacts 5.3 Million People",
       "category": "breach",
@@ -74,7 +115,7 @@
       ]
     },
     {
-      "id": "2026-12-09-004",
+      "id": "2026-12-09-006",
       "published": "2026-12-09",
       "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
       "category": "ics",
@@ -97,7 +138,7 @@
       ]
     },
     {
-      "id": "2026-12-09-005",
+      "id": "2026-12-09-007",
       "published": "2026-12-09",
       "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
       "category": "breach",
@@ -118,7 +159,7 @@
       ]
     },
     {
-      "id": "2026-12-09-006",
+      "id": "2026-12-09-008",
       "published": "2026-12-09",
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
       "category": "ransomware",
@@ -136,7 +177,7 @@
       ]
     },
     {
-      "id": "2026-12-09-007",
+      "id": "2026-12-09-009",
       "published": "2026-12-09",
       "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
       "category": "vuln",
@@ -154,7 +195,25 @@
       ]
     },
     {
-      "id": "2026-12-09-008",
+      "id": "2026-12-09-010",
+      "published": "2026-12-09",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-011",
       "published": "2026-12-09",
       "title": "Microsoft resolves SQL Server issues caused by Windows updates",
       "category": "general",
@@ -172,7 +231,7 @@
       ]
     },
     {
-      "id": "2026-12-09-009",
+      "id": "2026-12-09-012",
       "published": "2026-12-09",
       "title": "Cyberattacks Hit Several Munich Re Group Companies",
       "category": "general",
@@ -192,7 +251,7 @@
       ]
     },
     {
-      "id": "2026-12-09-010",
+      "id": "2026-12-09-013",
       "published": "2026-12-09",
       "title": "Microsoft fixes boot issues caused by recent Windows updates",
       "category": "general",
@@ -210,7 +269,7 @@
       ]
     },
     {
-      "id": "2026-12-09-011",
+      "id": "2026-12-09-014",
       "published": "2026-12-09",
       "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
       "category": "vuln",
@@ -231,7 +290,7 @@
       ]
     },
     {
-      "id": "2026-12-09-012",
+      "id": "2026-12-09-015",
       "published": "2026-12-09",
       "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
       "category": "vuln",
@@ -382,64 +441,6 @@
     },
     {
       "id": "2026-12-08-008",
-      "published": "2026-12-08",
-      "title": "New macOS malware hides remote access behind virtual display",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-      "tags": [
-        "Apple"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-009",
-      "published": "2026-12-08",
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-      "tags": [
-        "Microsoft",
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-010",
-      "published": "2026-12-08",
-      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
-      "tags": [
-        "ICS/OT",
-        "ICS",
-        "OT",
-        "Podcast"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-011",
       "published": "2026-12-08",
       "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
       "category": "business",

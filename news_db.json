@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:25:04Z",
+  "updated": "2026-12-09T18:25:06Z",
   "window_days": 7,
   "items": [
     {
@@ -124,6 +124,44 @@
     {
       "id": "2026-12-09-007",
       "published": "2026-12-09",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-008",
+      "published": "2026-12-09",
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-009",
+      "published": "2026-12-09",
       "title": "Australia Post Data Breach Impacts 5.3 Million People",
       "category": "breach",
       "severity": "HIGH",
@@ -143,7 +181,7 @@
       ]
     },
     {
-      "id": "2026-12-09-008",
+      "id": "2026-12-09-010",
       "published": "2026-12-09",
       "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
       "category": "vuln",
@@ -164,7 +202,7 @@
       ]
     },
     {
-      "id": "2026-12-09-009",
+      "id": "2026-12-09-011",
       "published": "2026-12-09",
       "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
       "category": "breach",
@@ -185,7 +223,7 @@
       ]
     },
     {
-      "id": "2026-12-09-010",
+      "id": "2026-12-09-012",
       "published": "2026-12-09",
       "title": "Cyberattacks Hit Several Munich Re Group Companies",
       "category": "general",
@@ -205,7 +243,7 @@
       ]
     },
     {
-      "id": "2026-12-09-011",
+      "id": "2026-12-09-013",
       "published": "2026-12-09",
       "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
       "category": "vuln",
@@ -226,7 +264,28 @@
       ]
     },
     {
-      "id": "2026-12-09-012",
+      "id": "2026-12-09-014",
+      "published": "2026-12-09",
+      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Ivanti",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-015",
       "published": "2026-12-09",
       "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
       "category": "ics",
