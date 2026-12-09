@@ -3,6 +3,11 @@
  "updated": "2026-12-09",
  "items": [
   {
+   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+   "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+   "date": "2026-12-09"
+  },
+  {
    "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
    "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
    "date": "2026-12-09"
@@ -46,11 +51,6 @@
    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
    "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
    "date": "2026-12-07"
-  },
-  {
-   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-   "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-   "date": "2026-12-04"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:25:04Z",
+  "updated": "2026-12-09T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -55,6 +55,71 @@
     {
       "id": "2026-12-09-003",
       "published": "2026-12-09",
+      "title": "Australia Post Data Breach Impacts 5.3 Million People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Australia",
+        "Australia Post",
+        "data breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-004",
+      "published": "2026-12-09",
+      "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+      "category": "ics",
+      "severity": "HIGH",
+      "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .",
+      "tags": [
+        "ICS/OT",
+        "ICS",
+        "ICS Patch Tuesday",
+        "Patch Tuesday",
+        "Schneider Electric",
+        "Siemens"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-005",
+      "published": "2026-12-09",
+      "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Cobalt Strike",
+        "data breach",
+        "Fortra"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-006",
+      "published": "2026-12-09",
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
       "category": "ransomware",
       "severity": "HIGH",
@@ -71,7 +136,7 @@
       ]
     },
     {
-      "id": "2026-12-09-004",
+      "id": "2026-12-09-007",
       "published": "2026-12-09",
       "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
       "category": "vuln",
@@ -89,7 +154,7 @@
       ]
     },
     {
-      "id": "2026-12-09-005",
+      "id": "2026-12-09-008",
       "published": "2026-12-09",
       "title": "Microsoft resolves SQL Server issues caused by Windows updates",
       "category": "general",
@@ -107,7 +172,7 @@
       ]
     },
     {
-      "id": "2026-12-09-006",
+      "id": "2026-12-09-009",
       "published": "2026-12-09",
       "title": "Cyberattacks Hit Several Munich Re Group Companies",
       "category": "general",
@@ -127,7 +192,7 @@
       ]
     },
     {
-      "id": "2026-12-09-007",
+      "id": "2026-12-09-010",
       "published": "2026-12-09",
       "title": "Microsoft fixes boot issues caused by recent Windows updates",
       "category": "general",
@@ -145,7 +210,7 @@
       ]
     },
     {
-      "id": "2026-12-09-008",
+      "id": "2026-12-09-011",
       "published": "2026-12-09",
       "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
       "category": "vuln",
@@ -166,7 +231,7 @@
       ]
     },
     {
-      "id": "2026-12-09-009",
+      "id": "2026-12-09-012",
       "published": "2026-12-09",
       "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
       "category": "vuln",
@@ -228,48 +293,6 @@
     {
       "id": "2026-12-08-003",
       "published": "2026-12-08",
-      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Patch",
-        "Patch Tuesday",
-        "SAP",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-004",
-      "published": "2026-12-08",
-      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "HashiCorp"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-005",
-      "published": "2026-12-08",
       "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
       "category": "general",
       "severity": "MEDIUM",
@@ -286,7 +309,7 @@
       ]
     },
     {
-      "id": "2026-12-08-006",
+      "id": "2026-12-08-004",
       "published": "2026-12-08",
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
       "category": "general",
@@ -304,7 +327,7 @@
       ]
     },
     {
-      "id": "2026-12-08-007",
+      "id": "2026-12-08-005",
       "published": "2026-12-08",
       "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
       "category": "general",
@@ -322,7 +345,7 @@
       ]
     },
     {
-      "id": "2026-12-08-008",
+      "id": "2026-12-08-006",
       "published": "2026-12-08",
       "title": "Microsoft releases Windows 10 KB5134642 extended security update",
       "category": "vuln",
@@ -340,7 +363,7 @@
       ]
     },
     {
-      "id": "2026-12-08-009",
+      "id": "2026-12-08-007",
       "published": "2026-12-08",
       "title": "Texas Workforce Commission down for days amid account hijack reports",
       "category": "general",
@@ -358,7 +381,7 @@
       ]
     },
     {
-      "id": "2026-12-08-010",
+      "id": "2026-12-08-008",
       "published": "2026-12-08",
       "title": "New macOS malware hides remote access behind virtual display",
       "category": "malware",
@@ -376,7 +399,7 @@
       ]
     },
     {
-      "id": "2026-12-08-011",
+      "id": "2026-12-08-009",
       "published": "2026-12-08",
       "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
       "category": "vuln",
@@ -395,7 +418,7 @@
       ]
     },
     {
-      "id": "2026-12-08-012",
+      "id": "2026-12-08-010",
       "published": "2026-12-08",
       "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
       "category": "general",
@@ -416,25 +439,7 @@
       ]
     },
     {
-      "id": "2026-12-08-013",
-      "published": "2026-12-08",
-      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Incident Response"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-014",
+      "id": "2026-12-08-011",
       "published": "2026-12-08",
       "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
       "category": "business",
