@@ -1,7 +1,140 @@
 {
-  "updated": "2026-12-04T08:10:38Z",
+  "updated": "2026-12-09T08:10:33Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "36d0271f78",
+      "published": "2026-12-08",
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "topic": "vuln",
+      "source": "Talos",
+      "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
+      "tags": [
+        "cvss",
+        "vulnerability",
+        "remote code execution",
+        "vulnerabilities",
+        "use after free"
+      ],
+      "cves": [
+        "CVE-2026-116709",
+        "CVE-2026-116711",
+        "CVE-2026-116713",
+        "CVE-2026-118121",
+        "CVE-2026-118158",
+        "CVE-2026-118281",
+        "CVE-2026-118284",
+        "CVE-2026-118743"
+      ],
+      "read_min": 20,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Talos",
+          "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "ef9e6ffc4c",
+      "published": "2026-12-08",
+      "title": "The December 2026 Security Update Review",
+      "topic": "vuln",
+      "source": "ZDI",
+      "summary": "The final month of 2026, and Microsoft and Adobe have released what we hope will be their last security patches for the year. This will also be my last patch blog – in this format. Starting next month, this blog will provide a more visual guide to the patch releases. With the onslaught on bugs month after month, I feel this new format provides you with the critical information you need in a timelier manner.",
+      "tags": [
+        "vulnerability",
+        "remote code execution",
+        "cvss",
+        "exploits",
+        "exploit"
+      ],
+      "cves": [
+        "CVE-2026-103566",
+        "CVE-2026-105019",
+        "CVE-2026-105550",
+        "CVE-2026-105555",
+        "CVE-2026-105576",
+        "CVE-2026-105730",
+        "CVE-2026-109458",
+        "CVE-2026-109470"
+      ],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "ZDI",
+          "url": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review"
+        }
+      ]
+    },
+    {
+      "id": "36b7774240",
+      "published": "2026-12-08",
+      "title": "A patching playbook built from 500+ merged fixes",
+      "topic": "vuln",
+      "source": "Trail of Bits",
+      "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation.",
+      "tags": [
+        "vulnerabilities",
+        "vulnerability",
+        "exploit",
+        "exploitation"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Trail of Bits",
+          "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes"
+        }
+      ]
+    },
+    {
+      "id": "4040c8c9c3",
+      "published": "2026-12-08",
+      "title": "Inside the Intel 8087 chip: logarithm algorithms",
+      "topic": "reverse",
+      "source": "righto.com",
+      "summary": "Comments",
+      "tags": [
+        "reverse"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "righto.com",
+          "url": "https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm"
+        }
+      ]
+    },
+    {
+      "id": "507ea9acd4",
+      "published": "2026-12-08",
+      "title": "Machine learning threat detection in Elastic Security",
+      "topic": "malware",
+      "source": "Elastic Labs",
+      "summary": "Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply. Elastic Security has seven prebuilt machine learning (ML) integrations, wired to 60 detection rules that are mapped to MITRE ATT&CK . Prebuilt anomaly detection jobs run alongside them.",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "read_min": 14,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection"
+        }
+      ]
+    },
     {
       "id": "54e3440260",
       "published": "2026-12-03",
