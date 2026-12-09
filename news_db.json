@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:25:04Z",
+  "updated": "2026-12-09T07:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -60,6 +60,60 @@
     {
       "id": "2026-12-08-004",
       "published": "2026-12-08",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-005",
+      "published": "2026-12-08",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-006",
+      "published": "2026-12-08",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-007",
+      "published": "2026-12-08",
       "title": "Australia Post discloses data breach affecting 5 million customers",
       "category": "breach",
       "severity": "HIGH",
@@ -76,9 +130,9 @@
       ]
     },
     {
-      "id": "2026-12-08-005",
+      "id": "2026-12-08-008",
       "published": "2026-12-08",
-      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
       "category": "vuln",
       "severity": "CRITICAL",
       "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
@@ -94,7 +148,25 @@
       ]
     },
     {
-      "id": "2026-12-08-006",
+      "id": "2026-12-08-009",
+      "published": "2026-12-08",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "category": "supply-chain",
+      "severity": "HIGH",
+      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+      "tags": [
+        "supply-chain"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-010",
       "published": "2026-12-08",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "category": "malware",
@@ -112,7 +184,7 @@
       ]
     },
     {
-      "id": "2026-12-08-007",
+      "id": "2026-12-08-011",
       "published": "2026-12-08",
       "title": "Nestlé investigates cyberattack claimed by two hacking groups",
       "category": "general",
@@ -130,7 +202,7 @@
       ]
     },
     {
-      "id": "2026-12-08-008",
+      "id": "2026-12-08-012",
       "published": "2026-12-08",
       "title": "New macOS malware hides remote access behind virtual display",
       "category": "malware",
@@ -148,7 +220,7 @@
       ]
     },
     {
-      "id": "2026-12-08-009",
+      "id": "2026-12-08-013",
       "published": "2026-12-08",
       "title": "Texas Workforce Commission down for days amid account hijack reports",
       "category": "general",
@@ -166,7 +238,7 @@
       ]
     },
     {
-      "id": "2026-12-08-010",
+      "id": "2026-12-08-014",
       "published": "2026-12-08",
       "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
       "category": "vuln",
@@ -184,7 +256,7 @@
       ]
     },
     {
-      "id": "2026-12-08-011",
+      "id": "2026-12-08-015",
       "published": "2026-12-08",
       "title": "Woolworths shuts down website, online shopping after new breach",
       "category": "breach",
@@ -202,7 +274,7 @@
       ]
     },
     {
-      "id": "2026-12-08-012",
+      "id": "2026-12-08-016",
       "published": "2026-12-08",
       "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
       "category": "breach",
@@ -222,7 +294,7 @@
       ]
     },
     {
-      "id": "2026-12-08-013",
+      "id": "2026-12-08-017",
       "published": "2026-12-08",
       "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
       "category": "general",
@@ -243,7 +315,7 @@
       ]
     },
     {
-      "id": "2026-12-08-014",
+      "id": "2026-12-08-018",
       "published": "2026-12-08",
       "title": "HashiCorp Restricts Software Releases Following Cyberattack",
       "category": "breach",
@@ -263,7 +335,7 @@
       ]
     },
     {
-      "id": "2026-12-08-015",
+      "id": "2026-12-08-019",
       "published": "2026-12-08",
       "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
       "category": "business",
@@ -284,7 +356,7 @@
       ]
     },
     {
-      "id": "2026-12-08-016",
+      "id": "2026-12-08-020",
       "published": "2026-12-08",
       "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
       "category": "vuln",
@@ -308,7 +380,7 @@
       ]
     },
     {
-      "id": "2026-12-08-017",
+      "id": "2026-12-08-021",
       "published": "2026-12-08",
       "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
       "category": "breach",
@@ -331,7 +403,7 @@
       ]
     },
     {
-      "id": "2026-12-08-018",
+      "id": "2026-12-08-022",
       "published": "2026-12-08",
       "title": "Researcher Earns $75,000 for Google.com Vulnerability",
       "category": "vuln",
@@ -352,7 +424,7 @@
       ]
     },
     {
-      "id": "2026-12-08-019",
+      "id": "2026-12-08-023",
       "published": "2026-12-08",
       "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
       "category": "vuln",
@@ -374,7 +446,7 @@
       ]
     },
     {
-      "id": "2026-12-08-020",
+      "id": "2026-12-08-024",
       "published": "2026-12-08",
       "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
       "category": "general",
@@ -392,7 +464,7 @@
       ]
     },
     {
-      "id": "2026-12-08-021",
+      "id": "2026-12-08-025",
       "published": "2026-12-08",
       "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
       "category": "general",
@@ -2123,400 +2195,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-001",
-      "published": "2026-12-01",
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-      "tags": [
-        "Google",
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-002",
-      "published": "2026-12-01",
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-003",
-      "published": "2026-12-01",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-004",
-      "published": "2026-12-01",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Government"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-005",
-      "published": "2026-12-01",
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-006",
-      "published": "2026-12-01",
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-007",
-      "published": "2026-12-01",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-008",
-      "published": "2026-12-01",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-009",
-      "published": "2026-12-01",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-010",
-      "published": "2026-12-01",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Government"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-011",
-      "published": "2026-12-01",
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-012",
-      "published": "2026-12-01",
-      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-013",
-      "published": "2026-12-01",
-      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Data Protection",
-        "Anthropic",
-        "encryption",
-        "PQC"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-014",
-      "published": "2026-12-01",
-      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "Anthropic",
-        "safety"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-015",
-      "published": "2026-12-01",
-      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "AI",
-        "Canada",
-        "cyberattack"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-016",
-      "published": "2026-12-01",
-      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "vulnerability",
-        "WordPress",
-        "WP Rocket"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-017",
-      "published": "2026-12-01",
-      "title": "easyDNS Data Breach Impacts Customer Information",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "easyDNS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-018",
-      "published": "2026-12-01",
-      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "electric",
-        "energy",
-        "Japan",
-        "power"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-019",
-      "published": "2026-12-01",
-      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "data leak",
-        "exploited",
-        "React2Keys",
-        "React2Shell",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-020",
-      "published": "2026-12-01",
-      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "CMS",
-        "exploited",
-        "Typo3",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
         }
       ]
     }

@@ -1,9 +1,46 @@
 {
-  "updated": "2026-12-08T18:25:04Z",
+  "updated": "2026-12-08T20:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-08-001",
+      "published": "2026-12-08",
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-002",
+      "published": "2026-12-08",
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+      "tags": [
+        "Microsoft",
+        "Software"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-003",
       "published": "2026-12-08",
       "title": "AARP takes systems offline over AI-related security concerns",
       "category": "general",
@@ -21,7 +58,7 @@
       ]
     },
     {
-      "id": "2026-12-08-002",
+      "id": "2026-12-08-004",
       "published": "2026-12-08",
       "title": "Australia Post discloses data breach affecting 5 million customers",
       "category": "breach",
@@ -39,7 +76,7 @@
       ]
     },
     {
-      "id": "2026-12-08-003",
+      "id": "2026-12-08-005",
       "published": "2026-12-08",
       "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
       "category": "vuln",
@@ -57,7 +94,7 @@
       ]
     },
     {
-      "id": "2026-12-08-004",
+      "id": "2026-12-08-006",
       "published": "2026-12-08",
       "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
       "category": "malware",
@@ -75,7 +112,7 @@
       ]
     },
     {
-      "id": "2026-12-08-005",
+      "id": "2026-12-08-007",
       "published": "2026-12-08",
       "title": "Nestlé investigates cyberattack claimed by two hacking groups",
       "category": "general",
@@ -93,7 +130,43 @@
       ]
     },
     {
-      "id": "2026-12-08-006",
+      "id": "2026-12-08-008",
+      "published": "2026-12-08",
+      "title": "New macOS malware hides remote access behind virtual display",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+      "tags": [
+        "Apple"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-009",
+      "published": "2026-12-08",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-010",
       "published": "2026-12-08",
       "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
       "category": "vuln",
@@ -111,7 +184,7 @@
       ]
     },
     {
-      "id": "2026-12-08-007",
+      "id": "2026-12-08-011",
       "published": "2026-12-08",
       "title": "Woolworths shuts down website, online shopping after new breach",
       "category": "breach",
@@ -129,7 +202,7 @@
       ]
     },
     {
-      "id": "2026-12-08-008",
+      "id": "2026-12-08-012",
       "published": "2026-12-08",
       "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
       "category": "breach",
@@ -149,7 +222,7 @@
       ]
     },
     {
-      "id": "2026-12-08-009",
+      "id": "2026-12-08-013",
       "published": "2026-12-08",
       "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
       "category": "general",
@@ -170,7 +243,7 @@
       ]
     },
     {
-      "id": "2026-12-08-010",
+      "id": "2026-12-08-014",
       "published": "2026-12-08",
       "title": "HashiCorp Restricts Software Releases Following Cyberattack",
       "category": "breach",
@@ -190,7 +263,7 @@
       ]
     },
     {
-      "id": "2026-12-08-011",
+      "id": "2026-12-08-015",
       "published": "2026-12-08",
       "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
       "category": "business",
@@ -211,7 +284,31 @@
       ]
     },
     {
-      "id": "2026-12-08-012",
+      "id": "2026-12-08-016",
+      "published": "2026-12-08",
+      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Microsoft",
+        "Patch Tuesday"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-017",
       "published": "2026-12-08",
       "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
       "category": "breach",
@@ -234,7 +331,7 @@
       ]
     },
     {
-      "id": "2026-12-08-013",
+      "id": "2026-12-08-018",
       "published": "2026-12-08",
       "title": "Researcher Earns $75,000 for Google.com Vulnerability",
       "category": "vuln",
@@ -255,7 +352,7 @@
       ]
     },
     {
-      "id": "2026-12-08-014",
+      "id": "2026-12-08-019",
       "published": "2026-12-08",
       "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
       "category": "vuln",
@@ -277,7 +374,7 @@
       ]
     },
     {
-      "id": "2026-12-08-015",
+      "id": "2026-12-08-020",
       "published": "2026-12-08",
       "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
       "category": "general",
@@ -295,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-08-016",
+      "id": "2026-12-08-021",
       "published": "2026-12-08",
       "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
       "category": "general",
