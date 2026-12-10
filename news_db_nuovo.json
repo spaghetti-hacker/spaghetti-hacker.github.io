@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:25:08Z",
+  "updated": "2026-12-10T07:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -76,6 +76,24 @@
     {
       "id": "2026-12-09-004",
       "published": "2026-12-09",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-005",
+      "published": "2026-12-09",
       "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
       "category": "vuln",
       "severity": "HIGH",
@@ -94,7 +112,7 @@
       ]
     },
     {
-      "id": "2026-12-09-005",
+      "id": "2026-12-09-006",
       "published": "2026-12-09",
       "title": "Australia Post Data Breach Impacts 5.3 Million People",
       "category": "breach",
@@ -115,7 +133,7 @@
       ]
     },
     {
-      "id": "2026-12-09-006",
+      "id": "2026-12-09-007",
       "published": "2026-12-09",
       "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
       "category": "ics",
@@ -138,7 +156,7 @@
       ]
     },
     {
-      "id": "2026-12-09-007",
+      "id": "2026-12-09-008",
       "published": "2026-12-09",
       "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
       "category": "breach",
@@ -159,7 +177,7 @@
       ]
     },
     {
-      "id": "2026-12-09-008",
+      "id": "2026-12-09-009",
       "published": "2026-12-09",
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
       "category": "ransomware",
@@ -177,7 +195,7 @@
       ]
     },
     {
-      "id": "2026-12-09-009",
+      "id": "2026-12-09-010",
       "published": "2026-12-09",
       "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
       "category": "vuln",
@@ -195,7 +213,43 @@
       ]
     },
     {
-      "id": "2026-12-09-010",
+      "id": "2026-12-09-011",
+      "published": "2026-12-09",
+      "title": "The Hidden Cost of Bias in Cybersecurity",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
+      "tags": [
+        "Management & Strategy"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-012",
+      "published": "2026-12-09",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "tags": [
+        "Cloud"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-013",
       "published": "2026-12-09",
       "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
       "category": "general",
@@ -213,7 +267,7 @@
       ]
     },
     {
-      "id": "2026-12-09-011",
+      "id": "2026-12-09-014",
       "published": "2026-12-09",
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
       "category": "general",
@@ -231,7 +285,7 @@
       ]
     },
     {
-      "id": "2026-12-09-012",
+      "id": "2026-12-09-015",
       "published": "2026-12-09",
       "title": "Microsoft resolves SQL Server issues caused by Windows updates",
       "category": "general",
@@ -249,7 +303,7 @@
       ]
     },
     {
-      "id": "2026-12-09-013",
+      "id": "2026-12-09-016",
       "published": "2026-12-09",
       "title": "Cyberattacks Hit Several Munich Re Group Companies",
       "category": "general",
@@ -269,7 +323,7 @@
       ]
     },
     {
-      "id": "2026-12-09-014",
+      "id": "2026-12-09-017",
       "published": "2026-12-09",
       "title": "Microsoft fixes boot issues caused by recent Windows updates",
       "category": "general",
@@ -287,7 +341,7 @@
       ]
     },
     {
-      "id": "2026-12-09-015",
+      "id": "2026-12-09-018",
       "published": "2026-12-09",
       "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
       "category": "vuln",
@@ -308,7 +362,7 @@
       ]
     },
     {
-      "id": "2026-12-09-016",
+      "id": "2026-12-09-019",
       "published": "2026-12-09",
       "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
       "category": "vuln",
@@ -414,63 +468,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-006",
-      "published": "2026-12-08",
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-007",
-      "published": "2026-12-08",
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-008",
-      "published": "2026-12-08",
-      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
-      "tags": [
-        "Cybersecurity Funding",
-        "emerge from stealth",
-        "funding",
-        "Kora Security"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/"
         }
       ]
     },

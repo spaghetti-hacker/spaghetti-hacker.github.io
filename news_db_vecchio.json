@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:25:06Z",
+  "updated": "2026-12-09T20:25:08Z",
   "window_days": 7,
   "items": [
     {
@@ -41,6 +41,24 @@
     {
       "id": "2026-12-09-003",
       "published": "2026-12-09",
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-004",
+      "published": "2026-12-09",
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
       "category": "ransomware",
       "severity": "HIGH",
@@ -57,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-09-004",
+      "id": "2026-12-09-005",
       "published": "2026-12-09",
       "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
       "category": "vuln",
@@ -75,7 +93,7 @@
       ]
     },
     {
-      "id": "2026-12-09-005",
+      "id": "2026-12-09-006",
       "published": "2026-12-09",
       "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
       "category": "vuln",
@@ -104,7 +122,7 @@
       ]
     },
     {
-      "id": "2026-12-09-006",
+      "id": "2026-12-09-007",
       "published": "2026-12-09",
       "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
       "category": "vuln",
@@ -122,7 +140,7 @@
       ]
     },
     {
-      "id": "2026-12-09-007",
+      "id": "2026-12-09-008",
       "published": "2026-12-09",
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
       "category": "general",
@@ -140,7 +158,7 @@
       ]
     },
     {
-      "id": "2026-12-09-008",
+      "id": "2026-12-09-009",
       "published": "2026-12-09",
       "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
       "category": "vuln",
@@ -160,7 +178,7 @@
       ]
     },
     {
-      "id": "2026-12-09-009",
+      "id": "2026-12-09-010",
       "published": "2026-12-09",
       "title": "Australia Post Data Breach Impacts 5.3 Million People",
       "category": "breach",
@@ -181,7 +199,7 @@
       ]
     },
     {
-      "id": "2026-12-09-010",
+      "id": "2026-12-09-011",
       "published": "2026-12-09",
       "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
       "category": "vuln",
@@ -202,7 +220,7 @@
       ]
     },
     {
-      "id": "2026-12-09-011",
+      "id": "2026-12-09-012",
       "published": "2026-12-09",
       "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
       "category": "breach",
@@ -223,7 +241,7 @@
       ]
     },
     {
-      "id": "2026-12-09-012",
+      "id": "2026-12-09-013",
       "published": "2026-12-09",
       "title": "Cyberattacks Hit Several Munich Re Group Companies",
       "category": "general",
@@ -243,7 +261,7 @@
       ]
     },
     {
-      "id": "2026-12-09-013",
+      "id": "2026-12-09-014",
       "published": "2026-12-09",
       "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
       "category": "vuln",
@@ -264,7 +282,7 @@
       ]
     },
     {
-      "id": "2026-12-09-014",
+      "id": "2026-12-09-015",
       "published": "2026-12-09",
       "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
       "category": "vuln",
@@ -285,7 +303,7 @@
       ]
     },
     {
-      "id": "2026-12-09-015",
+      "id": "2026-12-09-016",
       "published": "2026-12-09",
       "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
       "category": "ics",
@@ -677,10 +695,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
         }
       ]
     },
