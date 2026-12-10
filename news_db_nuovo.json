@@ -1,9 +1,104 @@
 {
-  "updated": "2026-12-10T08:25:04Z",
+  "updated": "2026-12-10T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-10-001",
+      "published": "2026-12-10",
+      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Cisco",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-002",
+      "published": "2026-12-10",
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+      "category": "ics",
+      "severity": "HIGH",
+      "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+      "tags": [
+        "ICS/OT",
+        "Malware & Threats",
+        "ICS",
+        "ICS malware",
+        "malware",
+        "OT"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-003",
+      "published": "2026-12-10",
+      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Fortinet",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-004",
+      "published": "2026-12-10",
+      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "F5",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-005",
       "published": "2026-12-10",
       "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
       "category": "vuln",
@@ -21,7 +116,83 @@
       ]
     },
     {
-      "id": "2026-12-10-002",
+      "id": "2026-12-10-006",
+      "published": "2026-12-10",
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+      "tags": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-007",
+      "published": "2026-12-10",
+      "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Identity & Access",
+        "AI",
+        "identity"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-008",
+      "published": "2026-12-10",
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-009",
+      "published": "2026-12-10",
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-010",
       "published": "2026-12-10",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "category": "general",
@@ -39,26 +210,22 @@
       ]
     },
     {
-      "id": "2026-12-10-003",
+      "id": "2026-12-10-011",
       "published": "2026-12-10",
-      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
+      "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
       "tags": [
-        "Vulnerabilities",
-        "Cisco",
-        "exploited",
-        "vulnerability",
-        "Zero-Day"
+        "Funding/M&A",
+        "funding",
+        "Zero Trust"
       ],
-      "cves": [
-        "CVE-2026-131530"
-      ],
+      "cves": [],
       "sources": [
         {
           "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+          "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"
         }
       ]
     },
@@ -86,56 +253,6 @@
     {
       "id": "2026-12-09-002",
       "published": "2026-12-09",
-      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Chrome",
-        "Firefox",
-        "patches"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-003",
-      "published": "2026-12-09",
-      "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
-      "tags": [
-        "Vulnerabilities",
-        ".NET",
-        "exploited",
-        "Microsoft",
-        "NemesIIS",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-004",
-      "published": "2026-12-09",
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
       "category": "breach",
       "severity": "HIGH",
@@ -152,7 +269,7 @@
       ]
     },
     {
-      "id": "2026-12-09-005",
+      "id": "2026-12-09-003",
       "published": "2026-12-09",
       "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
       "category": "vuln",
@@ -172,7 +289,7 @@
       ]
     },
     {
-      "id": "2026-12-09-006",
+      "id": "2026-12-09-004",
       "published": "2026-12-09",
       "title": "Australia Post Data Breach Impacts 5.3 Million People",
       "category": "breach",
@@ -193,7 +310,7 @@
       ]
     },
     {
-      "id": "2026-12-09-007",
+      "id": "2026-12-09-005",
       "published": "2026-12-09",
       "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
       "category": "ics",
@@ -216,28 +333,7 @@
       ]
     },
     {
-      "id": "2026-12-09-008",
-      "published": "2026-12-09",
-      "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Cobalt Strike",
-        "data breach",
-        "Fortra"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-009",
+      "id": "2026-12-09-006",
       "published": "2026-12-09",
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
       "category": "ransomware",
@@ -255,7 +351,7 @@
       ]
     },
     {
-      "id": "2026-12-09-010",
+      "id": "2026-12-09-007",
       "published": "2026-12-09",
       "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
       "category": "vuln",
@@ -273,7 +369,7 @@
       ]
     },
     {
-      "id": "2026-12-09-011",
+      "id": "2026-12-09-008",
       "published": "2026-12-09",
       "title": "The Hidden Cost of Bias in Cybersecurity",
       "category": "general",
@@ -291,7 +387,7 @@
       ]
     },
     {
-      "id": "2026-12-09-012",
+      "id": "2026-12-09-009",
       "published": "2026-12-09",
       "title": "Bare metal host Latitude.sh breach led to customer server hacks",
       "category": "general",
@@ -309,7 +405,7 @@
       ]
     },
     {
-      "id": "2026-12-09-013",
+      "id": "2026-12-09-010",
       "published": "2026-12-09",
       "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
       "category": "general",
@@ -327,7 +423,7 @@
       ]
     },
     {
-      "id": "2026-12-09-014",
+      "id": "2026-12-09-011",
       "published": "2026-12-09",
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
       "category": "general",
@@ -345,7 +441,7 @@
       ]
     },
     {
-      "id": "2026-12-09-015",
+      "id": "2026-12-09-012",
       "published": "2026-12-09",
       "title": "Microsoft resolves SQL Server issues caused by Windows updates",
       "category": "general",
@@ -363,27 +459,7 @@
       ]
     },
     {
-      "id": "2026-12-09-016",
-      "published": "2026-12-09",
-      "title": "Cyberattacks Hit Several Munich Re Group Companies",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
-      "tags": [
-        "cyberattack",
-        "insurance",
-        "Munich Re"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-017",
+      "id": "2026-12-09-013",
       "published": "2026-12-09",
       "title": "Microsoft fixes boot issues caused by recent Windows updates",
       "category": "general",
@@ -397,81 +473,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-018",
-      "published": "2026-12-09",
-      "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Enterprise Patch Tuesday",
-        "Patch Tuesday",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-019",
-      "published": "2026-12-09",
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-001",
-      "published": "2026-12-08",
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-002",
-      "published": "2026-12-08",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
         }
       ]
     },
