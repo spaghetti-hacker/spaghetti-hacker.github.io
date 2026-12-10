@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:25:04Z",
+  "updated": "2026-12-10T14:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -78,6 +78,24 @@
     {
       "id": "2026-12-10-005",
       "published": "2026-12-10",
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-006",
+      "published": "2026-12-10",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "category": "general",
       "severity": "MEDIUM",
@@ -94,7 +112,7 @@
       ]
     },
     {
-      "id": "2026-12-10-006",
+      "id": "2026-12-10-007",
       "published": "2026-12-10",
       "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
       "category": "ics",
@@ -117,7 +135,7 @@
       ]
     },
     {
-      "id": "2026-12-10-007",
+      "id": "2026-12-10-008",
       "published": "2026-12-10",
       "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
       "category": "general",
@@ -138,7 +156,27 @@
       ]
     },
     {
-      "id": "2026-12-10-008",
+      "id": "2026-12-10-009",
+      "published": "2026-12-10",
+      "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "AI",
+        "cyberattack"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-010",
       "published": "2026-12-10",
       "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
       "category": "vuln",
@@ -166,7 +204,7 @@
       ]
     },
     {
-      "id": "2026-12-10-009",
+      "id": "2026-12-10-011",
       "published": "2026-12-10",
       "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
       "category": "vuln",
@@ -187,7 +225,7 @@
       ]
     },
     {
-      "id": "2026-12-10-010",
+      "id": "2026-12-10-012",
       "published": "2026-12-10",
       "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
       "category": "vuln",
@@ -210,7 +248,28 @@
       ]
     },
     {
-      "id": "2026-12-10-011",
+      "id": "2026-12-10-013",
+      "published": "2026-12-10",
+      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Nestle",
+        "Ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-014",
       "published": "2026-12-10",
       "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
       "category": "business",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:25:03Z",
+  "updated": "2026-12-10T18:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -33,6 +33,33 @@
     {
       "id": "2026-12-10-002",
       "published": "2026-12-10",
+      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Fortinet",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-003",
+      "published": "2026-12-10",
       "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
       "category": "breach",
       "severity": "HIGH",
@@ -52,7 +79,7 @@
       ]
     },
     {
-      "id": "2026-12-10-003",
+      "id": "2026-12-10-004",
       "published": "2026-12-10",
       "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
       "category": "ics",
@@ -71,29 +98,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-004",
-      "published": "2026-12-10",
-      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Fortinet",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
         }
       ]
     },
@@ -139,6 +143,71 @@
     {
       "id": "2026-12-10-007",
       "published": "2026-12-10",
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-008",
+      "published": "2026-12-10",
+      "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        ".NET",
+        "exploited",
+        "NemesIIS",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-009",
+      "published": "2026-12-10",
+      "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Linux",
+        "Linux kernel"
+      ],
+      "cves": [
+        "CVE-2026-52910"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-010",
+      "published": "2026-12-10",
       "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "category": "general",
       "severity": "MEDIUM",
@@ -155,7 +224,7 @@
       ]
     },
     {
-      "id": "2026-12-10-008",
+      "id": "2026-12-10-011",
       "published": "2026-12-10",
       "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
       "category": "general",
@@ -175,7 +244,7 @@
       ]
     },
     {
-      "id": "2026-12-10-009",
+      "id": "2026-12-10-012",
       "published": "2026-12-10",
       "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
       "category": "general",
@@ -194,7 +263,7 @@
       ]
     },
     {
-      "id": "2026-12-10-010",
+      "id": "2026-12-10-013",
       "published": "2026-12-10",
       "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
       "category": "general",
@@ -215,7 +284,7 @@
       ]
     },
     {
-      "id": "2026-12-10-011",
+      "id": "2026-12-10-014",
       "published": "2026-12-10",
       "title": "Microsoft fixes printing issues triggered by security updates",
       "category": "general",
@@ -233,7 +302,7 @@
       ]
     },
     {
-      "id": "2026-12-10-012",
+      "id": "2026-12-10-015",
       "published": "2026-12-10",
       "title": "Microsoft confirms Bluetooth issues after December Windows updates",
       "category": "general",
@@ -251,7 +320,7 @@
       ]
     },
     {
-      "id": "2026-12-10-013",
+      "id": "2026-12-10-016",
       "published": "2026-12-10",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "category": "general",
@@ -269,7 +338,7 @@
       ]
     },
     {
-      "id": "2026-12-10-014",
+      "id": "2026-12-10-017",
       "published": "2026-12-10",
       "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
       "category": "business",
@@ -291,27 +360,6 @@
     {
       "id": "2026-12-09-001",
       "published": "2026-12-09",
-      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Ivanti",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-002",
-      "published": "2026-12-09",
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
       "category": "breach",
       "severity": "HIGH",
@@ -328,7 +376,7 @@
       ]
     },
     {
-      "id": "2026-12-09-003",
+      "id": "2026-12-09-002",
       "published": "2026-12-09",
       "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
       "category": "vuln",
@@ -348,61 +396,7 @@
       ]
     },
     {
-      "id": "2026-12-09-004",
-      "published": "2026-12-09",
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-005",
-      "published": "2026-12-09",
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-006",
-      "published": "2026-12-09",
-      "title": "The Hidden Cost of Bias in Cybersecurity",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
-      "tags": [
-        "Management & Strategy"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-007",
+      "id": "2026-12-09-003",
       "published": "2026-12-09",
       "title": "Bare metal host Latitude.sh breach led to customer server hacks",
       "category": "general",
@@ -420,7 +414,7 @@
       ]
     },
     {
-      "id": "2026-12-09-008",
+      "id": "2026-12-09-004",
       "published": "2026-12-09",
       "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
       "category": "general",
@@ -438,7 +432,7 @@
       ]
     },
     {
-      "id": "2026-12-09-009",
+      "id": "2026-12-09-005",
       "published": "2026-12-09",
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
       "category": "general",
@@ -456,7 +450,7 @@
       ]
     },
     {
-      "id": "2026-12-09-010",
+      "id": "2026-12-09-006",
       "published": "2026-12-09",
       "title": "Microsoft resolves SQL Server issues caused by Windows updates",
       "category": "general",
