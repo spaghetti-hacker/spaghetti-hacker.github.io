@@ -1,7 +1,86 @@
 {
-  "updated": "2026-12-09T08:10:33Z",
+  "updated": "2026-12-10T08:10:37Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "6329cbb9aa",
+      "published": "2026-12-10",
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "topic": "vuln",
+      "source": "Talos",
+      "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “ Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026.",
+      "tags": [
+        "exploitation",
+        "cve 2026 142748",
+        "cve 2026 145705",
+        "vulnerabilities",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "read_min": 4,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Talos",
+          "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation"
+        }
+      ]
+    },
+    {
+      "id": "607d8797ba",
+      "published": "2026-12-09",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+      "topic": "vuln",
+      "source": "Unit 42",
+      "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance.",
+      "tags": [
+        "vulnerability",
+        "exploited",
+        "cve 2026 142748",
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748"
+        }
+      ]
+    },
+    {
+      "id": "e0704e3bd1",
+      "published": "2026-12-09",
+      "title": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
+      "topic": "vuln",
+      "source": "Elastic Labs",
+      "summary": "Two new ES|QL rules catch NemesIIS and iis2bleed exploit attempts in IIS access and error logs. IIS does not log the Range header that iis2bleed hides in, so we show you how to turn that on first. NemesIIS ( CVE-2026-142748 ) runs attacker code inside w3wp.exe from one unauthenticated HTTP request. iis2bleed ( CVE-2026-145705 ) reads past a cached file in HTTP.sys and can hand back web.config with its machineKey .",
+      "tags": [
+        "cve 2026 145705",
+        "exploitation",
+        "cve 2026 142748",
+        "exploit",
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "read_min": 5,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection"
+        }
+      ]
+    },
     {
       "id": "36d0271f78",
       "published": "2026-12-08",

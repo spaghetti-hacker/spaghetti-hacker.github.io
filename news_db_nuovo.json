@@ -1,7 +1,67 @@
 {
-  "updated": "2026-12-10T07:25:05Z",
+  "updated": "2026-12-10T08:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-10-001",
+      "published": "2026-12-10",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-002",
+      "published": "2026-12-10",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-003",
+      "published": "2026-12-10",
+      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Cisco",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+        }
+      ]
+    },
     {
       "id": "2026-12-09-001",
       "published": "2026-12-09",
@@ -382,44 +442,6 @@
     {
       "id": "2026-12-08-001",
       "published": "2026-12-08",
-      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Microsoft",
-        "Patch Tuesday"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-002",
-      "published": "2026-12-08",
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "category": "supply-chain",
-      "severity": "HIGH",
-      "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-      "tags": [
-        "supply-chain"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-003",
-      "published": "2026-12-08",
       "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
       "category": "general",
       "severity": "MEDIUM",
@@ -436,7 +458,7 @@
       ]
     },
     {
-      "id": "2026-12-08-004",
+      "id": "2026-12-08-002",
       "published": "2026-12-08",
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
       "category": "general",
@@ -450,24 +472,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-08-005",
-      "published": "2026-12-08",
-      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
         }
       ]
     },
