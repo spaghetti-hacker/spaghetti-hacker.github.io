@@ -1,9 +1,64 @@
 {
-  "updated": "2026-12-10T08:25:04Z",
+  "updated": "2026-12-10T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-10-001",
+      "published": "2026-12-10",
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
+      "tags": [
+        "Artificial Intelligence",
+        "Software"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-002",
+      "published": "2026-12-10",
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-003",
+      "published": "2026-12-10",
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-004",
       "published": "2026-12-10",
       "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
       "category": "vuln",
@@ -21,7 +76,7 @@
       ]
     },
     {
-      "id": "2026-12-10-002",
+      "id": "2026-12-10-005",
       "published": "2026-12-10",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "category": "general",
@@ -39,11 +94,55 @@
       ]
     },
     {
-      "id": "2026-12-10-003",
+      "id": "2026-12-10-006",
+      "published": "2026-12-10",
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+      "category": "ics",
+      "severity": "HIGH",
+      "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+      "tags": [
+        "ICS/OT",
+        "Malware & Threats",
+        "ICS",
+        "ICS malware",
+        "malware",
+        "OT"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-007",
+      "published": "2026-12-10",
+      "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Identity & Access",
+        "AI",
+        "identity"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-008",
       "published": "2026-12-10",
       "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
       "category": "vuln",
-      "severity": "MEDIUM",
+      "severity": "CRITICAL",
       "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
       "tags": [
         "Vulnerabilities",
@@ -59,6 +158,74 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-009",
+      "published": "2026-12-10",
+      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "F5",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-010",
+      "published": "2026-12-10",
+      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Fortinet",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-011",
+      "published": "2026-12-10",
+      "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
+      "tags": [
+        "Funding/M&A",
+        "funding",
+        "Zero Trust"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"
         }
       ]
     },
