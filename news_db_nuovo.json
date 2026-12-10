@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:25:04Z",
+  "updated": "2026-12-10T20:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -33,6 +33,24 @@
     {
       "id": "2026-12-10-002",
       "published": "2026-12-10",
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-003",
+      "published": "2026-12-10",
       "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
       "category": "vuln",
       "severity": "HIGH",
@@ -58,7 +76,25 @@
       ]
     },
     {
-      "id": "2026-12-10-003",
+      "id": "2026-12-10-004",
+      "published": "2026-12-10",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-005",
       "published": "2026-12-10",
       "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
       "category": "breach",
@@ -79,7 +115,7 @@
       ]
     },
     {
-      "id": "2026-12-10-004",
+      "id": "2026-12-10-006",
       "published": "2026-12-10",
       "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
       "category": "ics",
@@ -102,7 +138,7 @@
       ]
     },
     {
-      "id": "2026-12-10-005",
+      "id": "2026-12-10-007",
       "published": "2026-12-10",
       "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
       "category": "vuln",
@@ -123,7 +159,7 @@
       ]
     },
     {
-      "id": "2026-12-10-006",
+      "id": "2026-12-10-008",
       "published": "2026-12-10",
       "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
       "category": "vuln",
@@ -141,7 +177,7 @@
       ]
     },
     {
-      "id": "2026-12-10-007",
+      "id": "2026-12-10-009",
       "published": "2026-12-10",
       "title": "Threat hunting with Wazuh: Finding threats that evade detection",
       "category": "general",
@@ -159,7 +195,7 @@
       ]
     },
     {
-      "id": "2026-12-10-008",
+      "id": "2026-12-10-010",
       "published": "2026-12-10",
       "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
       "category": "vuln",
@@ -181,7 +217,7 @@
       ]
     },
     {
-      "id": "2026-12-10-009",
+      "id": "2026-12-10-011",
       "published": "2026-12-10",
       "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
       "category": "vuln",
@@ -206,7 +242,7 @@
       ]
     },
     {
-      "id": "2026-12-10-010",
+      "id": "2026-12-10-012",
       "published": "2026-12-10",
       "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "category": "general",
@@ -224,7 +260,7 @@
       ]
     },
     {
-      "id": "2026-12-10-011",
+      "id": "2026-12-10-013",
       "published": "2026-12-10",
       "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
       "category": "general",
@@ -244,7 +280,7 @@
       ]
     },
     {
-      "id": "2026-12-10-012",
+      "id": "2026-12-10-014",
       "published": "2026-12-10",
       "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
       "category": "general",
@@ -263,7 +299,7 @@
       ]
     },
     {
-      "id": "2026-12-10-013",
+      "id": "2026-12-10-015",
       "published": "2026-12-10",
       "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
       "category": "general",
@@ -284,7 +320,7 @@
       ]
     },
     {
-      "id": "2026-12-10-014",
+      "id": "2026-12-10-016",
       "published": "2026-12-10",
       "title": "Microsoft fixes printing issues triggered by security updates",
       "category": "general",
@@ -302,7 +338,7 @@
       ]
     },
     {
-      "id": "2026-12-10-015",
+      "id": "2026-12-10-017",
       "published": "2026-12-10",
       "title": "Microsoft confirms Bluetooth issues after December Windows updates",
       "category": "general",
@@ -320,7 +356,7 @@
       ]
     },
     {
-      "id": "2026-12-10-016",
+      "id": "2026-12-10-018",
       "published": "2026-12-10",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "category": "general",
@@ -338,7 +374,7 @@
       ]
     },
     {
-      "id": "2026-12-10-017",
+      "id": "2026-12-10-019",
       "published": "2026-12-10",
       "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
       "category": "business",
@@ -428,42 +464,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-005",
-      "published": "2026-12-09",
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-006",
-      "published": "2026-12-09",
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
         }
       ]
     }
