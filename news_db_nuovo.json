@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:25:04Z",
+  "updated": "2026-12-11T18:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,42 @@
     {
       "id": "2026-12-11-002",
       "published": "2026-12-11",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-003",
+      "published": "2026-12-11",
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-004",
+      "published": "2026-12-11",
       "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
       "category": "breach",
       "severity": "HIGH",
@@ -41,7 +77,7 @@
       ]
     },
     {
-      "id": "2026-12-11-003",
+      "id": "2026-12-11-005",
       "published": "2026-12-11",
       "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
       "category": "ransomware",
@@ -64,7 +100,7 @@
       ]
     },
     {
-      "id": "2026-12-11-004",
+      "id": "2026-12-11-006",
       "published": "2026-12-11",
       "title": "Avant Data Breach Impacts Close to 11 Million People",
       "category": "breach",
@@ -84,7 +120,7 @@
       ]
     },
     {
-      "id": "2026-12-11-005",
+      "id": "2026-12-11-007",
       "published": "2026-12-11",
       "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
       "category": "breach",
@@ -104,7 +140,80 @@
       ]
     },
     {
-      "id": "2026-12-11-006",
+      "id": "2026-12-11-008",
+      "published": "2026-12-11",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+      "tags": [
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-009",
+      "published": "2026-12-11",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-010",
+      "published": "2026-12-11",
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-011",
+      "published": "2026-12-11",
+      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .",
+      "tags": [
+        "CISO Strategy",
+        "Risk Management"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-012",
       "published": "2026-12-11",
       "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
       "category": "general",
@@ -112,6 +221,7 @@
       "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
       "tags": [
         "Data Protection",
+        "IBM",
         "Quantum"
       ],
       "cves": [],
@@ -123,7 +233,7 @@
       ]
     },
     {
-      "id": "2026-12-11-007",
+      "id": "2026-12-11-013",
       "published": "2026-12-11",
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "category": "general",
@@ -141,7 +251,7 @@
       ]
     },
     {
-      "id": "2026-12-11-008",
+      "id": "2026-12-11-014",
       "published": "2026-12-11",
       "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
       "category": "vuln",
@@ -165,7 +275,7 @@
       ]
     },
     {
-      "id": "2026-12-11-009",
+      "id": "2026-12-11-015",
       "published": "2026-12-11",
       "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
       "category": "general",
@@ -188,7 +298,7 @@
       ]
     },
     {
-      "id": "2026-12-11-010",
+      "id": "2026-12-11-016",
       "published": "2026-12-11",
       "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
       "category": "vuln",
@@ -210,7 +320,7 @@
       ]
     },
     {
-      "id": "2026-12-11-011",
+      "id": "2026-12-11-017",
       "published": "2026-12-11",
       "title": "Microsoft confirms Windows Hello issues after December updates",
       "category": "general",
@@ -228,7 +338,7 @@
       ]
     },
     {
-      "id": "2026-12-11-012",
+      "id": "2026-12-11-018",
       "published": "2026-12-11",
       "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
       "category": "general",
@@ -266,24 +376,6 @@
     {
       "id": "2026-12-10-002",
       "published": "2026-12-10",
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-003",
-      "published": "2026-12-10",
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
       "category": "ransomware",
       "severity": "HIGH",
@@ -300,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-10-004",
+      "id": "2026-12-10-003",
       "published": "2026-12-10",
       "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
       "category": "ics",
@@ -318,7 +410,7 @@
       ]
     },
     {
-      "id": "2026-12-10-005",
+      "id": "2026-12-10-004",
       "published": "2026-12-10",
       "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
       "category": "breach",
@@ -336,27 +428,7 @@
       ]
     },
     {
-      "id": "2026-12-10-006",
-      "published": "2026-12-10",
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-007",
+      "id": "2026-12-10-005",
       "published": "2026-12-10",
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
       "category": "vuln",
@@ -374,7 +446,7 @@
       ]
     },
     {
-      "id": "2026-12-10-008",
+      "id": "2026-12-10-006",
       "published": "2026-12-10",
       "title": "Threat hunting with Wazuh: Finding threats that evade detection",
       "category": "general",
@@ -388,108 +460,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-009",
-      "published": "2026-12-10",
-      "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        ".NET",
-        "exploited",
-        "NemesIIS",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-010",
-      "published": "2026-12-10",
-      "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "Linux",
-        "Linux kernel"
-      ],
-      "cves": [
-        "CVE-2026-52910"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-011",
-      "published": "2026-12-10",
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-012",
-      "published": "2026-12-10",
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-013",
-      "published": "2026-12-10",
-      "title": "Microsoft fixes printing issues triggered by security updates",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
         }
       ]
     }

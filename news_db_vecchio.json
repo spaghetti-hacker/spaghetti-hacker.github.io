@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:25:03Z",
+  "updated": "2026-12-11T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -120,6 +120,26 @@
     {
       "id": "2026-12-11-007",
       "published": "2026-12-11",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "GitHub"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-008",
+      "published": "2026-12-11",
       "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
       "category": "breach",
       "severity": "HIGH",
@@ -138,7 +158,26 @@
       ]
     },
     {
-      "id": "2026-12-11-008",
+      "id": "2026-12-11-009",
+      "published": "2026-12-11",
+      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
+      "tags": [
+        "Data Protection",
+        "Quantum"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-010",
       "published": "2026-12-11",
       "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
       "category": "general",
@@ -161,7 +200,7 @@
       ]
     },
     {
-      "id": "2026-12-11-009",
+      "id": "2026-12-11-011",
       "published": "2026-12-11",
       "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
       "category": "vuln",
@@ -183,7 +222,7 @@
       ]
     },
     {
-      "id": "2026-12-11-010",
+      "id": "2026-12-11-012",
       "published": "2026-12-11",
       "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
       "category": "vuln",
