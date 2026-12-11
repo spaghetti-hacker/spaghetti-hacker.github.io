@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:25:03Z",
+  "updated": "2026-12-11T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,26 @@
     {
       "id": "2026-12-11-002",
       "published": "2026-12-11",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "GitHub"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-003",
+      "published": "2026-12-11",
       "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
       "category": "ransomware",
       "severity": "HIGH",
@@ -44,7 +64,7 @@
       ]
     },
     {
-      "id": "2026-12-11-003",
+      "id": "2026-12-11-004",
       "published": "2026-12-11",
       "title": "Avant Data Breach Impacts Close to 11 Million People",
       "category": "breach",
@@ -64,7 +84,7 @@
       ]
     },
     {
-      "id": "2026-12-11-004",
+      "id": "2026-12-11-005",
       "published": "2026-12-11",
       "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
       "category": "breach",
@@ -84,7 +104,26 @@
       ]
     },
     {
-      "id": "2026-12-11-005",
+      "id": "2026-12-11-006",
+      "published": "2026-12-11",
+      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
+      "tags": [
+        "Data Protection",
+        "Quantum"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-007",
       "published": "2026-12-11",
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "category": "general",
@@ -102,7 +141,7 @@
       ]
     },
     {
-      "id": "2026-12-11-006",
+      "id": "2026-12-11-008",
       "published": "2026-12-11",
       "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
       "category": "vuln",
@@ -126,7 +165,7 @@
       ]
     },
     {
-      "id": "2026-12-11-007",
+      "id": "2026-12-11-009",
       "published": "2026-12-11",
       "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
       "category": "general",
@@ -149,7 +188,7 @@
       ]
     },
     {
-      "id": "2026-12-11-008",
+      "id": "2026-12-11-010",
       "published": "2026-12-11",
       "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
       "category": "vuln",
@@ -171,7 +210,7 @@
       ]
     },
     {
-      "id": "2026-12-11-009",
+      "id": "2026-12-11-011",
       "published": "2026-12-11",
       "title": "Microsoft confirms Windows Hello issues after December updates",
       "category": "general",
@@ -189,7 +228,7 @@
       ]
     },
     {
-      "id": "2026-12-11-010",
+      "id": "2026-12-11-012",
       "published": "2026-12-11",
       "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
       "category": "general",
@@ -319,27 +358,6 @@
     {
       "id": "2026-12-10-007",
       "published": "2026-12-10",
-      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Nestle",
-        "Ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-008",
-      "published": "2026-12-10",
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -356,7 +374,7 @@
       ]
     },
     {
-      "id": "2026-12-10-009",
+      "id": "2026-12-10-008",
       "published": "2026-12-10",
       "title": "Threat hunting with Wazuh: Finding threats that evade detection",
       "category": "general",
@@ -374,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-10-010",
+      "id": "2026-12-10-009",
       "published": "2026-12-10",
       "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
       "category": "vuln",
@@ -396,7 +414,7 @@
       ]
     },
     {
-      "id": "2026-12-10-011",
+      "id": "2026-12-10-010",
       "published": "2026-12-10",
       "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
       "category": "vuln",
@@ -421,7 +439,7 @@
       ]
     },
     {
-      "id": "2026-12-10-012",
+      "id": "2026-12-10-011",
       "published": "2026-12-10",
       "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "category": "general",
@@ -439,27 +457,7 @@
       ]
     },
     {
-      "id": "2026-12-10-013",
-      "published": "2026-12-10",
-      "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "AI",
-        "cyberattack"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-014",
+      "id": "2026-12-10-012",
       "published": "2026-12-10",
       "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
       "category": "general",
@@ -478,7 +476,7 @@
       ]
     },
     {
-      "id": "2026-12-10-015",
+      "id": "2026-12-10-013",
       "published": "2026-12-10",
       "title": "Microsoft fixes printing issues triggered by security updates",
       "category": "general",
