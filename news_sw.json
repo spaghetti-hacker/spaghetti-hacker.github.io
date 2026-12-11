@@ -1,7 +1,17 @@
 {
- "source": "VULNERABILITIES",
+ "source": "GENERAL",
  "updated": "2026-12-11",
  "items": [
+  {
+   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Avant Data Breach Impacts Close to 11 Million People",
+   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "date": "2026-12-11"
+  },
   {
    "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
    "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
@@ -18,6 +28,11 @@
    "date": "2026-12-11"
   },
   {
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "date": "2026-12-11"
+  },
+  {
    "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
    "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
    "date": "2026-12-10"
@@ -28,29 +43,14 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-   "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "link": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
    "date": "2026-12-10"
   },
   {
-   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "link": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
    "date": "2026-12-10"
-  },
-  {
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-   "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-   "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-   "date": "2026-12-09"
   }
  ]
 }
