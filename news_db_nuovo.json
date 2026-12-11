@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:25:04Z",
+  "updated": "2026-12-11T20:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,24 @@
     {
       "id": "2026-12-11-002",
       "published": "2026-12-11",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-003",
+      "published": "2026-12-11",
       "title": "Unpatched critical orjson Python library flaws allow code execution",
       "category": "vuln",
       "severity": "HIGH",
@@ -39,7 +57,7 @@
       ]
     },
     {
-      "id": "2026-12-11-003",
+      "id": "2026-12-11-004",
       "published": "2026-12-11",
       "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
       "category": "ransomware",
@@ -57,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-11-004",
+      "id": "2026-12-11-005",
       "published": "2026-12-11",
       "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
       "category": "breach",
@@ -77,7 +95,7 @@
       ]
     },
     {
-      "id": "2026-12-11-005",
+      "id": "2026-12-11-006",
       "published": "2026-12-11",
       "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
       "category": "ransomware",
@@ -100,7 +118,7 @@
       ]
     },
     {
-      "id": "2026-12-11-006",
+      "id": "2026-12-11-007",
       "published": "2026-12-11",
       "title": "Avant Data Breach Impacts Close to 11 Million People",
       "category": "breach",
@@ -120,7 +138,7 @@
       ]
     },
     {
-      "id": "2026-12-11-007",
+      "id": "2026-12-11-008",
       "published": "2026-12-11",
       "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
       "category": "breach",
@@ -140,7 +158,25 @@
       ]
     },
     {
-      "id": "2026-12-11-008",
+      "id": "2026-12-11-009",
+      "published": "2026-12-11",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-010",
       "published": "2026-12-11",
       "title": "Czech government shuts down IT systems to contain cyberattack",
       "category": "general",
@@ -158,7 +194,7 @@
       ]
     },
     {
-      "id": "2026-12-11-009",
+      "id": "2026-12-11-011",
       "published": "2026-12-11",
       "title": "FL Studio tells users 'please update' to fix code execution flaw",
       "category": "vuln",
@@ -176,7 +212,7 @@
       ]
     },
     {
-      "id": "2026-12-11-010",
+      "id": "2026-12-11-012",
       "published": "2026-12-11",
       "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
       "category": "general",
@@ -194,7 +230,7 @@
       ]
     },
     {
-      "id": "2026-12-11-011",
+      "id": "2026-12-11-013",
       "published": "2026-12-11",
       "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
       "category": "general",
@@ -213,7 +249,7 @@
       ]
     },
     {
-      "id": "2026-12-11-012",
+      "id": "2026-12-11-014",
       "published": "2026-12-11",
       "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
       "category": "general",
@@ -233,7 +269,7 @@
       ]
     },
     {
-      "id": "2026-12-11-013",
+      "id": "2026-12-11-015",
       "published": "2026-12-11",
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "category": "general",
@@ -251,7 +287,7 @@
       ]
     },
     {
-      "id": "2026-12-11-014",
+      "id": "2026-12-11-016",
       "published": "2026-12-11",
       "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
       "category": "vuln",
@@ -275,7 +311,7 @@
       ]
     },
     {
-      "id": "2026-12-11-015",
+      "id": "2026-12-11-017",
       "published": "2026-12-11",
       "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
       "category": "general",
@@ -298,7 +334,7 @@
       ]
     },
     {
-      "id": "2026-12-11-016",
+      "id": "2026-12-11-018",
       "published": "2026-12-11",
       "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
       "category": "vuln",
@@ -320,7 +356,7 @@
       ]
     },
     {
-      "id": "2026-12-11-017",
+      "id": "2026-12-11-019",
       "published": "2026-12-11",
       "title": "Microsoft confirms Windows Hello issues after December updates",
       "category": "general",
@@ -338,7 +374,7 @@
       ]
     },
     {
-      "id": "2026-12-11-018",
+      "id": "2026-12-11-020",
       "published": "2026-12-11",
       "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
       "category": "general",
@@ -412,24 +448,6 @@
     {
       "id": "2026-12-10-004",
       "published": "2026-12-10",
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-005",
-      "published": "2026-12-10",
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -442,24 +460,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-006",
-      "published": "2026-12-10",
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
         }
       ]
     }
