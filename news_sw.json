@@ -1,10 +1,20 @@
 {
- "source": "VULNERABILITIES",
+ "source": "GENERAL",
  "updated": "2026-12-11",
  "items": [
   {
+   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "date": "2026-12-11"
+  },
+  {
    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
    "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
    "date": "2026-12-11"
   },
   {
@@ -18,39 +28,29 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "link": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "link": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+   "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+   "date": "2026-12-10"
+  },
+  {
    "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
    "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
    "date": "2026-12-10"
   },
   {
-   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+   "link": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
    "date": "2026-12-10"
-  },
-  {
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-   "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-   "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
-   "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-   "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-   "date": "2026-12-09"
   }
  ]
 }
