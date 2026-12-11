@@ -1,9 +1,70 @@
 {
-  "updated": "2026-12-11T08:25:04Z",
+  "updated": "2026-12-11T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-11-001",
+      "published": "2026-12-11",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-002",
+      "published": "2026-12-11",
+      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
+      "tags": [
+        "Cybercrime",
+        "Ransomware",
+        "Tracking & Law Enforcement",
+        "Chaos",
+        "disrupted",
+        "Germany"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-003",
+      "published": "2026-12-11",
+      "title": "Avant Data Breach Impacts Close to 11 Million People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Avant",
+        "data breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-004",
       "published": "2026-12-11",
       "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
       "category": "breach",
@@ -23,7 +84,94 @@
       ]
     },
     {
-      "id": "2026-12-11-002",
+      "id": "2026-12-11-005",
+      "published": "2026-12-11",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-006",
+      "published": "2026-12-11",
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Palo Alto Networks",
+        "PAN-OS",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-007",
+      "published": "2026-12-11",
+      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
+      "tags": [
+        "Cloud Security",
+        "Vulnerabilities",
+        "Etherscape",
+        "Intel",
+        "VM",
+        "VM escape"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-008",
+      "published": "2026-12-11",
+      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "IIS",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-009",
       "published": "2026-12-11",
       "title": "Microsoft confirms Windows Hello issues after December updates",
       "category": "general",
@@ -41,7 +189,7 @@
       ]
     },
     {
-      "id": "2026-12-11-003",
+      "id": "2026-12-11-010",
       "published": "2026-12-11",
       "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
       "category": "general",
@@ -97,33 +245,6 @@
     {
       "id": "2026-12-10-003",
       "published": "2026-12-10",
-      "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Fortinet",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-004",
-      "published": "2026-12-10",
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
       "category": "ransomware",
       "severity": "HIGH",
@@ -140,7 +261,7 @@
       ]
     },
     {
-      "id": "2026-12-10-005",
+      "id": "2026-12-10-004",
       "published": "2026-12-10",
       "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
       "category": "ics",
@@ -158,7 +279,7 @@
       ]
     },
     {
-      "id": "2026-12-10-006",
+      "id": "2026-12-10-005",
       "published": "2026-12-10",
       "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
       "category": "breach",
@@ -172,6 +293,26 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-006",
+      "published": "2026-12-10",
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
         }
       ]
     },
@@ -199,50 +340,6 @@
     {
       "id": "2026-12-10-008",
       "published": "2026-12-10",
-      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-      "category": "ics",
-      "severity": "HIGH",
-      "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
-      "tags": [
-        "ICS/OT",
-        "Malware & Threats",
-        "ICS",
-        "ICS malware",
-        "malware",
-        "OT"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-009",
-      "published": "2026-12-10",
-      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "F5",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-010",
-      "published": "2026-12-10",
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -259,7 +356,7 @@
       ]
     },
     {
-      "id": "2026-12-10-011",
+      "id": "2026-12-10-009",
       "published": "2026-12-10",
       "title": "Threat hunting with Wazuh: Finding threats that evade detection",
       "category": "general",
@@ -277,7 +374,7 @@
       ]
     },
     {
-      "id": "2026-12-10-012",
+      "id": "2026-12-10-010",
       "published": "2026-12-10",
       "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
       "category": "vuln",
@@ -299,7 +396,7 @@
       ]
     },
     {
-      "id": "2026-12-10-013",
+      "id": "2026-12-10-011",
       "published": "2026-12-10",
       "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
       "category": "vuln",
@@ -324,7 +421,7 @@
       ]
     },
     {
-      "id": "2026-12-10-014",
+      "id": "2026-12-10-012",
       "published": "2026-12-10",
       "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "category": "general",
@@ -342,7 +439,7 @@
       ]
     },
     {
-      "id": "2026-12-10-015",
+      "id": "2026-12-10-013",
       "published": "2026-12-10",
       "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
       "category": "general",
@@ -362,7 +459,7 @@
       ]
     },
     {
-      "id": "2026-12-10-016",
+      "id": "2026-12-10-014",
       "published": "2026-12-10",
       "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
       "category": "general",
@@ -381,28 +478,7 @@
       ]
     },
     {
-      "id": "2026-12-10-017",
-      "published": "2026-12-10",
-      "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Identity & Access",
-        "AI",
-        "identity"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-018",
+      "id": "2026-12-10-015",
       "published": "2026-12-10",
       "title": "Microsoft fixes printing issues triggered by security updates",
       "category": "general",
@@ -416,62 +492,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-019",
-      "published": "2026-12-10",
-      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-020",
-      "published": "2026-12-10",
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-021",
-      "published": "2026-12-10",
-      "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-      "tags": [
-        "Funding/M&A",
-        "funding",
-        "Zero Trust"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"
         }
       ]
     }
