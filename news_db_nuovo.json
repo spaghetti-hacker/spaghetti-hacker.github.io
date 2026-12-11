@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-10T20:25:03Z",
+  "updated": "2026-12-11T07:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-11-001",
+      "published": "2026-12-11",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-001",
       "published": "2026-12-10",
@@ -78,6 +96,42 @@
     {
       "id": "2026-12-10-004",
       "published": "2026-12-10",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-005",
+      "published": "2026-12-10",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "category": "ics",
+      "severity": "HIGH",
+      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+      "tags": [
+        "ics"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-006",
+      "published": "2026-12-10",
       "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
       "category": "breach",
       "severity": "HIGH",
@@ -94,7 +148,7 @@
       ]
     },
     {
-      "id": "2026-12-10-005",
+      "id": "2026-12-10-007",
       "published": "2026-12-10",
       "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
       "category": "breach",
@@ -115,7 +169,7 @@
       ]
     },
     {
-      "id": "2026-12-10-006",
+      "id": "2026-12-10-008",
       "published": "2026-12-10",
       "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
       "category": "ics",
@@ -138,7 +192,7 @@
       ]
     },
     {
-      "id": "2026-12-10-007",
+      "id": "2026-12-10-009",
       "published": "2026-12-10",
       "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
       "category": "vuln",
@@ -159,7 +213,7 @@
       ]
     },
     {
-      "id": "2026-12-10-008",
+      "id": "2026-12-10-010",
       "published": "2026-12-10",
       "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
       "category": "vuln",
@@ -177,7 +231,25 @@
       ]
     },
     {
-      "id": "2026-12-10-009",
+      "id": "2026-12-10-011",
+      "published": "2026-12-10",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-012",
       "published": "2026-12-10",
       "title": "Threat hunting with Wazuh: Finding threats that evade detection",
       "category": "general",
@@ -195,7 +267,7 @@
       ]
     },
     {
-      "id": "2026-12-10-010",
+      "id": "2026-12-10-013",
       "published": "2026-12-10",
       "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
       "category": "vuln",
@@ -217,7 +289,7 @@
       ]
     },
     {
-      "id": "2026-12-10-011",
+      "id": "2026-12-10-014",
       "published": "2026-12-10",
       "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
       "category": "vuln",
@@ -242,7 +314,7 @@
       ]
     },
     {
-      "id": "2026-12-10-012",
+      "id": "2026-12-10-015",
       "published": "2026-12-10",
       "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "category": "general",
@@ -260,7 +332,7 @@
       ]
     },
     {
-      "id": "2026-12-10-013",
+      "id": "2026-12-10-016",
       "published": "2026-12-10",
       "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
       "category": "general",
@@ -280,7 +352,7 @@
       ]
     },
     {
-      "id": "2026-12-10-014",
+      "id": "2026-12-10-017",
       "published": "2026-12-10",
       "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
       "category": "general",
@@ -299,7 +371,7 @@
       ]
     },
     {
-      "id": "2026-12-10-015",
+      "id": "2026-12-10-018",
       "published": "2026-12-10",
       "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
       "category": "general",
@@ -320,7 +392,7 @@
       ]
     },
     {
-      "id": "2026-12-10-016",
+      "id": "2026-12-10-019",
       "published": "2026-12-10",
       "title": "Microsoft fixes printing issues triggered by security updates",
       "category": "general",
@@ -338,7 +410,7 @@
       ]
     },
     {
-      "id": "2026-12-10-017",
+      "id": "2026-12-10-020",
       "published": "2026-12-10",
       "title": "Microsoft confirms Bluetooth issues after December Windows updates",
       "category": "general",
@@ -356,7 +428,7 @@
       ]
     },
     {
-      "id": "2026-12-10-018",
+      "id": "2026-12-10-021",
       "published": "2026-12-10",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "category": "general",
@@ -374,7 +446,7 @@
       ]
     },
     {
-      "id": "2026-12-10-019",
+      "id": "2026-12-10-022",
       "published": "2026-12-10",
       "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
       "category": "business",
@@ -390,80 +462,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-001",
-      "published": "2026-12-09",
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-002",
-      "published": "2026-12-09",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-145705"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-003",
-      "published": "2026-12-09",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "tags": [
-        "Cloud"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-004",
-      "published": "2026-12-09",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
         }
       ]
     }

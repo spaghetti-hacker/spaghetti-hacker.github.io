@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-10T20:25:03Z",
+  "updated": "2026-12-11T07:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-11-001",
+      "published": "2026-12-11",
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-001",
       "published": "2026-12-10",
@@ -78,6 +96,24 @@
     {
       "id": "2026-12-10-005",
       "published": "2026-12-10",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-006",
+      "published": "2026-12-10",
       "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -94,7 +130,7 @@
       ]
     },
     {
-      "id": "2026-12-10-006",
+      "id": "2026-12-10-007",
       "published": "2026-12-10",
       "title": "Nestlé confirms cyberattack impacting customer, partner data",
       "category": "general",
@@ -112,7 +148,43 @@
       ]
     },
     {
-      "id": "2026-12-10-007",
+      "id": "2026-12-10-008",
+      "published": "2026-12-10",
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-009",
+      "published": "2026-12-10",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "category": "ics",
+      "severity": "HIGH",
+      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+      "tags": [
+        "ics"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-010",
       "published": "2026-12-10",
       "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
       "category": "breach",
@@ -130,7 +202,7 @@
       ]
     },
     {
-      "id": "2026-12-10-008",
+      "id": "2026-12-10-011",
       "published": "2026-12-10",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "category": "general",
@@ -148,7 +220,7 @@
       ]
     },
     {
-      "id": "2026-12-10-009",
+      "id": "2026-12-10-012",
       "published": "2026-12-10",
       "title": "Threat hunting with Wazuh: Finding threats that evade detection",
       "category": "general",
@@ -166,7 +238,7 @@
       ]
     },
     {
-      "id": "2026-12-10-010",
+      "id": "2026-12-10-013",
       "published": "2026-12-10",
       "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
       "category": "ics",
@@ -189,7 +261,7 @@
       ]
     },
     {
-      "id": "2026-12-10-011",
+      "id": "2026-12-10-014",
       "published": "2026-12-10",
       "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
       "category": "general",
@@ -210,7 +282,7 @@
       ]
     },
     {
-      "id": "2026-12-10-012",
+      "id": "2026-12-10-015",
       "published": "2026-12-10",
       "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
       "category": "general",
@@ -230,7 +302,7 @@
       ]
     },
     {
-      "id": "2026-12-10-013",
+      "id": "2026-12-10-016",
       "published": "2026-12-10",
       "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
       "category": "vuln",
@@ -258,7 +330,7 @@
       ]
     },
     {
-      "id": "2026-12-10-014",
+      "id": "2026-12-10-017",
       "published": "2026-12-10",
       "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
       "category": "vuln",
@@ -280,7 +352,7 @@
       ]
     },
     {
-      "id": "2026-12-10-015",
+      "id": "2026-12-10-018",
       "published": "2026-12-10",
       "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
       "category": "vuln",
@@ -301,7 +373,7 @@
       ]
     },
     {
-      "id": "2026-12-10-016",
+      "id": "2026-12-10-019",
       "published": "2026-12-10",
       "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
       "category": "vuln",
@@ -328,7 +400,7 @@
       ]
     },
     {
-      "id": "2026-12-10-017",
+      "id": "2026-12-10-020",
       "published": "2026-12-10",
       "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
       "category": "vuln",
@@ -353,7 +425,7 @@
       ]
     },
     {
-      "id": "2026-12-10-018",
+      "id": "2026-12-10-021",
       "published": "2026-12-10",
       "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
       "category": "breach",
@@ -374,7 +446,7 @@
       ]
     },
     {
-      "id": "2026-12-10-019",
+      "id": "2026-12-10-022",
       "published": "2026-12-10",
       "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
       "category": "business",
@@ -2121,415 +2193,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-001",
-      "published": "2026-12-03",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-002",
-      "published": "2026-12-03",
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-003",
-      "published": "2026-12-03",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "tags": [
-        "Legal"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-004",
-      "published": "2026-12-03",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-      "tags": [
-        "Linux"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-005",
-      "published": "2026-12-03",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-006",
-      "published": "2026-12-03",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-007",
-      "published": "2026-12-03",
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-008",
-      "published": "2026-12-03",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-009",
-      "published": "2026-12-03",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-010",
-      "published": "2026-12-03",
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-011",
-      "published": "2026-12-03",
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-012",
-      "published": "2026-12-03",
-      "title": "Quando le allucinazioni dell’AI diventano un rischio militare",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Ci preoccupiamo di un'intelligenza artificiale che domani potrebbe sfuggire al controllo umano, mentre già oggi affidiamo a sistemi fallibili decisioni dalle conseguenze potenzialmente catastrofiche.",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "Guerre di Rete",
-          "url": "https://www.guerredirete.it/quando-le-allucinazioni-dellai-diventano-un-rischio-militare"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-013",
-      "published": "2026-12-03",
-      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Accenture",
-        "data breach",
-        "Inc Ransom",
-        "Ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-014",
-      "published": "2026-12-03",
-      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
-      "tags": [
-        "Application Security",
-        "Cybersecurity Funding",
-        "Aikido",
-        "funding",
-        "valuation"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-015",
-      "published": "2026-12-03",
-      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
-      "tags": [
-        "Mobile & Wireless",
-        "Vulnerabilities",
-        "Android",
-        "patches",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-016",
-      "published": "2026-12-03",
-      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
-      "tags": [
-        "CISO Conversations",
-        "CISO Strategy",
-        "CISO"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-017",
-      "published": "2026-12-03",
-      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Django",
-        "Django4Shell",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-018",
-      "published": "2026-12-03",
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Ransomware",
-        "data breach",
-        "Foxconn",
-        "WhiteArmor"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-019",
-      "published": "2026-12-03",
-      "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-      "category": "apt",
-      "severity": "HIGH",
-      "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
-      "tags": [
-        "Malware & Threats",
-        "Nation-State",
-        "China",
-        "China APT"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-020",
-      "published": "2026-12-03",
-      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek .",
-      "tags": [
-        "Data Protection",
-        "Government",
-        "NSA",
-        "PQC",
-        "Quantum"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-03-021",
-      "published": "2026-12-03",
-      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "HPE",
-        "patches",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
         }
       ]
     }
