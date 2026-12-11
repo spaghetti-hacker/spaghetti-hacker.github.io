@@ -1,7 +1,173 @@
 {
-  "updated": "2026-12-10T08:10:37Z",
+  "updated": "2026-12-11T08:10:30Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "03eac80b05",
+      "published": "2026-12-11",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "topic": "vuln",
+      "source": "Talos",
+      "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519 , affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately. It has also been added to the Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519 , affecting Microsoft IIS.",
+      "tags": [
+        "vulnerability",
+        "cve 2026 105519",
+        "rce",
+        "vulnerabilities",
+        "exploited"
+      ],
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748"
+      ],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Talos",
+          "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519"
+        }
+      ]
+    },
+    {
+      "id": "0215f8809f",
+      "published": "2026-12-11",
+      "title": "Breaking HDCP 2.x - Keys in the Firmware",
+      "topic": "firmware",
+      "source": "binary.ninja",
+      "summary": "Comments",
+      "tags": [
+        "firmware"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "binary.ninja",
+          "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware"
+        }
+      ]
+    },
+    {
+      "id": "8baebdd1b1",
+      "published": "2026-12-10",
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "topic": "vuln",
+      "source": "Talos",
+      "summary": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season. It that time of the year for many of us where we are planning, shopping, and thinking of seasonal dishes, celebrations, and distractions. I know my family and I are already planning what to do weeks from now when there are vacations from school and Cisco's annual shutdown.",
+      "tags": [
+        "vulnerabilities",
+        "vulnerability",
+        "rce",
+        "exploited",
+        "remote code execution"
+      ],
+      "cves": [
+        "CVE-2026-139934",
+        "CVE-2026-145693",
+        "CVE-2026-145705"
+      ],
+      "read_min": 4,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Talos",
+          "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event"
+        }
+      ]
+    },
+    {
+      "id": "607d8797ba",
+      "published": "2026-12-10",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+      "topic": "vuln",
+      "source": "Unit 42",
+      "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance.",
+      "tags": [
+        "vulnerability",
+        "exploited",
+        "cve 2026 142748",
+        "rce"
+      ],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748"
+        }
+      ]
+    },
+    {
+      "id": "acd733e679",
+      "published": "2026-12-10",
+      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+      "topic": "vuln",
+      "source": "Securelist",
+      "summary": "Analysis of the critical NemesIIS RCE vulnerability (CVE-2026-142748, CVSS 9.8) in .NET Framework-based ASP.NET: affected IIS and Windows Server versions, attack mechanics, and detection methods. Overview On December 8, 2026, as part of its monthly security update release, Microsoft patched a critical vulnerability , CVE-2026-142748 (CVSS 9.8), dubbed NemesIIS.",
+      "tags": [
+        "vulnerability",
+        "exploitation",
+        "cve 2026 142748",
+        "rce",
+        "cvss"
+      ],
+      "cves": [
+        "CVE-2024-38475",
+        "CVE-2026-142748",
+        "CVE-2026-41948"
+      ],
+      "read_min": 5,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238"
+        }
+      ]
+    },
+    {
+      "id": "a60e0ad801",
+      "published": "2026-12-10",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "topic": "vuln",
+      "source": "Trail of Bits",
+      "summary": "Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests.",
+      "tags": [
+        "vulnerabilities",
+        "vulnerability",
+        "exploit",
+        "macos",
+        "decode"
+      ],
+      "cves": [
+        "CVE-2026-111182",
+        "CVE-2026-111186",
+        "CVE-2026-111189",
+        "CVE-2026-120505",
+        "CVE-2026-120506"
+      ],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Trail of Bits",
+          "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"
+        }
+      ]
+    },
     {
       "id": "6329cbb9aa",
       "published": "2026-12-10",
@@ -30,27 +196,79 @@
       ]
     },
     {
-      "id": "607d8797ba",
-      "published": "2026-12-09",
-      "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-      "topic": "vuln",
-      "source": "Unit 42",
-      "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance.",
+      "id": "4edbbf511c",
+      "published": "2026-12-10",
+      "title": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
+      "topic": "reverse",
+      "source": "Elastic Labs",
+      "summary": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant. PHANTOMPULSE's operators read our research and patched the weakness that it exposed. Our earlier research posts covered delivery through abused Obsidian plugins and a blockchain command-and-control (C2) mechanism .",
       "tags": [
-        "vulnerability",
-        "exploited",
-        "cve 2026 142748",
-        "rce"
+        "c2",
+        "implant",
+        "decoding",
+        "decoded",
+        "decodes"
+      ],
+      "cves": [],
+      "read_min": 8,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell"
+        }
+      ]
+    },
+    {
+      "id": "b7398cce8e",
+      "published": "2026-12-10",
+      "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+      "topic": "malware",
+      "source": "Mandiant",
+      "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a suspected People’s Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851).",
+      "tags": [
+        "malware",
+        "bootkit",
+        "exploitation",
+        "firmware",
+        "threat actor"
       ],
       "cves": [
-        "CVE-2026-142748"
+        "CVE-2026-56164"
       ],
       "read_min": null,
       "by": "rules",
       "sources": [
         {
-          "title": "Unit 42",
-          "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748"
+          "title": "Mandiant",
+          "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework"
+        }
+      ]
+    },
+    {
+      "id": "dd636aac1d",
+      "published": "2026-12-10",
+      "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+      "topic": "exploit",
+      "source": "Elastic Labs",
+      "summary": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery. We reviewed roughly 19,000 alerts from 630 IIS servers in the 24 hours after NemesIIS (CVE-2026-142748) exploitation went widespread.",
+      "tags": [
+        "exploitation",
+        "exploit",
+        "cve 2026 142748",
+        "shellcode",
+        "loader"
+      ],
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "read_min": 21,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis"
         }
       ]
     },

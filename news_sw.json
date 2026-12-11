@@ -3,6 +3,11 @@
  "updated": "2026-12-11",
  "items": [
   {
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "date": "2026-12-11"
+  },
+  {
    "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
    "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
    "date": "2026-12-10"
@@ -45,11 +50,6 @@
   {
    "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
    "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
    "date": "2026-12-10"
   }
  ]
