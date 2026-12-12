@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-11T20:25:04Z",
+  "updated": "2026-12-12T12:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-12-001",
+      "published": "2026-12-12",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Vulnerabilities",
+        "AI",
+        "bug bounty program",
+        "GitHub"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-001",
       "published": "2026-12-11",
@@ -140,26 +162,6 @@
     {
       "id": "2026-12-11-008",
       "published": "2026-12-11",
-      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "FBI"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-009",
-      "published": "2026-12-11",
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "category": "general",
       "severity": "MEDIUM",
@@ -176,7 +178,7 @@
       ]
     },
     {
-      "id": "2026-12-11-010",
+      "id": "2026-12-11-009",
       "published": "2026-12-11",
       "title": "Czech government shuts down IT systems to contain cyberattack",
       "category": "general",
@@ -194,7 +196,7 @@
       ]
     },
     {
-      "id": "2026-12-11-011",
+      "id": "2026-12-11-010",
       "published": "2026-12-11",
       "title": "FL Studio tells users 'please update' to fix code execution flaw",
       "category": "vuln",
@@ -212,7 +214,7 @@
       ]
     },
     {
-      "id": "2026-12-11-012",
+      "id": "2026-12-11-011",
       "published": "2026-12-11",
       "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
       "category": "general",
@@ -230,7 +232,7 @@
       ]
     },
     {
-      "id": "2026-12-11-013",
+      "id": "2026-12-11-012",
       "published": "2026-12-11",
       "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
       "category": "general",
@@ -249,7 +251,7 @@
       ]
     },
     {
-      "id": "2026-12-11-014",
+      "id": "2026-12-11-013",
       "published": "2026-12-11",
       "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
       "category": "general",
@@ -269,7 +271,7 @@
       ]
     },
     {
-      "id": "2026-12-11-015",
+      "id": "2026-12-11-014",
       "published": "2026-12-11",
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "category": "general",
@@ -287,7 +289,7 @@
       ]
     },
     {
-      "id": "2026-12-11-016",
+      "id": "2026-12-11-015",
       "published": "2026-12-11",
       "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
       "category": "vuln",
@@ -311,7 +313,7 @@
       ]
     },
     {
-      "id": "2026-12-11-017",
+      "id": "2026-12-11-016",
       "published": "2026-12-11",
       "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
       "category": "general",
@@ -334,7 +336,7 @@
       ]
     },
     {
-      "id": "2026-12-11-018",
+      "id": "2026-12-11-017",
       "published": "2026-12-11",
       "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
       "category": "vuln",
@@ -356,7 +358,7 @@
       ]
     },
     {
-      "id": "2026-12-11-019",
+      "id": "2026-12-11-018",
       "published": "2026-12-11",
       "title": "Microsoft confirms Windows Hello issues after December updates",
       "category": "general",
@@ -374,7 +376,7 @@
       ]
     },
     {
-      "id": "2026-12-11-020",
+      "id": "2026-12-11-019",
       "published": "2026-12-11",
       "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
       "category": "general",

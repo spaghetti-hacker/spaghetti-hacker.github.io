@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:25:04Z",
+  "updated": "2026-12-11T20:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -131,6 +131,24 @@
     {
       "id": "2026-12-11-008",
       "published": "2026-12-11",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-009",
+      "published": "2026-12-11",
       "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
       "category": "general",
       "severity": "MEDIUM",
@@ -147,7 +165,7 @@
       ]
     },
     {
-      "id": "2026-12-11-009",
+      "id": "2026-12-11-010",
       "published": "2026-12-11",
       "title": "Unpatched critical orjson Python library flaws allow code execution",
       "category": "vuln",
@@ -165,7 +183,25 @@
       ]
     },
     {
-      "id": "2026-12-11-010",
+      "id": "2026-12-11-011",
+      "published": "2026-12-11",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-012",
       "published": "2026-12-11",
       "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
       "category": "ransomware",
@@ -188,7 +224,7 @@
       ]
     },
     {
-      "id": "2026-12-11-011",
+      "id": "2026-12-11-013",
       "published": "2026-12-11",
       "title": "Avant Data Breach Impacts Close to 11 Million People",
       "category": "breach",
@@ -208,7 +244,7 @@
       ]
     },
     {
-      "id": "2026-12-11-012",
+      "id": "2026-12-11-014",
       "published": "2026-12-11",
       "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
       "category": "breach",
@@ -228,7 +264,7 @@
       ]
     },
     {
-      "id": "2026-12-11-013",
+      "id": "2026-12-11-015",
       "published": "2026-12-11",
       "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
       "category": "breach",
@@ -248,7 +284,7 @@
       ]
     },
     {
-      "id": "2026-12-11-014",
+      "id": "2026-12-11-016",
       "published": "2026-12-11",
       "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
       "category": "general",
@@ -268,7 +304,7 @@
       ]
     },
     {
-      "id": "2026-12-11-015",
+      "id": "2026-12-11-017",
       "published": "2026-12-11",
       "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
       "category": "general",
@@ -291,7 +327,7 @@
       ]
     },
     {
-      "id": "2026-12-11-016",
+      "id": "2026-12-11-018",
       "published": "2026-12-11",
       "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
       "category": "vuln",
@@ -313,7 +349,7 @@
       ]
     },
     {
-      "id": "2026-12-11-017",
+      "id": "2026-12-11-019",
       "published": "2026-12-11",
       "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
       "category": "vuln",
@@ -337,7 +373,7 @@
       ]
     },
     {
-      "id": "2026-12-11-018",
+      "id": "2026-12-11-020",
       "published": "2026-12-11",
       "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
       "category": "general",
