@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-12T12:25:04Z",
+  "updated": "2026-12-12T14:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-12-001",
+      "published": "2026-12-12",
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-002",
       "published": "2026-12-12",
       "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
       "category": "vuln",
@@ -396,24 +414,6 @@
     {
       "id": "2026-12-10-001",
       "published": "2026-12-10",
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-002",
-      "published": "2026-12-10",
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
       "category": "ransomware",
       "severity": "HIGH",
@@ -430,7 +430,7 @@
       ]
     },
     {
-      "id": "2026-12-10-003",
+      "id": "2026-12-10-002",
       "published": "2026-12-10",
       "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
       "category": "ics",
@@ -448,7 +448,7 @@
       ]
     },
     {
-      "id": "2026-12-10-004",
+      "id": "2026-12-10-003",
       "published": "2026-12-10",
       "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
       "category": "vuln",
