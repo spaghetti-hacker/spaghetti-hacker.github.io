@@ -1,56 +1,56 @@
 {
- "source": "ICS-OT",
- "updated": "2026-12-11",
+ "source": "GENERAL",
+ "updated": "2026-12-12",
  "items": [
   {
-   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-   "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-   "date": "2026-12-10"
+   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+   "date": "2026-12-11"
   },
   {
-   "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
-   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
-   "date": "2026-12-09"
+   "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+   "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+   "date": "2026-12-11"
   },
   {
-   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-   "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-   "date": "2026-12-08"
+   "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+   "link": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+   "date": "2026-12-11"
   },
   {
-   "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
-   "link": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
-   "date": "2026-11-24"
+   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "date": "2026-12-11"
   },
   {
-   "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
-   "link": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
-   "date": "2026-11-24"
+   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "date": "2026-12-11"
   },
   {
-   "title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
-   "link": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
-   "date": "2026-11-16"
+   "title": "Avant Data Breach Impacts Close to 11 Million People",
+   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "date": "2026-12-11"
   },
   {
-   "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
-   "link": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
-   "date": "2026-11-14"
+   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+   "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+   "date": "2026-12-11"
   },
   {
-   "title": "ICS Patch Tuesday: Siemens Flags High-Severity Flaws, Node2Shell Exposure",
-   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-flags-high-severity-flaws-node2shell-exposure/",
-   "date": "2026-11-11"
+   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "date": "2026-12-11"
   },
   {
-   "title": "US Agencies Urge Organizations to Harden Refrigeration Controllers",
-   "link": "https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/",
-   "date": "2026-11-06"
+   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "date": "2026-12-11"
   },
   {
-   "title": "Cyberattack Hits French Blood Bank Site but No Blood Products Are Compromised",
-   "link": "https://www.securityweek.com/cyberattack-hits-french-blood-bank-site-but-no-blood-products-are-compromised/",
-   "date": "2026-11-05"
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "date": "2026-12-11"
   }
  ]
 }
