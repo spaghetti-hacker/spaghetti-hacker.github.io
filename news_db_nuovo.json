@@ -1,9 +1,47 @@
 {
-  "updated": "2026-12-12T14:25:03Z",
+  "updated": "2026-12-12T18:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-12-001",
+      "published": "2026-12-12",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-002",
+      "published": "2026-12-12",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "tags": [
+        "Artificial Intelligence",
+        "Cloud",
+        "Gaming"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-003",
       "published": "2026-12-12",
       "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
       "category": "general",
@@ -21,7 +59,7 @@
       ]
     },
     {
-      "id": "2026-12-12-002",
+      "id": "2026-12-12-004",
       "published": "2026-12-12",
       "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
       "category": "vuln",
@@ -426,42 +464,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-002",
-      "published": "2026-12-10",
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "category": "ics",
-      "severity": "HIGH",
-      "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-      "tags": [
-        "ics"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-003",
-      "published": "2026-12-10",
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
         }
       ]
     }
