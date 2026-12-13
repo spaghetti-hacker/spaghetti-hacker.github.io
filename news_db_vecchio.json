@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:25:03Z",
+  "updated": "2026-12-13T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -2256,96 +2256,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-001",
-      "published": "2026-12-05",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-002",
-      "published": "2026-12-05",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "[...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-003",
-      "published": "2026-12-05",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-004",
-      "published": "2026-12-05",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-05-005",
-      "published": "2026-12-05",
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
         }
       ]
     }
