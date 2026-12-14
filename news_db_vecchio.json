@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:25:03Z",
+  "updated": "2026-12-14T07:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -2184,96 +2184,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-001",
-      "published": "2026-12-06",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "tags": [
-        "Software"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-002",
-      "published": "2026-12-06",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-003",
-      "published": "2026-12-06",
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-004",
-      "published": "2026-12-06",
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-      "tags": [
-        "Healthcare"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-005",
-      "published": "2026-12-06",
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
         }
       ]
     }

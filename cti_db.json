@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "sample": false,
-  "updated": "2026-12-11T08:15:01Z",
+  "updated": "2026-12-14T08:15:01Z",
   "window_days": 90,
   "actors": [
     {
@@ -393,10 +393,6 @@
         {
           "title": "MITRE ATT&CK G0032",
           "url": "https://attack.mitre.org/groups/G0032"
-        },
-        {
-          "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using...",
-          "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
         }
       ]
     },
@@ -721,13 +717,17 @@
         "T1134"
       ],
       "first_seen": "",
-      "last_activity": "2026-11-10",
+      "last_activity": "2026-12-12",
       "confidence": "MEDIUM",
       "summary": "Turla is a cyber espionage threat group that has been attributed to Russia's Federal Security Service (FSB). They have compromised victims in over 50 countries since at least 2004, spanning a range of industries including government, embassies, military, education, research and pharmaceutical...",
       "sources": [
         {
           "title": "MITRE ATT&CK G0010",
           "url": "https://attack.mitre.org/groups/G0010"
+        },
+        {
+          "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in...",
+          "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
         }
       ]
     },
