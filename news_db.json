@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:25:04Z",
+  "updated": "2026-12-14T20:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -95,6 +95,24 @@
     {
       "id": "2026-12-14-006",
       "published": "2026-12-14",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-007",
+      "published": "2026-12-14",
       "title": "Deloitte discloses data breach affecting employee payroll info",
       "category": "breach",
       "severity": "HIGH",
@@ -111,7 +129,7 @@
       ]
     },
     {
-      "id": "2026-12-14-007",
+      "id": "2026-12-14-008",
       "published": "2026-12-14",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
       "category": "vuln",
@@ -129,7 +147,7 @@
       ]
     },
     {
-      "id": "2026-12-14-008",
+      "id": "2026-12-14-009",
       "published": "2026-12-14",
       "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
       "category": "apt",
@@ -149,7 +167,7 @@
       ]
     },
     {
-      "id": "2026-12-14-009",
+      "id": "2026-12-14-010",
       "published": "2026-12-14",
       "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
       "category": "vuln",
@@ -172,7 +190,7 @@
       ]
     },
     {
-      "id": "2026-12-14-010",
+      "id": "2026-12-14-011",
       "published": "2026-12-14",
       "title": "Deloitte Notifies US Employees of Payroll Data Breach",
       "category": "breach",
@@ -192,7 +210,7 @@
       ]
     },
     {
-      "id": "2026-12-14-011",
+      "id": "2026-12-14-012",
       "published": "2026-12-14",
       "title": "Five European Airlines Disclose Customer Data Breaches",
       "category": "breach",
@@ -215,7 +233,7 @@
       ]
     },
     {
-      "id": "2026-12-14-012",
+      "id": "2026-12-14-013",
       "published": "2026-12-14",
       "title": "MedCom Solutions Data Breach Affects 500,000 People",
       "category": "breach",
@@ -236,7 +254,7 @@
       ]
     },
     {
-      "id": "2026-12-14-013",
+      "id": "2026-12-14-014",
       "published": "2026-12-14",
       "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
       "category": "breach",
@@ -257,7 +275,7 @@
       ]
     },
     {
-      "id": "2026-12-14-014",
+      "id": "2026-12-14-015",
       "published": "2026-12-14",
       "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
       "category": "general",
@@ -277,7 +295,7 @@
       ]
     },
     {
-      "id": "2026-12-14-015",
+      "id": "2026-12-14-016",
       "published": "2026-12-14",
       "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
       "category": "ransomware",
@@ -300,7 +318,7 @@
       ]
     },
     {
-      "id": "2026-12-14-016",
+      "id": "2026-12-14-017",
       "published": "2026-12-14",
       "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
       "category": "general",
@@ -322,7 +340,7 @@
       ]
     },
     {
-      "id": "2026-12-14-017",
+      "id": "2026-12-14-018",
       "published": "2026-12-14",
       "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
       "category": "vuln",
