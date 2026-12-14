@@ -1,7 +1,168 @@
 {
-  "updated": "2026-12-14T08:25:03Z",
+  "updated": "2026-12-14T12:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-14-001",
+      "published": "2026-12-14",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-002",
+      "published": "2026-12-14",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-003",
+      "published": "2026-12-14",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-004",
+      "published": "2026-12-14",
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Deloitte"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-005",
+      "published": "2026-12-14",
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "airline",
+        "data breach",
+        "Jet2",
+        "LOT",
+        "Ryanair"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-006",
+      "published": "2026-12-14",
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "healthcare",
+        "MedCom"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-007",
+      "published": "2026-12-14",
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Government",
+        "AI",
+        "Donald Trump",
+        "Government Policy"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-008",
+      "published": "2026-12-14",
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "NemesIIS",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-001",
       "published": "2026-12-13",

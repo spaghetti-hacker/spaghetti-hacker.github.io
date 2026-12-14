@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:25:04Z",
+  "updated": "2026-12-14T14:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -41,6 +41,24 @@
     {
       "id": "2026-12-14-003",
       "published": "2026-12-14",
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-004",
+      "published": "2026-12-14",
       "title": "Deloitte discloses data breach affecting employee payroll info",
       "category": "breach",
       "severity": "HIGH",
@@ -57,7 +75,48 @@
       ]
     },
     {
-      "id": "2026-12-14-004",
+      "id": "2026-12-14-005",
+      "published": "2026-12-14",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-006",
+      "published": "2026-12-14",
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Vite"
+      ],
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-007",
       "published": "2026-12-14",
       "title": "Deloitte Notifies US Employees of Payroll Data Breach",
       "category": "breach",
@@ -77,7 +136,7 @@
       ]
     },
     {
-      "id": "2026-12-14-005",
+      "id": "2026-12-14-008",
       "published": "2026-12-14",
       "title": "Five European Airlines Disclose Customer Data Breaches",
       "category": "breach",
@@ -100,7 +159,7 @@
       ]
     },
     {
-      "id": "2026-12-14-006",
+      "id": "2026-12-14-009",
       "published": "2026-12-14",
       "title": "MedCom Solutions Data Breach Affects 500,000 People",
       "category": "breach",
@@ -121,7 +180,48 @@
       ]
     },
     {
-      "id": "2026-12-14-007",
+      "id": "2026-12-14-010",
+      "published": "2026-12-14",
+      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "healthcare",
+        "RadNet"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-011",
+      "published": "2026-12-14",
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "cyberattack",
+        "Social Security Administration"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-012",
       "published": "2026-12-14",
       "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
       "category": "general",
@@ -143,7 +243,7 @@
       ]
     },
     {
-      "id": "2026-12-14-008",
+      "id": "2026-12-14-013",
       "published": "2026-12-14",
       "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
       "category": "vuln",
