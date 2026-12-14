@@ -557,7 +557,6 @@ section .CONCLUSIONI
 
 ;il risultato dimostra quanto sia importante, durante l'analisi di un programma vulnerabile, comprendere non soltanto il codice applicativo, ma anche il funzionamento delle librerie utilizzate.
 
-
 section .REVERSING_DEL_DISASSEMBLATO
 
 [0x080491d6]> afv
@@ -606,8 +605,6 @@ var char[256] buf @ ebp-0x104
 0x08049215      mov dword [fp], eax
 0x08049218      cmp dword [fp], 0
 0x0804921c      jne 0x8049232
-
-
 0x0804921e      push str.fopen
 0x08049223      call sym.imp.perror
 0x08049228      add esp, 4
