@@ -3,6 +3,11 @@
  "updated": "2026-12-14",
  "items": [
   {
+   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "date": "2026-12-14"
+  },
+  {
    "title": "MedCom Solutions Data Breach Affects 500,000 People",
    "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
    "date": "2026-12-14"
@@ -45,11 +50,6 @@
   {
    "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
    "link": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-   "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
    "date": "2026-12-11"
   }
  ]
