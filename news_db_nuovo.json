@@ -1,9 +1,50 @@
 {
-  "updated": "2026-12-14T14:25:03Z",
+  "updated": "2026-12-14T18:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-14-001",
+      "published": "2026-12-14",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-002",
+      "published": "2026-12-14",
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+      "tags": [
+        "Cybercrime",
+        "Tracking & Law Enforcement",
+        "arrested",
+        "law enfrocement",
+        "Morocco",
+        "Ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-003",
       "published": "2026-12-14",
       "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
       "category": "breach",
@@ -24,7 +65,7 @@
       ]
     },
     {
-      "id": "2026-12-14-002",
+      "id": "2026-12-14-004",
       "published": "2026-12-14",
       "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
       "category": "vuln",
@@ -47,7 +88,7 @@
       ]
     },
     {
-      "id": "2026-12-14-003",
+      "id": "2026-12-14-005",
       "published": "2026-12-14",
       "title": "MedCom Solutions Data Breach Affects 500,000 People",
       "category": "breach",
@@ -68,7 +109,7 @@
       ]
     },
     {
-      "id": "2026-12-14-004",
+      "id": "2026-12-14-006",
       "published": "2026-12-14",
       "title": "Deloitte Notifies US Employees of Payroll Data Breach",
       "category": "breach",
@@ -88,7 +129,27 @@
       ]
     },
     {
-      "id": "2026-12-14-005",
+      "id": "2026-12-14-007",
+      "published": "2026-12-14",
+      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+      "category": "apt",
+      "severity": "HIGH",
+      "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
+      "tags": [
+        "Nation-State",
+        "Russia",
+        "UK"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-008",
       "published": "2026-12-14",
       "title": "Deloitte discloses data breach affecting employee payroll info",
       "category": "breach",
@@ -106,7 +167,7 @@
       ]
     },
     {
-      "id": "2026-12-14-006",
+      "id": "2026-12-14-009",
       "published": "2026-12-14",
       "title": "Five European Airlines Disclose Customer Data Breaches",
       "category": "breach",
@@ -129,7 +190,25 @@
       ]
     },
     {
-      "id": "2026-12-14-007",
+      "id": "2026-12-14-010",
+      "published": "2026-12-14",
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-011",
       "published": "2026-12-14",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
       "category": "vuln",
@@ -147,7 +226,7 @@
       ]
     },
     {
-      "id": "2026-12-14-008",
+      "id": "2026-12-14-012",
       "published": "2026-12-14",
       "title": "Microsoft: Windows Server 2016 reaches end of support next month",
       "category": "general",
@@ -165,7 +244,7 @@
       ]
     },
     {
-      "id": "2026-12-14-009",
+      "id": "2026-12-14-013",
       "published": "2026-12-14",
       "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
       "category": "general",
@@ -185,7 +264,7 @@
       ]
     },
     {
-      "id": "2026-12-14-010",
+      "id": "2026-12-14-014",
       "published": "2026-12-14",
       "title": "Microsoft says December security updates may fail on some PCs",
       "category": "general",
@@ -203,7 +282,7 @@
       ]
     },
     {
-      "id": "2026-12-14-011",
+      "id": "2026-12-14-015",
       "published": "2026-12-14",
       "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
       "category": "vuln",
@@ -224,7 +303,7 @@
       ]
     },
     {
-      "id": "2026-12-14-012",
+      "id": "2026-12-14-016",
       "published": "2026-12-14",
       "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
       "category": "general",
@@ -246,7 +325,7 @@
       ]
     },
     {
-      "id": "2026-12-14-013",
+      "id": "2026-12-14-017",
       "published": "2026-12-14",
       "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
       "category": "general",
@@ -338,28 +417,6 @@
       ]
     },
     {
-      "id": "2026-12-12-004",
-      "published": "2026-12-12",
-      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Vulnerabilities",
-        "AI",
-        "bug bounty program",
-        "GitHub"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/"
-        }
-      ]
-    },
-    {
       "id": "2026-12-11-001",
       "published": "2026-12-11",
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -398,24 +455,6 @@
     {
       "id": "2026-12-11-003",
       "published": "2026-12-11",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-004",
-      "published": "2026-12-11",
       "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
       "category": "general",
       "severity": "MEDIUM",
@@ -432,7 +471,7 @@
       ]
     },
     {
-      "id": "2026-12-11-005",
+      "id": "2026-12-11-004",
       "published": "2026-12-11",
       "title": "Czech government shuts down IT systems to contain cyberattack",
       "category": "general",
@@ -446,24 +485,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-006",
-      "published": "2026-12-11",
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
         }
       ]
     }
