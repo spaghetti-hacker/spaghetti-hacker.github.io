@@ -661,9 +661,3 @@ var char[256] buf @ ebp-0x104
 
 0x08049289      push 0
 0x0804928b      call sym.imp.exit
-
-;immagino che la vuln di questa CTF sia relativa a strcpy
-
-maze6@maze:/maze$ checksec --file=./maze6
-RELRO           STACK CANARY      NX            PIE             RPATH      RUNPATH  Symbols     FORTIFY Fortified   Fortifiable FILE
-No RELRO        No canary found   NX disabled   No PIE          No RPATH   No RUNPATH   44 Symbols    No    0       3./maze6
