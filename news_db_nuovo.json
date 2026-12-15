@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:25:08Z",
+  "updated": "2026-12-15T20:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -129,6 +129,24 @@
     {
       "id": "2026-12-15-007",
       "published": "2026-12-15",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-008",
+      "published": "2026-12-15",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
       "category": "general",
       "severity": "MEDIUM",
@@ -145,7 +163,7 @@
       ]
     },
     {
-      "id": "2026-12-15-008",
+      "id": "2026-12-15-009",
       "published": "2026-12-15",
       "title": "Cloud security: Credentials can be rotated, but trust can't",
       "category": "general",
@@ -163,7 +181,7 @@
       ]
     },
     {
-      "id": "2026-12-15-009",
+      "id": "2026-12-15-010",
       "published": "2026-12-15",
       "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
       "category": "general",
@@ -182,7 +200,7 @@
       ]
     },
     {
-      "id": "2026-12-15-010",
+      "id": "2026-12-15-011",
       "published": "2026-12-15",
       "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
       "category": "malware",
@@ -205,7 +223,7 @@
       ]
     },
     {
-      "id": "2026-12-15-011",
+      "id": "2026-12-15-012",
       "published": "2026-12-15",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
       "category": "general",
@@ -223,7 +241,7 @@
       ]
     },
     {
-      "id": "2026-12-15-012",
+      "id": "2026-12-15-013",
       "published": "2026-12-15",
       "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
       "category": "general",
@@ -241,7 +259,7 @@
       ]
     },
     {
-      "id": "2026-12-15-013",
+      "id": "2026-12-15-014",
       "published": "2026-12-15",
       "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
       "category": "general",
@@ -259,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-15-014",
+      "id": "2026-12-15-015",
       "published": "2026-12-15",
       "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
       "category": "general",
@@ -279,7 +297,7 @@
       ]
     },
     {
-      "id": "2026-12-15-015",
+      "id": "2026-12-15-016",
       "published": "2026-12-15",
       "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
       "category": "business",
@@ -299,7 +317,7 @@
       ]
     },
     {
-      "id": "2026-12-15-016",
+      "id": "2026-12-15-017",
       "published": "2026-12-15",
       "title": "Aurascape Raises $55 Million in Series B Funding",
       "category": "business",
@@ -319,7 +337,7 @@
       ]
     },
     {
-      "id": "2026-12-15-017",
+      "id": "2026-12-15-018",
       "published": "2026-12-15",
       "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
       "category": "policy",
@@ -445,24 +463,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-007",
-      "published": "2026-12-14",
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
         }
       ]
     }
