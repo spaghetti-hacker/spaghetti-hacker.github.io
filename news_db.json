@@ -1,7 +1,45 @@
 {
-  "updated": "2026-12-15T07:25:08Z",
+  "updated": "2026-12-15T08:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-15-001",
+      "published": "2026-12-15",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-002",
+      "published": "2026-12-15",
+      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+      "tags": [
+        "Hacker Conversations",
+        "hacker",
+        "Israel"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-001",
       "published": "2026-12-14",

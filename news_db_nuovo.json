@@ -1,7 +1,45 @@
 {
-  "updated": "2026-12-15T07:25:08Z",
+  "updated": "2026-12-15T08:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-15-001",
+      "published": "2026-12-15",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-002",
+      "published": "2026-12-15",
+      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+      "tags": [
+        "Hacker Conversations",
+        "hacker",
+        "Israel"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-001",
       "published": "2026-12-14",
@@ -187,29 +225,6 @@
     {
       "id": "2026-12-14-010",
       "published": "2026-12-14",
-      "title": "Five European Airlines Disclose Customer Data Breaches",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "airline",
-        "data breach",
-        "Jet2",
-        "LOT",
-        "Ryanair"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-011",
-      "published": "2026-12-14",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "category": "malware",
       "severity": "MEDIUM",
@@ -226,7 +241,7 @@
       ]
     },
     {
-      "id": "2026-12-14-012",
+      "id": "2026-12-14-011",
       "published": "2026-12-14",
       "title": "Official Windows Mailbird installer compromised to push malware",
       "category": "malware",
@@ -244,7 +259,7 @@
       ]
     },
     {
-      "id": "2026-12-14-013",
+      "id": "2026-12-14-012",
       "published": "2026-12-14",
       "title": "Backup is now a security control: Building the 2027 MSP stack",
       "category": "general",
@@ -262,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-14-014",
+      "id": "2026-12-14-013",
       "published": "2026-12-14",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
       "category": "vuln",
@@ -280,7 +295,7 @@
       ]
     },
     {
-      "id": "2026-12-14-015",
+      "id": "2026-12-14-014",
       "published": "2026-12-14",
       "title": "Microsoft: Windows Server 2016 reaches end of support next month",
       "category": "general",
@@ -298,7 +313,7 @@
       ]
     },
     {
-      "id": "2026-12-14-016",
+      "id": "2026-12-14-015",
       "published": "2026-12-14",
       "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
       "category": "general",
@@ -318,7 +333,7 @@
       ]
     },
     {
-      "id": "2026-12-14-017",
+      "id": "2026-12-14-016",
       "published": "2026-12-14",
       "title": "Microsoft says December security updates may fail on some PCs",
       "category": "general",
@@ -336,7 +351,7 @@
       ]
     },
     {
-      "id": "2026-12-14-018",
+      "id": "2026-12-14-017",
       "published": "2026-12-14",
       "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
       "category": "vuln",
@@ -357,7 +372,7 @@
       ]
     },
     {
-      "id": "2026-12-14-019",
+      "id": "2026-12-14-018",
       "published": "2026-12-14",
       "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
       "category": "general",
@@ -379,7 +394,7 @@
       ]
     },
     {
-      "id": "2026-12-14-020",
+      "id": "2026-12-14-019",
       "published": "2026-12-14",
       "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
       "category": "general",
@@ -467,24 +482,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-001",
-      "published": "2026-12-11",
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
         }
       ]
     }

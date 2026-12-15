@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:25:04Z",
+  "updated": "2026-12-15T07:25:08Z",
   "window_days": 7,
   "items": [
     {
@@ -131,6 +131,24 @@
     {
       "id": "2026-12-14-008",
       "published": "2026-12-14",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-009",
+      "published": "2026-12-14",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -147,7 +165,25 @@
       ]
     },
     {
-      "id": "2026-12-14-009",
+      "id": "2026-12-14-010",
+      "published": "2026-12-14",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-011",
       "published": "2026-12-14",
       "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
       "category": "apt",
@@ -167,7 +203,7 @@
       ]
     },
     {
-      "id": "2026-12-14-010",
+      "id": "2026-12-14-012",
       "published": "2026-12-14",
       "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
       "category": "vuln",
@@ -190,7 +226,7 @@
       ]
     },
     {
-      "id": "2026-12-14-011",
+      "id": "2026-12-14-013",
       "published": "2026-12-14",
       "title": "Deloitte Notifies US Employees of Payroll Data Breach",
       "category": "breach",
@@ -210,7 +246,7 @@
       ]
     },
     {
-      "id": "2026-12-14-012",
+      "id": "2026-12-14-014",
       "published": "2026-12-14",
       "title": "Five European Airlines Disclose Customer Data Breaches",
       "category": "breach",
@@ -233,7 +269,7 @@
       ]
     },
     {
-      "id": "2026-12-14-013",
+      "id": "2026-12-14-015",
       "published": "2026-12-14",
       "title": "MedCom Solutions Data Breach Affects 500,000 People",
       "category": "breach",
@@ -254,7 +290,7 @@
       ]
     },
     {
-      "id": "2026-12-14-014",
+      "id": "2026-12-14-016",
       "published": "2026-12-14",
       "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
       "category": "breach",
@@ -275,7 +311,7 @@
       ]
     },
     {
-      "id": "2026-12-14-015",
+      "id": "2026-12-14-017",
       "published": "2026-12-14",
       "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
       "category": "general",
@@ -295,7 +331,7 @@
       ]
     },
     {
-      "id": "2026-12-14-016",
+      "id": "2026-12-14-018",
       "published": "2026-12-14",
       "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
       "category": "ransomware",
@@ -318,7 +354,7 @@
       ]
     },
     {
-      "id": "2026-12-14-017",
+      "id": "2026-12-14-019",
       "published": "2026-12-14",
       "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
       "category": "general",
@@ -340,7 +376,7 @@
       ]
     },
     {
-      "id": "2026-12-14-018",
+      "id": "2026-12-14-020",
       "published": "2026-12-14",
       "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
       "category": "vuln",
@@ -2180,368 +2216,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-001",
-      "published": "2026-12-07",
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "tags": [
-        "Vulnerabilities",
-        "Azure",
-        "CISA KEV",
-        "exploited",
-        "Microsoft"
-      ],
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-002",
-      "published": "2026-12-07",
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-003",
-      "published": "2026-12-07",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-004",
-      "published": "2026-12-07",
-      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-005",
-      "published": "2026-12-07",
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-      "tags": [
-        "Cloud"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-006",
-      "published": "2026-12-07",
-      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-007",
-      "published": "2026-12-07",
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-008",
-      "published": "2026-12-07",
-      "title": "LG Energy Solution cyberattack disrupts global production",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-009",
-      "published": "2026-12-07",
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-010",
-      "published": "2026-12-07",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-011",
-      "published": "2026-12-07",
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-012",
-      "published": "2026-12-07",
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "Ping Identity",
-        "PingIDM",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-013",
-      "published": "2026-12-07",
-      "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "DOJ",
-        "guidance"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-014",
-      "published": "2026-12-07",
-      "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek .",
-      "tags": [
-        "Cybersecurity Funding",
-        "AI",
-        "funding",
-        "Method Security",
-        "valuation"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-015",
-      "published": "2026-12-07",
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Exchange",
-        "exploited",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-016",
-      "published": "2026-12-07",
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Mixpanel"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-017",
-      "published": "2026-12-07",
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Data Protection",
-        "AI",
-        "cryptography",
-        "PQC"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-07-018",
-      "published": "2026-12-07",
-      "title": "US Power Giant NRG Reveals Customer Data Theft",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Ransomware",
-        "data breach",
-        "energy",
-        "NRG Energy"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
         }
       ]
     }
