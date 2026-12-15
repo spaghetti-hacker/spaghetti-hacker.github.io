@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:25:03Z",
+  "updated": "2026-12-15T14:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -120,6 +120,47 @@
     {
       "id": "2026-12-15-007",
       "published": "2026-12-15",
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
+      "tags": [
+        "Incident Response",
+        "Australia"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-008",
+      "published": "2026-12-15",
+      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "category": "policy",
+      "severity": "LOW",
+      "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "EU",
+        "Iran",
+        "refrigeration",
+        "sanctions"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-009",
+      "published": "2026-12-15",
       "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
       "category": "general",
       "severity": "MEDIUM",
@@ -138,7 +179,29 @@
       ]
     },
     {
-      "id": "2026-12-15-008",
+      "id": "2026-12-15-010",
+      "published": "2026-12-15",
+      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "category": "supply-chain",
+      "severity": "HIGH",
+      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+      "tags": [
+        "Malware & Threats",
+        "Supply Chain Security",
+        "Deutz",
+        "malware",
+        "supply chain attack"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-011",
       "published": "2026-12-15",
       "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
       "category": "malware",
@@ -157,6 +220,29 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-012",
+      "published": "2026-12-15",
+      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+      "tags": [
+        "Mobile & Wireless",
+        "Vulnerabilities",
+        "Apple",
+        "exploited",
+        "iOS",
+        "macOS"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
         }
       ]
     },

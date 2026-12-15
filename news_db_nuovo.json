@@ -1,9 +1,54 @@
 {
-  "updated": "2026-12-15T12:25:03Z",
+  "updated": "2026-12-15T14:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-15-001",
+      "published": "2026-12-15",
+      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "category": "supply-chain",
+      "severity": "HIGH",
+      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+      "tags": [
+        "Malware & Threats",
+        "Supply Chain Security",
+        "Deutz",
+        "malware",
+        "supply chain attack"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-002",
+      "published": "2026-12-15",
+      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+      "tags": [
+        "Mobile & Wireless",
+        "Vulnerabilities",
+        "Apple",
+        "exploited",
+        "iOS",
+        "macOS"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-003",
       "published": "2026-12-15",
       "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
       "category": "ransomware",
@@ -26,7 +71,7 @@
       ]
     },
     {
-      "id": "2026-12-15-002",
+      "id": "2026-12-15-004",
       "published": "2026-12-15",
       "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
       "category": "malware",
@@ -46,7 +91,7 @@
       ]
     },
     {
-      "id": "2026-12-15-003",
+      "id": "2026-12-15-005",
       "published": "2026-12-15",
       "title": "Barnes & Noble discloses data breach exposing customer info",
       "category": "breach",
@@ -64,7 +109,26 @@
       ]
     },
     {
-      "id": "2026-12-15-004",
+      "id": "2026-12-15-006",
+      "published": "2026-12-15",
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
+      "tags": [
+        "Incident Response",
+        "Australia"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-007",
       "published": "2026-12-15",
       "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
       "category": "malware",
@@ -87,7 +151,7 @@
       ]
     },
     {
-      "id": "2026-12-15-005",
+      "id": "2026-12-15-008",
       "published": "2026-12-15",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
       "category": "general",
@@ -105,7 +169,7 @@
       ]
     },
     {
-      "id": "2026-12-15-006",
+      "id": "2026-12-15-009",
       "published": "2026-12-15",
       "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
       "category": "general",
@@ -123,7 +187,7 @@
       ]
     },
     {
-      "id": "2026-12-15-007",
+      "id": "2026-12-15-010",
       "published": "2026-12-15",
       "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
       "category": "general",
@@ -141,7 +205,7 @@
       ]
     },
     {
-      "id": "2026-12-15-008",
+      "id": "2026-12-15-011",
       "published": "2026-12-15",
       "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
       "category": "general",
@@ -157,6 +221,28 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-012",
+      "published": "2026-12-15",
+      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "category": "policy",
+      "severity": "LOW",
+      "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "EU",
+        "Iran",
+        "refrigeration",
+        "sanctions"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
         }
       ]
     },
@@ -243,70 +329,6 @@
     {
       "id": "2026-12-14-005",
       "published": "2026-12-14",
-      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "Vite"
-      ],
-      "cves": [
-        "CVE-2026-140097"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-006",
-      "published": "2026-12-14",
-      "title": "MedCom Solutions Data Breach Affects 500,000 People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "healthcare",
-        "MedCom"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-007",
-      "published": "2026-12-14",
-      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Deloitte"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-008",
-      "published": "2026-12-14",
       "title": "Deloitte discloses data breach affecting employee payroll info",
       "category": "breach",
       "severity": "HIGH",
@@ -323,7 +345,7 @@
       ]
     },
     {
-      "id": "2026-12-14-009",
+      "id": "2026-12-14-006",
       "published": "2026-12-14",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "category": "malware",
@@ -341,7 +363,7 @@
       ]
     },
     {
-      "id": "2026-12-14-010",
+      "id": "2026-12-14-007",
       "published": "2026-12-14",
       "title": "Official Windows Mailbird installer compromised to push malware",
       "category": "malware",
@@ -359,7 +381,7 @@
       ]
     },
     {
-      "id": "2026-12-14-011",
+      "id": "2026-12-14-008",
       "published": "2026-12-14",
       "title": "Backup is now a security control: Building the 2027 MSP stack",
       "category": "general",
@@ -377,7 +399,7 @@
       ]
     },
     {
-      "id": "2026-12-14-012",
+      "id": "2026-12-14-009",
       "published": "2026-12-14",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
       "category": "vuln",
@@ -395,7 +417,7 @@
       ]
     },
     {
-      "id": "2026-12-14-013",
+      "id": "2026-12-14-010",
       "published": "2026-12-14",
       "title": "Microsoft: Windows Server 2016 reaches end of support next month",
       "category": "general",
@@ -413,27 +435,7 @@
       ]
     },
     {
-      "id": "2026-12-14-014",
-      "published": "2026-12-14",
-      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "cyberattack",
-        "Social Security Administration"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-015",
+      "id": "2026-12-14-011",
       "published": "2026-12-14",
       "title": "Microsoft says December security updates may fail on some PCs",
       "category": "general",
@@ -451,7 +453,7 @@
       ]
     },
     {
-      "id": "2026-12-14-016",
+      "id": "2026-12-14-012",
       "published": "2026-12-14",
       "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
       "category": "general",
