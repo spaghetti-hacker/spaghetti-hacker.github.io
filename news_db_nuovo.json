@@ -1,9 +1,52 @@
 {
-  "updated": "2026-12-15T08:25:03Z",
+  "updated": "2026-12-15T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-15-001",
+      "published": "2026-12-15",
+      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+      "tags": [
+        "Cybercrime",
+        "Tracking & Law Enforcement",
+        "Akira",
+        "disrupted",
+        "law enforcement",
+        "Ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-002",
+      "published": "2026-12-15",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "category": "malware",
+      "severity": "HIGH",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-003",
       "published": "2026-12-15",
       "title": "Barnes & Noble discloses data breach exposing customer info",
       "category": "breach",
@@ -21,7 +64,84 @@
       ]
     },
     {
-      "id": "2026-12-15-002",
+      "id": "2026-12-15-004",
+      "published": "2026-12-15",
+      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+      "tags": [
+        "Malware & Threats",
+        "Android",
+        "exploits",
+        "intellexa",
+        "iOS",
+        "Kryptos Logic"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-005",
+      "published": "2026-12-15",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-006",
+      "published": "2026-12-15",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-007",
+      "published": "2026-12-15",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-008",
       "published": "2026-12-15",
       "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
       "category": "general",
@@ -187,26 +307,6 @@
     {
       "id": "2026-12-14-008",
       "published": "2026-12-14",
-      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-      "category": "apt",
-      "severity": "HIGH",
-      "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
-      "tags": [
-        "Nation-State",
-        "Russia",
-        "UK"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-009",
-      "published": "2026-12-14",
       "title": "Deloitte discloses data breach affecting employee payroll info",
       "category": "breach",
       "severity": "HIGH",
@@ -223,7 +323,7 @@
       ]
     },
     {
-      "id": "2026-12-14-010",
+      "id": "2026-12-14-009",
       "published": "2026-12-14",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "category": "malware",
@@ -241,7 +341,7 @@
       ]
     },
     {
-      "id": "2026-12-14-011",
+      "id": "2026-12-14-010",
       "published": "2026-12-14",
       "title": "Official Windows Mailbird installer compromised to push malware",
       "category": "malware",
@@ -259,7 +359,7 @@
       ]
     },
     {
-      "id": "2026-12-14-012",
+      "id": "2026-12-14-011",
       "published": "2026-12-14",
       "title": "Backup is now a security control: Building the 2027 MSP stack",
       "category": "general",
@@ -277,7 +377,7 @@
       ]
     },
     {
-      "id": "2026-12-14-013",
+      "id": "2026-12-14-012",
       "published": "2026-12-14",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
       "category": "vuln",
@@ -295,7 +395,7 @@
       ]
     },
     {
-      "id": "2026-12-14-014",
+      "id": "2026-12-14-013",
       "published": "2026-12-14",
       "title": "Microsoft: Windows Server 2016 reaches end of support next month",
       "category": "general",
@@ -313,7 +413,7 @@
       ]
     },
     {
-      "id": "2026-12-14-015",
+      "id": "2026-12-14-014",
       "published": "2026-12-14",
       "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
       "category": "general",
@@ -333,7 +433,7 @@
       ]
     },
     {
-      "id": "2026-12-14-016",
+      "id": "2026-12-14-015",
       "published": "2026-12-14",
       "title": "Microsoft says December security updates may fail on some PCs",
       "category": "general",
@@ -351,50 +451,7 @@
       ]
     },
     {
-      "id": "2026-12-14-017",
-      "published": "2026-12-14",
-      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "NemesIIS",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-018",
-      "published": "2026-12-14",
-      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Government",
-        "AI",
-        "Donald Trump",
-        "Government Policy"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-019",
+      "id": "2026-12-14-016",
       "published": "2026-12-14",
       "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
       "category": "general",
@@ -408,80 +465,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-001",
-      "published": "2026-12-13",
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-      "tags": [
-        "Legal"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-001",
-      "published": "2026-12-12",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-002",
-      "published": "2026-12-12",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Cloud",
-        "Gaming"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-003",
-      "published": "2026-12-12",
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
         }
       ]
     }
