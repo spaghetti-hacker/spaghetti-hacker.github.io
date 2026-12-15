@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-15T14:25:03Z",
+  "updated": "2026-12-15T18:25:08Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-15-001",
+      "published": "2026-12-15",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-002",
       "published": "2026-12-15",
       "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
       "category": "supply-chain",
@@ -25,7 +43,7 @@
       ]
     },
     {
-      "id": "2026-12-15-002",
+      "id": "2026-12-15-003",
       "published": "2026-12-15",
       "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
       "category": "vuln",
@@ -48,7 +66,7 @@
       ]
     },
     {
-      "id": "2026-12-15-003",
+      "id": "2026-12-15-004",
       "published": "2026-12-15",
       "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
       "category": "ransomware",
@@ -71,7 +89,7 @@
       ]
     },
     {
-      "id": "2026-12-15-004",
+      "id": "2026-12-15-005",
       "published": "2026-12-15",
       "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
       "category": "malware",
@@ -91,7 +109,7 @@
       ]
     },
     {
-      "id": "2026-12-15-005",
+      "id": "2026-12-15-006",
       "published": "2026-12-15",
       "title": "Barnes & Noble discloses data breach exposing customer info",
       "category": "breach",
@@ -109,7 +127,43 @@
       ]
     },
     {
-      "id": "2026-12-15-006",
+      "id": "2026-12-15-007",
+      "published": "2026-12-15",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-008",
+      "published": "2026-12-15",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-009",
       "published": "2026-12-15",
       "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
       "category": "general",
@@ -128,7 +182,7 @@
       ]
     },
     {
-      "id": "2026-12-15-007",
+      "id": "2026-12-15-010",
       "published": "2026-12-15",
       "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
       "category": "malware",
@@ -151,7 +205,7 @@
       ]
     },
     {
-      "id": "2026-12-15-008",
+      "id": "2026-12-15-011",
       "published": "2026-12-15",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
       "category": "general",
@@ -169,7 +223,7 @@
       ]
     },
     {
-      "id": "2026-12-15-009",
+      "id": "2026-12-15-012",
       "published": "2026-12-15",
       "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
       "category": "general",
@@ -187,7 +241,7 @@
       ]
     },
     {
-      "id": "2026-12-15-010",
+      "id": "2026-12-15-013",
       "published": "2026-12-15",
       "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
       "category": "general",
@@ -205,7 +259,7 @@
       ]
     },
     {
-      "id": "2026-12-15-011",
+      "id": "2026-12-15-014",
       "published": "2026-12-15",
       "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
       "category": "general",
@@ -225,7 +279,47 @@
       ]
     },
     {
-      "id": "2026-12-15-012",
+      "id": "2026-12-15-015",
+      "published": "2026-12-15",
+      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Cybersecurity Funding",
+        "funding"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-016",
+      "published": "2026-12-15",
+      "title": "Aurascape Raises $55 Million in Series B Funding",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+      "tags": [
+        "Cybersecurity Funding",
+        "Aurascape",
+        "funding"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-017",
       "published": "2026-12-15",
       "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
       "category": "policy",
@@ -285,68 +379,6 @@
     {
       "id": "2026-12-14-003",
       "published": "2026-12-14",
-      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
-      "tags": [
-        "Cybercrime",
-        "Tracking & Law Enforcement",
-        "arrested",
-        "law enfrocement",
-        "Morocco",
-        "Ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-004",
-      "published": "2026-12-14",
-      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "healthcare",
-        "RadNet"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-005",
-      "published": "2026-12-14",
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-006",
-      "published": "2026-12-14",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "category": "malware",
       "severity": "MEDIUM",
@@ -363,7 +395,7 @@
       ]
     },
     {
-      "id": "2026-12-14-007",
+      "id": "2026-12-14-004",
       "published": "2026-12-14",
       "title": "Official Windows Mailbird installer compromised to push malware",
       "category": "malware",
@@ -381,7 +413,7 @@
       ]
     },
     {
-      "id": "2026-12-14-008",
+      "id": "2026-12-14-005",
       "published": "2026-12-14",
       "title": "Backup is now a security control: Building the 2027 MSP stack",
       "category": "general",
@@ -399,7 +431,7 @@
       ]
     },
     {
-      "id": "2026-12-14-009",
+      "id": "2026-12-14-006",
       "published": "2026-12-14",
       "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
       "category": "vuln",
@@ -417,7 +449,7 @@
       ]
     },
     {
-      "id": "2026-12-14-010",
+      "id": "2026-12-14-007",
       "published": "2026-12-14",
       "title": "Microsoft: Windows Server 2016 reaches end of support next month",
       "category": "general",
@@ -431,42 +463,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-011",
-      "published": "2026-12-14",
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-012",
-      "published": "2026-12-14",
-      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
         }
       ]
     }
