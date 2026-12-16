@@ -3,6 +3,11 @@
  "updated": "2026-12-16",
  "items": [
   {
+   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "date": "2026-12-16"
+  },
+  {
    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
    "date": "2026-12-16"
@@ -45,11 +50,6 @@
   {
    "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
    "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-   "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
    "date": "2026-12-11"
   }
  ]
