@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:25:05Z",
+  "updated": "2026-12-16T18:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,24 @@
     {
       "id": "2026-12-16-002",
       "published": "2026-12-16",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-003",
+      "published": "2026-12-16",
       "title": "Allstate blames service disruptions on AI-driven cyberattacks",
       "category": "general",
       "severity": "MEDIUM",
@@ -39,7 +57,7 @@
       ]
     },
     {
-      "id": "2026-12-16-003",
+      "id": "2026-12-16-004",
       "published": "2026-12-16",
       "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
       "category": "ransomware",
@@ -57,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-16-004",
+      "id": "2026-12-16-005",
       "published": "2026-12-16",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
       "category": "general",
@@ -75,7 +93,43 @@
       ]
     },
     {
-      "id": "2026-12-16-005",
+      "id": "2026-12-16-006",
+      "published": "2026-12-16",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-007",
+      "published": "2026-12-16",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-008",
       "published": "2026-12-16",
       "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
       "category": "business",
@@ -98,7 +152,7 @@
       ]
     },
     {
-      "id": "2026-12-16-006",
+      "id": "2026-12-16-009",
       "published": "2026-12-16",
       "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
       "category": "vuln",
@@ -121,12 +175,12 @@
       ]
     },
     {
-      "id": "2026-12-16-007",
+      "id": "2026-12-16-010",
       "published": "2026-12-16",
       "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
       "category": "vuln",
       "severity": "HIGH",
-      "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
       "tags": [
         "Vulnerabilities",
         "AI",
@@ -139,11 +193,15 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
         }
       ]
     },
     {
-      "id": "2026-12-16-008",
+      "id": "2026-12-16-011",
       "published": "2026-12-16",
       "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
       "category": "breach",
@@ -166,7 +224,7 @@
       ]
     },
     {
-      "id": "2026-12-16-009",
+      "id": "2026-12-16-012",
       "published": "2026-12-16",
       "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
       "category": "general",
@@ -185,7 +243,7 @@
       ]
     },
     {
-      "id": "2026-12-16-010",
+      "id": "2026-12-16-013",
       "published": "2026-12-16",
       "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -208,7 +266,7 @@
       ]
     },
     {
-      "id": "2026-12-16-011",
+      "id": "2026-12-16-014",
       "published": "2026-12-16",
       "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
       "category": "vuln",
@@ -230,7 +288,7 @@
       ]
     },
     {
-      "id": "2026-12-16-012",
+      "id": "2026-12-16-015",
       "published": "2026-12-16",
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "category": "vuln",
@@ -254,7 +312,7 @@
       ]
     },
     {
-      "id": "2026-12-16-013",
+      "id": "2026-12-16-016",
       "published": "2026-12-16",
       "title": "Trend Micro Hacked via NemesIIS Vulnerability",
       "category": "vuln",

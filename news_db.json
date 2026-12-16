@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:25:05Z",
+  "updated": "2026-12-16T20:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -247,7 +247,7 @@
       "published": "2026-12-16",
       "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
       "category": "vuln",
-      "severity": "MEDIUM",
+      "severity": "CRITICAL",
       "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
       "tags": [
         "Vulnerabilities",
@@ -262,6 +262,10 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
         }
       ]
     },
