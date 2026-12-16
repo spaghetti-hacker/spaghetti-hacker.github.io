@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:25:05Z",
+  "updated": "2026-12-16T14:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -77,6 +77,29 @@
     {
       "id": "2026-12-16-005",
       "published": "2026-12-16",
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
+      "tags": [
+        "Cybersecurity Funding",
+        "Data Protection",
+        "Cyera",
+        "Data Security",
+        "funding",
+        "valuation"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-006",
+      "published": "2026-12-16",
       "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -98,7 +121,7 @@
       ]
     },
     {
-      "id": "2026-12-16-006",
+      "id": "2026-12-16-007",
       "published": "2026-12-16",
       "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
       "category": "vuln",
@@ -120,7 +143,7 @@
       ]
     },
     {
-      "id": "2026-12-16-007",
+      "id": "2026-12-16-008",
       "published": "2026-12-16",
       "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
       "category": "breach",
@@ -143,7 +166,7 @@
       ]
     },
     {
-      "id": "2026-12-16-008",
+      "id": "2026-12-16-009",
       "published": "2026-12-16",
       "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
       "category": "general",
@@ -162,7 +185,7 @@
       ]
     },
     {
-      "id": "2026-12-16-009",
+      "id": "2026-12-16-010",
       "published": "2026-12-16",
       "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -181,6 +204,75 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-011",
+      "published": "2026-12-16",
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Oracle",
+        "Oracle CSPU",
+        "patches",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-012",
+      "published": "2026-12-16",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Fortinet",
+        "FortiWeb",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-013",
+      "published": "2026-12-16",
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "exploited",
+        "NemesIIS",
+        "Trend Micro",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
         }
       ]
     },
