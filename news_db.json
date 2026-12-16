@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:25:05Z",
+  "updated": "2026-12-16T08:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -17,6 +17,28 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-002",
+      "published": "2026-12-16",
+      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "AI",
+        "exploited",
+        "VMware",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
         }
       ]
     },

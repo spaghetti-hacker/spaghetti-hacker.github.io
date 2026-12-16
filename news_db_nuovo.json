@@ -1,9 +1,31 @@
 {
-  "updated": "2026-12-16T07:25:05Z",
+  "updated": "2026-12-16T08:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-16-001",
+      "published": "2026-12-16",
+      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "AI",
+        "exploited",
+        "VMware",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-002",
       "published": "2026-12-16",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
       "category": "general",
@@ -315,26 +337,6 @@
     {
       "id": "2026-12-15-016",
       "published": "2026-12-15",
-      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
-      "tags": [
-        "Hacker Conversations",
-        "hacker",
-        "Israel"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-017",
-      "published": "2026-12-15",
       "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
       "category": "business",
       "severity": "LOW",
@@ -353,7 +355,7 @@
       ]
     },
     {
-      "id": "2026-12-15-018",
+      "id": "2026-12-15-017",
       "published": "2026-12-15",
       "title": "Aurascape Raises $55 Million in Series B Funding",
       "category": "business",
@@ -373,7 +375,7 @@
       ]
     },
     {
-      "id": "2026-12-15-019",
+      "id": "2026-12-15-018",
       "published": "2026-12-15",
       "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
       "category": "policy",

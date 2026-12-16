@@ -1,7 +1,101 @@
 {
-  "updated": "2026-12-15T08:10:29Z",
+  "updated": "2026-12-16T08:10:37Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "0553ce0294",
+      "published": "2026-12-16",
+      "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
+      "topic": "malware",
+      "source": "malwaretech.com",
+      "summary": "Comments",
+      "tags": [
+        "backdoor",
+        "c2"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "malwaretech.com",
+          "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/imjpeu/tunnelvx_vm_based_backdoor_streams"
+        }
+      ]
+    },
+    {
+      "id": "57efae06bb",
+      "published": "2026-12-15",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "topic": "reverse",
+      "source": "Securelist",
+      "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group. Introduction In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group. What stands out is where the victim is located.",
+      "tags": [
+        "shellcode",
+        "c2",
+        "obfuscated",
+        "backdoor",
+        "persistence"
+      ],
+      "cves": [],
+      "read_min": 8,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281"
+        }
+      ]
+    },
+    {
+      "id": "f494f82dd3",
+      "published": "2026-12-15",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "topic": "malware",
+      "source": "Unit 42",
+      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.",
+      "tags": [
+        "c2",
+        "malware"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum"
+        }
+      ]
+    },
+    {
+      "id": "a20a939e35",
+      "published": "2026-12-15",
+      "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+      "topic": "firmware",
+      "source": "youtube.com",
+      "summary": "Comments",
+      "tags": [
+        "firmware"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "youtube.com",
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised"
+        }
+      ]
+    },
     {
       "id": "99e383f41b",
       "published": "2026-12-14",
