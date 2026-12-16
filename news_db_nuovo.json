@@ -1,9 +1,73 @@
 {
-  "updated": "2026-12-16T08:25:04Z",
+  "updated": "2026-12-16T12:25:05Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-16-001",
+      "published": "2026-12-16",
+      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "OnlyOffice",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-002",
+      "published": "2026-12-16",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Allstate",
+        "Athene",
+        "data breach",
+        "insurance",
+        "MetLife"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-003",
+      "published": "2026-12-16",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-004",
       "published": "2026-12-16",
       "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
       "category": "vuln",
@@ -25,7 +89,85 @@
       ]
     },
     {
-      "id": "2026-12-16-002",
+      "id": "2026-12-16-005",
+      "published": "2026-12-16",
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "SAP",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-120017"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-006",
+      "published": "2026-12-16",
+      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "US"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-007",
+      "published": "2026-12-16",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-008",
+      "published": "2026-12-16",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-009",
       "published": "2026-12-16",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
       "category": "general",
@@ -85,52 +227,6 @@
     {
       "id": "2026-12-15-003",
       "published": "2026-12-15",
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
-      "tags": [
-        "Mobile & Wireless",
-        "Vulnerabilities",
-        "Apple",
-        "exploited",
-        "iOS",
-        "macOS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-004",
-      "published": "2026-12-15",
-      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
-      "tags": [
-        "Cybercrime",
-        "Tracking & Law Enforcement",
-        "Akira",
-        "disrupted",
-        "law enforcement",
-        "Ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-005",
-      "published": "2026-12-15",
       "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
       "category": "malware",
       "severity": "HIGH",
@@ -149,7 +245,7 @@
       ]
     },
     {
-      "id": "2026-12-15-006",
+      "id": "2026-12-15-004",
       "published": "2026-12-15",
       "title": "Barnes & Noble discloses data breach exposing customer info",
       "category": "breach",
@@ -167,7 +263,7 @@
       ]
     },
     {
-      "id": "2026-12-15-007",
+      "id": "2026-12-15-005",
       "published": "2026-12-15",
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
       "category": "general",
@@ -185,7 +281,7 @@
       ]
     },
     {
-      "id": "2026-12-15-008",
+      "id": "2026-12-15-006",
       "published": "2026-12-15",
       "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
       "category": "malware",
@@ -203,7 +299,7 @@
       ]
     },
     {
-      "id": "2026-12-15-009",
+      "id": "2026-12-15-007",
       "published": "2026-12-15",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
       "category": "general",
@@ -221,7 +317,7 @@
       ]
     },
     {
-      "id": "2026-12-15-010",
+      "id": "2026-12-15-008",
       "published": "2026-12-15",
       "title": "Cloud security: Credentials can be rotated, but trust can't",
       "category": "general",
@@ -239,7 +335,7 @@
       ]
     },
     {
-      "id": "2026-12-15-011",
+      "id": "2026-12-15-009",
       "published": "2026-12-15",
       "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
       "category": "general",
@@ -258,30 +354,7 @@
       ]
     },
     {
-      "id": "2026-12-15-012",
-      "published": "2026-12-15",
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
-      "tags": [
-        "Malware & Threats",
-        "Android",
-        "exploits",
-        "intellexa",
-        "iOS",
-        "Kryptos Logic"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-013",
+      "id": "2026-12-15-010",
       "published": "2026-12-15",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
       "category": "general",
@@ -299,7 +372,7 @@
       ]
     },
     {
-      "id": "2026-12-15-014",
+      "id": "2026-12-15-011",
       "published": "2026-12-15",
       "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
       "category": "general",
@@ -317,7 +390,7 @@
       ]
     },
     {
-      "id": "2026-12-15-015",
+      "id": "2026-12-15-012",
       "published": "2026-12-15",
       "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
       "category": "general",
@@ -335,7 +408,7 @@
       ]
     },
     {
-      "id": "2026-12-15-016",
+      "id": "2026-12-15-013",
       "published": "2026-12-15",
       "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
       "category": "business",
@@ -355,7 +428,7 @@
       ]
     },
     {
-      "id": "2026-12-15-017",
+      "id": "2026-12-15-014",
       "published": "2026-12-15",
       "title": "Aurascape Raises $55 Million in Series B Funding",
       "category": "business",
@@ -375,7 +448,7 @@
       ]
     },
     {
-      "id": "2026-12-15-018",
+      "id": "2026-12-15-015",
       "published": "2026-12-15",
       "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
       "category": "policy",
@@ -399,42 +472,6 @@
     {
       "id": "2026-12-14-001",
       "published": "2026-12-14",
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-002",
-      "published": "2026-12-14",
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-003",
-      "published": "2026-12-14",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
       "category": "malware",
       "severity": "MEDIUM",
@@ -447,24 +484,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-004",
-      "published": "2026-12-14",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
         }
       ]
     }

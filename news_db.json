@@ -1,9 +1,63 @@
 {
-  "updated": "2026-12-16T08:25:04Z",
+  "updated": "2026-12-16T12:25:05Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-16-001",
+      "published": "2026-12-16",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-002",
+      "published": "2026-12-16",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-003",
+      "published": "2026-12-16",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-004",
       "published": "2026-12-16",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
       "category": "general",
@@ -21,7 +75,30 @@
       ]
     },
     {
-      "id": "2026-12-16-002",
+      "id": "2026-12-16-005",
+      "published": "2026-12-16",
+      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "OnlyOffice",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-006",
       "published": "2026-12-16",
       "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
       "category": "vuln",
@@ -39,6 +116,71 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-007",
+      "published": "2026-12-16",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Allstate",
+        "Athene",
+        "data breach",
+        "insurance",
+        "MetLife"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-008",
+      "published": "2026-12-16",
+      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "US"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-009",
+      "published": "2026-12-16",
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "SAP",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-120017"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
         }
       ]
     },
