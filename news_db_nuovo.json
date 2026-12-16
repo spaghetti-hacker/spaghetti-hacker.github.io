@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:25:05Z",
+  "updated": "2026-12-16T14:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -28,6 +28,28 @@
     {
       "id": "2026-12-16-002",
       "published": "2026-12-16",
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Oracle",
+        "Oracle CSPU",
+        "patches",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-003",
+      "published": "2026-12-16",
       "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
       "category": "breach",
       "severity": "HIGH",
@@ -49,7 +71,7 @@
       ]
     },
     {
-      "id": "2026-12-16-003",
+      "id": "2026-12-16-004",
       "published": "2026-12-16",
       "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
       "category": "ransomware",
@@ -67,7 +89,7 @@
       ]
     },
     {
-      "id": "2026-12-16-004",
+      "id": "2026-12-16-005",
       "published": "2026-12-16",
       "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
       "category": "vuln",
@@ -89,7 +111,54 @@
       ]
     },
     {
-      "id": "2026-12-16-005",
+      "id": "2026-12-16-006",
+      "published": "2026-12-16",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Fortinet",
+        "FortiWeb",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-142383"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-007",
+      "published": "2026-12-16",
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "exploited",
+        "NemesIIS",
+        "Trend Micro",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-008",
       "published": "2026-12-16",
       "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -112,7 +181,7 @@
       ]
     },
     {
-      "id": "2026-12-16-006",
+      "id": "2026-12-16-009",
       "published": "2026-12-16",
       "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
       "category": "general",
@@ -131,7 +200,7 @@
       ]
     },
     {
-      "id": "2026-12-16-007",
+      "id": "2026-12-16-010",
       "published": "2026-12-16",
       "title": "Microsoft fixes Windows Hello issues caused by December updates",
       "category": "general",
@@ -149,7 +218,7 @@
       ]
     },
     {
-      "id": "2026-12-16-008",
+      "id": "2026-12-16-011",
       "published": "2026-12-16",
       "title": "Allstate blames service disruptions on AI-driven cyberattacks",
       "category": "general",
@@ -167,7 +236,7 @@
       ]
     },
     {
-      "id": "2026-12-16-009",
+      "id": "2026-12-16-012",
       "published": "2026-12-16",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
       "category": "general",
@@ -181,6 +250,29 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-013",
+      "published": "2026-12-16",
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "category": "business",
+      "severity": "LOW",
+      "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
+      "tags": [
+        "Cybersecurity Funding",
+        "Data Protection",
+        "Cyera",
+        "Data Security",
+        "funding",
+        "valuation"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"
         }
       ]
     },
@@ -205,28 +297,6 @@
     {
       "id": "2026-12-15-002",
       "published": "2026-12-15",
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "category": "supply-chain",
-      "severity": "HIGH",
-      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-      "tags": [
-        "Malware & Threats",
-        "Supply Chain Security",
-        "Deutz",
-        "malware",
-        "supply chain attack"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-003",
-      "published": "2026-12-15",
       "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
       "category": "malware",
       "severity": "HIGH",
@@ -245,7 +315,7 @@
       ]
     },
     {
-      "id": "2026-12-15-004",
+      "id": "2026-12-15-003",
       "published": "2026-12-15",
       "title": "Barnes & Noble discloses data breach exposing customer info",
       "category": "breach",
@@ -263,7 +333,7 @@
       ]
     },
     {
-      "id": "2026-12-15-005",
+      "id": "2026-12-15-004",
       "published": "2026-12-15",
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
       "category": "general",
@@ -281,7 +351,7 @@
       ]
     },
     {
-      "id": "2026-12-15-006",
+      "id": "2026-12-15-005",
       "published": "2026-12-15",
       "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
       "category": "malware",
@@ -299,7 +369,7 @@
       ]
     },
     {
-      "id": "2026-12-15-007",
+      "id": "2026-12-15-006",
       "published": "2026-12-15",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
       "category": "general",
@@ -317,7 +387,7 @@
       ]
     },
     {
-      "id": "2026-12-15-008",
+      "id": "2026-12-15-007",
       "published": "2026-12-15",
       "title": "Cloud security: Credentials can be rotated, but trust can't",
       "category": "general",
@@ -335,26 +405,7 @@
       ]
     },
     {
-      "id": "2026-12-15-009",
-      "published": "2026-12-15",
-      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
-      "tags": [
-        "Incident Response",
-        "Australia"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-010",
+      "id": "2026-12-15-008",
       "published": "2026-12-15",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
       "category": "general",
@@ -372,7 +423,7 @@
       ]
     },
     {
-      "id": "2026-12-15-011",
+      "id": "2026-12-15-009",
       "published": "2026-12-15",
       "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
       "category": "general",
@@ -390,7 +441,7 @@
       ]
     },
     {
-      "id": "2026-12-15-012",
+      "id": "2026-12-15-010",
       "published": "2026-12-15",
       "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
       "category": "general",
@@ -408,7 +459,7 @@
       ]
     },
     {
-      "id": "2026-12-15-013",
+      "id": "2026-12-15-011",
       "published": "2026-12-15",
       "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
       "category": "business",
@@ -424,66 +475,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-014",
-      "published": "2026-12-15",
-      "title": "Aurascape Raises $55 Million in Series B Funding",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
-      "tags": [
-        "Cybersecurity Funding",
-        "Aurascape",
-        "funding"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-015",
-      "published": "2026-12-15",
-      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "EU",
-        "Iran",
-        "refrigeration",
-        "sanctions"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-001",
-      "published": "2026-12-14",
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
         }
       ]
     }
