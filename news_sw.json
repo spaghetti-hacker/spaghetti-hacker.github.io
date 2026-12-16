@@ -1,5 +1,5 @@
 {
- "source": "GENERAL",
+ "source": "VULNERABILITIES",
  "updated": "2026-12-16",
  "items": [
   {
@@ -13,28 +13,8 @@
    "date": "2026-12-16"
   },
   {
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-   "date": "2026-12-16"
-  },
-  {
    "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-   "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
    "date": "2026-12-16"
   },
   {
@@ -48,9 +28,29 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
    "date": "2026-12-15"
+  },
+  {
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "date": "2026-12-14"
+  },
+  {
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+   "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+   "date": "2026-12-11"
   }
  ]
 }
