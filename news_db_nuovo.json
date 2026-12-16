@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-15T20:25:03Z",
+  "updated": "2026-12-16T07:25:05Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-16-001",
+      "published": "2026-12-16",
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-001",
       "published": "2026-12-15",
@@ -129,6 +147,24 @@
     {
       "id": "2026-12-15-007",
       "published": "2026-12-15",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-008",
+      "published": "2026-12-15",
       "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
       "category": "malware",
       "severity": "MEDIUM",
@@ -145,7 +181,7 @@
       ]
     },
     {
-      "id": "2026-12-15-008",
+      "id": "2026-12-15-009",
       "published": "2026-12-15",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
       "category": "general",
@@ -158,12 +194,12 @@
       "sources": [
         {
           "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+          "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
         }
       ]
     },
     {
-      "id": "2026-12-15-009",
+      "id": "2026-12-15-010",
       "published": "2026-12-15",
       "title": "Cloud security: Credentials can be rotated, but trust can't",
       "category": "general",
@@ -181,7 +217,7 @@
       ]
     },
     {
-      "id": "2026-12-15-010",
+      "id": "2026-12-15-011",
       "published": "2026-12-15",
       "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
       "category": "general",
@@ -200,7 +236,7 @@
       ]
     },
     {
-      "id": "2026-12-15-011",
+      "id": "2026-12-15-012",
       "published": "2026-12-15",
       "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
       "category": "malware",
@@ -223,7 +259,7 @@
       ]
     },
     {
-      "id": "2026-12-15-012",
+      "id": "2026-12-15-013",
       "published": "2026-12-15",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
       "category": "general",
@@ -241,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-15-013",
+      "id": "2026-12-15-014",
       "published": "2026-12-15",
       "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
       "category": "general",
@@ -259,7 +295,7 @@
       ]
     },
     {
-      "id": "2026-12-15-014",
+      "id": "2026-12-15-015",
       "published": "2026-12-15",
       "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
       "category": "general",
@@ -277,7 +313,7 @@
       ]
     },
     {
-      "id": "2026-12-15-015",
+      "id": "2026-12-15-016",
       "published": "2026-12-15",
       "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
       "category": "general",
@@ -297,7 +333,7 @@
       ]
     },
     {
-      "id": "2026-12-15-016",
+      "id": "2026-12-15-017",
       "published": "2026-12-15",
       "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
       "category": "business",
@@ -317,7 +353,7 @@
       ]
     },
     {
-      "id": "2026-12-15-017",
+      "id": "2026-12-15-018",
       "published": "2026-12-15",
       "title": "Aurascape Raises $55 Million in Series B Funding",
       "category": "business",
@@ -337,7 +373,7 @@
       ]
     },
     {
-      "id": "2026-12-15-018",
+      "id": "2026-12-15-019",
       "published": "2026-12-15",
       "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
       "category": "policy",
@@ -427,42 +463,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-005",
-      "published": "2026-12-14",
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-006",
-      "published": "2026-12-14",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:25:08Z",
+  "updated": "2026-12-15T20:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -41,6 +41,24 @@
     {
       "id": "2026-12-15-003",
       "published": "2026-12-15",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-004",
+      "published": "2026-12-15",
       "title": "Barnes & Noble discloses data breach exposing customer info",
       "category": "breach",
       "severity": "HIGH",
@@ -57,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-15-004",
+      "id": "2026-12-15-005",
       "published": "2026-12-15",
       "title": "Cloud security: Credentials can be rotated, but trust can't",
       "category": "general",
@@ -75,7 +93,7 @@
       ]
     },
     {
-      "id": "2026-12-15-005",
+      "id": "2026-12-15-006",
       "published": "2026-12-15",
       "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
       "category": "malware",
@@ -95,7 +113,7 @@
       ]
     },
     {
-      "id": "2026-12-15-006",
+      "id": "2026-12-15-007",
       "published": "2026-12-15",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
       "category": "general",
@@ -113,7 +131,7 @@
       ]
     },
     {
-      "id": "2026-12-15-007",
+      "id": "2026-12-15-008",
       "published": "2026-12-15",
       "title": "Trend Micro discloses data breach after NemesIIS attacks",
       "category": "breach",
@@ -131,7 +149,7 @@
       ]
     },
     {
-      "id": "2026-12-15-008",
+      "id": "2026-12-15-009",
       "published": "2026-12-15",
       "title": "Woolworths reports $180 million sales loss after cyberattacks",
       "category": "general",
@@ -149,7 +167,7 @@
       ]
     },
     {
-      "id": "2026-12-15-009",
+      "id": "2026-12-15-010",
       "published": "2026-12-15",
       "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
       "category": "ransomware",
@@ -172,7 +190,7 @@
       ]
     },
     {
-      "id": "2026-12-15-010",
+      "id": "2026-12-15-011",
       "published": "2026-12-15",
       "title": "Aurascape Raises $55 Million in Series B Funding",
       "category": "business",
@@ -192,7 +210,7 @@
       ]
     },
     {
-      "id": "2026-12-15-011",
+      "id": "2026-12-15-012",
       "published": "2026-12-15",
       "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
       "category": "general",
@@ -211,7 +229,7 @@
       ]
     },
     {
-      "id": "2026-12-15-012",
+      "id": "2026-12-15-013",
       "published": "2026-12-15",
       "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
       "category": "business",
@@ -231,7 +249,7 @@
       ]
     },
     {
-      "id": "2026-12-15-013",
+      "id": "2026-12-15-014",
       "published": "2026-12-15",
       "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
       "category": "policy",
@@ -253,7 +271,7 @@
       ]
     },
     {
-      "id": "2026-12-15-014",
+      "id": "2026-12-15-015",
       "published": "2026-12-15",
       "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
       "category": "general",
@@ -273,7 +291,7 @@
       ]
     },
     {
-      "id": "2026-12-15-015",
+      "id": "2026-12-15-016",
       "published": "2026-12-15",
       "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
       "category": "supply-chain",
@@ -295,7 +313,7 @@
       ]
     },
     {
-      "id": "2026-12-15-016",
+      "id": "2026-12-15-017",
       "published": "2026-12-15",
       "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
       "category": "malware",
@@ -318,7 +336,7 @@
       ]
     },
     {
-      "id": "2026-12-15-017",
+      "id": "2026-12-15-018",
       "published": "2026-12-15",
       "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
       "category": "vuln",
