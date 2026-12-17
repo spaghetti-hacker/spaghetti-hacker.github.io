@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-16T20:25:04Z",
+  "updated": "2026-12-17T07:25:05Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-17-001",
+      "published": "2026-12-17",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-002",
+      "published": "2026-12-17",
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Cybersecurity Funding",
+        "AI",
+        "funding",
+        "Irregular"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-001",
       "published": "2026-12-16",
@@ -77,6 +117,42 @@
     {
       "id": "2026-12-16-005",
       "published": "2026-12-16",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-006",
+      "published": "2026-12-16",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-007",
+      "published": "2026-12-16",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
       "category": "general",
       "severity": "MEDIUM",
@@ -93,7 +169,25 @@
       ]
     },
     {
-      "id": "2026-12-16-006",
+      "id": "2026-12-16-008",
+      "published": "2026-12-16",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-009",
       "published": "2026-12-16",
       "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
       "category": "malware",
@@ -111,7 +205,25 @@
       ]
     },
     {
-      "id": "2026-12-16-007",
+      "id": "2026-12-16-010",
+      "published": "2026-12-16",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "tags": [
+        "Business"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-011",
       "published": "2026-12-16",
       "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
       "category": "vuln",
@@ -129,7 +241,7 @@
       ]
     },
     {
-      "id": "2026-12-16-008",
+      "id": "2026-12-16-012",
       "published": "2026-12-16",
       "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
       "category": "business",
@@ -152,7 +264,7 @@
       ]
     },
     {
-      "id": "2026-12-16-009",
+      "id": "2026-12-16-013",
       "published": "2026-12-16",
       "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
       "category": "vuln",
@@ -175,7 +287,7 @@
       ]
     },
     {
-      "id": "2026-12-16-010",
+      "id": "2026-12-16-014",
       "published": "2026-12-16",
       "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
       "category": "vuln",
@@ -201,7 +313,7 @@
       ]
     },
     {
-      "id": "2026-12-16-011",
+      "id": "2026-12-16-015",
       "published": "2026-12-16",
       "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
       "category": "breach",
@@ -224,7 +336,7 @@
       ]
     },
     {
-      "id": "2026-12-16-012",
+      "id": "2026-12-16-016",
       "published": "2026-12-16",
       "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
       "category": "general",
@@ -243,7 +355,7 @@
       ]
     },
     {
-      "id": "2026-12-16-013",
+      "id": "2026-12-16-017",
       "published": "2026-12-16",
       "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -270,7 +382,7 @@
       ]
     },
     {
-      "id": "2026-12-16-014",
+      "id": "2026-12-16-018",
       "published": "2026-12-16",
       "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
       "category": "vuln",
@@ -292,7 +404,7 @@
       ]
     },
     {
-      "id": "2026-12-16-015",
+      "id": "2026-12-16-019",
       "published": "2026-12-16",
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "category": "vuln",
@@ -316,7 +428,7 @@
       ]
     },
     {
-      "id": "2026-12-16-016",
+      "id": "2026-12-16-020",
       "published": "2026-12-16",
       "title": "Trend Micro Hacked via NemesIIS Vulnerability",
       "category": "vuln",
@@ -2089,383 +2201,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-001",
-      "published": "2026-12-09",
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-002",
-      "published": "2026-12-09",
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-003",
-      "published": "2026-12-09",
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "tags": [
-        "Cloud"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-004",
-      "published": "2026-12-09",
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-005",
-      "published": "2026-12-09",
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-006",
-      "published": "2026-12-09",
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-007",
-      "published": "2026-12-09",
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-008",
-      "published": "2026-12-09",
-      "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
-      "tags": [
-        "Vulnerabilities",
-        ".NET",
-        "exploited",
-        "Microsoft",
-        "NemesIIS",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-009",
-      "published": "2026-12-09",
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-010",
-      "published": "2026-12-09",
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-011",
-      "published": "2026-12-09",
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-145705"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-012",
-      "published": "2026-12-09",
-      "title": "Australia Post Data Breach Impacts 5.3 Million People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Australia",
-        "Australia Post",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-013",
-      "published": "2026-12-09",
-      "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Chrome",
-        "Firefox",
-        "patches"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-014",
-      "published": "2026-12-09",
-      "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Cobalt Strike",
-        "data breach",
-        "Fortra"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-015",
-      "published": "2026-12-09",
-      "title": "Cyberattacks Hit Several Munich Re Group Companies",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
-      "tags": [
-        "cyberattack",
-        "insurance",
-        "Munich Re"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-016",
-      "published": "2026-12-09",
-      "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Enterprise Patch Tuesday",
-        "Patch Tuesday",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-017",
-      "published": "2026-12-09",
-      "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Ivanti",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-018",
-      "published": "2026-12-09",
-      "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
-      "category": "ics",
-      "severity": "HIGH",
-      "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .",
-      "tags": [
-        "ICS/OT",
-        "ICS",
-        "ICS Patch Tuesday",
-        "Patch Tuesday",
-        "Schneider Electric",
-        "Siemens"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-09-019",
-      "published": "2026-12-09",
-      "title": "The Hidden Cost of Bias in Cybersecurity",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
-      "tags": [
-        "Management & Strategy"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
         }
       ]
     }
