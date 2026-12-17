@@ -1,9 +1,65 @@
 {
-  "updated": "2026-12-17T14:25:05Z",
+  "updated": "2026-12-17T18:25:06Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-17-001",
+      "published": "2026-12-17",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-002",
+      "published": "2026-12-17",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-003",
+      "published": "2026-12-17",
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Redis"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-004",
       "published": "2026-12-17",
       "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
       "category": "breach",
@@ -23,7 +79,62 @@
       ]
     },
     {
-      "id": "2026-12-17-002",
+      "id": "2026-12-17-005",
+      "published": "2026-12-17",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-006",
+      "published": "2026-12-17",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "tags": [
+        "Artificial Intelligence",
+        "Legal"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-007",
+      "published": "2026-12-17",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-008",
       "published": "2026-12-17",
       "title": "TikTok fined $2 bilion in Europe over addictive design",
       "category": "general",
@@ -41,7 +152,7 @@
       ]
     },
     {
-      "id": "2026-12-17-003",
+      "id": "2026-12-17-009",
       "published": "2026-12-17",
       "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
       "category": "vuln",
@@ -63,7 +174,7 @@
       ]
     },
     {
-      "id": "2026-12-17-004",
+      "id": "2026-12-17-010",
       "published": "2026-12-17",
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
       "category": "general",
@@ -81,7 +192,7 @@
       ]
     },
     {
-      "id": "2026-12-17-005",
+      "id": "2026-12-17-011",
       "published": "2026-12-17",
       "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
       "category": "vuln",
@@ -106,7 +217,7 @@
       ]
     },
     {
-      "id": "2026-12-17-006",
+      "id": "2026-12-17-012",
       "published": "2026-12-17",
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "category": "vuln",
@@ -124,7 +235,7 @@
       ]
     },
     {
-      "id": "2026-12-17-007",
+      "id": "2026-12-17-013",
       "published": "2026-12-17",
       "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
       "category": "vuln",
@@ -148,7 +259,7 @@
       ]
     },
     {
-      "id": "2026-12-17-008",
+      "id": "2026-12-17-014",
       "published": "2026-12-17",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "category": "malware",
@@ -166,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-17-009",
+      "id": "2026-12-17-015",
       "published": "2026-12-17",
       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "category": "general",
@@ -188,7 +299,7 @@
       ]
     },
     {
-      "id": "2026-12-17-010",
+      "id": "2026-12-17-016",
       "published": "2026-12-17",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "category": "general",
@@ -298,42 +409,6 @@
     {
       "id": "2026-12-16-006",
       "published": "2026-12-16",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-007",
-      "published": "2026-12-16",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-008",
-      "published": "2026-12-16",
       "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
       "category": "vuln",
       "severity": "HIGH",
@@ -354,66 +429,7 @@
       ]
     },
     {
-      "id": "2026-12-16-009",
-      "published": "2026-12-16",
-      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Allstate",
-        "Athene",
-        "data breach",
-        "insurance",
-        "MetLife"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-010",
-      "published": "2026-12-16",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-011",
-      "published": "2026-12-16",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-012",
+      "id": "2026-12-16-007",
       "published": "2026-12-16",
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "category": "vuln",
@@ -437,7 +453,7 @@
       ]
     },
     {
-      "id": "2026-12-16-013",
+      "id": "2026-12-16-008",
       "published": "2026-12-16",
       "title": "Trend Micro Hacked via NemesIIS Vulnerability",
       "category": "vuln",
@@ -460,7 +476,7 @@
       ]
     },
     {
-      "id": "2026-12-16-014",
+      "id": "2026-12-16-009",
       "published": "2026-12-16",
       "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
       "category": "business",
