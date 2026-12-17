@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-16T08:10:37Z",
+  "updated": "2026-12-17T08:10:39Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "b5bd8a025f",
+      "published": "2026-12-16",
+      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "topic": "vuln",
+      "source": "seclists.org",
+      "summary": "Comments",
+      "tags": [
+        "cve 2026 145930",
+        "privilege escalation",
+        "kernel"
+      ],
+      "cves": [
+        "CVE-2026-145930"
+      ],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "seclists.org",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux"
+        }
+      ]
+    },
+    {
+      "id": "fcfd4fc150",
+      "published": "2026-12-16",
+      "title": "The Apple Security Update Review for December 2026",
+      "topic": "vuln",
+      "source": "ZDI",
+      "summary": "Welcome back to our monthly look at Apple security patches. Apple shipped a big one this cycle, with fixes spanning nearly the whole product line at once. You may have noticed the design is a bit different this month. Let me know if you like it or if further tweaks are needed.",
+      "tags": [
+        "macos",
+        "cvss",
+        "cve 2026 132473",
+        "cve 2026 145393",
+        "cve 2026 132436"
+      ],
+      "cves": [
+        "CVE-2026-132436",
+        "CVE-2026-132473",
+        "CVE-2026-145393"
+      ],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "ZDI",
+          "url": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026"
+        }
+      ]
+    },
     {
       "id": "0553ce0294",
       "published": "2026-12-16",
@@ -24,6 +80,32 @@
         {
           "title": "lobste.rs (discussione)",
           "url": "https://lobste.rs/s/imjpeu/tunnelvx_vm_based_backdoor_streams"
+        }
+      ]
+    },
+    {
+      "id": "e9304a4791",
+      "published": "2026-12-16",
+      "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
+      "topic": "kernel",
+      "source": "Elastic Labs",
+      "summary": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers. More than two million containers run in Elastic Cloud in a single day, and the Elastic InfoSec team collects security telemetry from all of them, using Auditbeat , with just one binary and config file, along with a certificate.",
+      "tags": [
+        "zero day",
+        "vulnerability",
+        "exploits",
+        "exploit",
+        "kernel"
+      ],
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "read_min": 31,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring"
         }
       ]
     },
