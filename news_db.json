@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:25:05Z",
+  "updated": "2026-12-17T14:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -23,6 +23,42 @@
     {
       "id": "2026-12-17-002",
       "published": "2026-12-17",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-003",
+      "published": "2026-12-17",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-004",
+      "published": "2026-12-17",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "category": "malware",
       "severity": "MEDIUM",
@@ -39,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-17-003",
+      "id": "2026-12-17-005",
       "published": "2026-12-17",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "category": "general",
@@ -57,7 +93,7 @@
       ]
     },
     {
-      "id": "2026-12-17-004",
+      "id": "2026-12-17-006",
       "published": "2026-12-17",
       "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
       "category": "breach",
@@ -77,7 +113,7 @@
       ]
     },
     {
-      "id": "2026-12-17-005",
+      "id": "2026-12-17-007",
       "published": "2026-12-17",
       "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
       "category": "vuln",
@@ -101,7 +137,7 @@
       ]
     },
     {
-      "id": "2026-12-17-006",
+      "id": "2026-12-17-008",
       "published": "2026-12-17",
       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "category": "general",
@@ -123,7 +159,7 @@
       ]
     },
     {
-      "id": "2026-12-17-007",
+      "id": "2026-12-17-009",
       "published": "2026-12-17",
       "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
       "category": "vuln",
@@ -144,6 +180,28 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-010",
+      "published": "2026-12-17",
+      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "Vulnerabilities",
+        "data breach",
+        "DOJ",
+        "Justice Department"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
         }
       ]
     },
@@ -240,6 +298,24 @@
     {
       "id": "2026-12-16-006",
       "published": "2026-12-16",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-007",
+      "published": "2026-12-16",
       "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
       "category": "vuln",
       "severity": "HIGH",
@@ -256,7 +332,7 @@
       ]
     },
     {
-      "id": "2026-12-16-007",
+      "id": "2026-12-16-008",
       "published": "2026-12-16",
       "title": "Hostelworld data breach exposes guest bookings, contact details",
       "category": "breach",
@@ -274,7 +350,7 @@
       ]
     },
     {
-      "id": "2026-12-16-008",
+      "id": "2026-12-16-009",
       "published": "2026-12-16",
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
       "category": "general",
@@ -292,7 +368,7 @@
       ]
     },
     {
-      "id": "2026-12-16-009",
+      "id": "2026-12-16-010",
       "published": "2026-12-16",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "category": "breach",
@@ -310,7 +386,7 @@
       ]
     },
     {
-      "id": "2026-12-16-010",
+      "id": "2026-12-16-011",
       "published": "2026-12-16",
       "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
       "category": "malware",
@@ -328,7 +404,7 @@
       ]
     },
     {
-      "id": "2026-12-16-011",
+      "id": "2026-12-16-012",
       "published": "2026-12-16",
       "title": "Resy dining reservation service taken offline after security incident",
       "category": "breach",
@@ -346,7 +422,7 @@
       ]
     },
     {
-      "id": "2026-12-16-012",
+      "id": "2026-12-16-013",
       "published": "2026-12-16",
       "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
       "category": "vuln",
@@ -364,7 +440,7 @@
       ]
     },
     {
-      "id": "2026-12-16-013",
+      "id": "2026-12-16-014",
       "published": "2026-12-16",
       "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
       "category": "business",
@@ -387,7 +463,7 @@
       ]
     },
     {
-      "id": "2026-12-16-014",
+      "id": "2026-12-16-015",
       "published": "2026-12-16",
       "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
       "category": "vuln",
@@ -410,7 +486,7 @@
       ]
     },
     {
-      "id": "2026-12-16-015",
+      "id": "2026-12-16-016",
       "published": "2026-12-16",
       "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
       "category": "vuln",
@@ -436,7 +512,7 @@
       ]
     },
     {
-      "id": "2026-12-16-016",
+      "id": "2026-12-16-017",
       "published": "2026-12-16",
       "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
       "category": "breach",
@@ -459,7 +535,7 @@
       ]
     },
     {
-      "id": "2026-12-16-017",
+      "id": "2026-12-16-018",
       "published": "2026-12-16",
       "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
       "category": "general",
@@ -478,7 +554,7 @@
       ]
     },
     {
-      "id": "2026-12-16-018",
+      "id": "2026-12-16-019",
       "published": "2026-12-16",
       "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -505,7 +581,7 @@
       ]
     },
     {
-      "id": "2026-12-16-019",
+      "id": "2026-12-16-020",
       "published": "2026-12-16",
       "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
       "category": "vuln",
@@ -527,7 +603,7 @@
       ]
     },
     {
-      "id": "2026-12-16-020",
+      "id": "2026-12-16-021",
       "published": "2026-12-16",
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "category": "vuln",
@@ -551,7 +627,7 @@
       ]
     },
     {
-      "id": "2026-12-16-021",
+      "id": "2026-12-16-022",
       "published": "2026-12-16",
       "title": "Trend Micro Hacked via NemesIIS Vulnerability",
       "category": "vuln",

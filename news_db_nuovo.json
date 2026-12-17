@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:25:05Z",
+  "updated": "2026-12-17T14:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -25,6 +25,64 @@
     {
       "id": "2026-12-17-002",
       "published": "2026-12-17",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-003",
+      "published": "2026-12-17",
+      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "Vulnerabilities",
+        "data breach",
+        "DOJ",
+        "Justice Department"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-004",
+      "published": "2026-12-17",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-005",
+      "published": "2026-12-17",
       "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -48,7 +106,7 @@
       ]
     },
     {
-      "id": "2026-12-17-003",
+      "id": "2026-12-17-006",
       "published": "2026-12-17",
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "category": "vuln",
@@ -66,7 +124,7 @@
       ]
     },
     {
-      "id": "2026-12-17-004",
+      "id": "2026-12-17-007",
       "published": "2026-12-17",
       "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
       "category": "vuln",
@@ -90,7 +148,7 @@
       ]
     },
     {
-      "id": "2026-12-17-005",
+      "id": "2026-12-17-008",
       "published": "2026-12-17",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "category": "malware",
@@ -108,7 +166,7 @@
       ]
     },
     {
-      "id": "2026-12-17-006",
+      "id": "2026-12-17-009",
       "published": "2026-12-17",
       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "category": "general",
@@ -130,7 +188,7 @@
       ]
     },
     {
-      "id": "2026-12-17-007",
+      "id": "2026-12-17-010",
       "published": "2026-12-17",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "category": "general",
@@ -150,24 +208,15 @@
     {
       "id": "2026-12-16-001",
       "published": "2026-12-16",
-      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
       "category": "vuln",
       "severity": "CRITICAL",
-      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
       "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "SAP",
-        "vulnerability"
+        "vuln"
       ],
-      "cves": [
-        "CVE-2026-120017"
-      ],
+      "cves": [],
       "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
-        },
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
@@ -412,42 +461,6 @@
     },
     {
       "id": "2026-12-16-014",
-      "published": "2026-12-16",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-015",
-      "published": "2026-12-16",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-016",
       "published": "2026-12-16",
       "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
       "category": "business",
