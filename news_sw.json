@@ -1,7 +1,12 @@
 {
- "source": "VULNERABILITIES",
+ "source": "GENERAL",
  "updated": "2026-12-17",
  "items": [
+  {
+   "title": "Redis Development Systems Hacked, Customer Data Exposed",
+   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+   "date": "2026-12-17"
+  },
   {
    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
@@ -13,8 +18,18 @@
    "date": "2026-12-17"
   },
   {
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "date": "2026-12-17"
+  },
+  {
    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
    "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
    "date": "2026-12-17"
   },
   {
@@ -28,29 +43,14 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
    "date": "2026-12-16"
   },
   {
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+   "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
    "date": "2026-12-16"
-  },
-  {
-   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-   "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-   "date": "2026-12-14"
   }
  ]
 }
