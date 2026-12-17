@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:25:05Z",
+  "updated": "2026-12-17T18:25:06Z",
   "window_days": 7,
   "items": [
     {
@@ -59,6 +59,79 @@
     {
       "id": "2026-12-17-004",
       "published": "2026-12-17",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "tags": [
+        "Artificial Intelligence",
+        "Legal"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-005",
+      "published": "2026-12-17",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-006",
+      "published": "2026-12-17",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-007",
+      "published": "2026-12-17",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "category": "ransomware",
+      "severity": "HIGH",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "tags": [
+        "ransomware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-008",
+      "published": "2026-12-17",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "category": "malware",
       "severity": "MEDIUM",
@@ -75,7 +148,25 @@
       ]
     },
     {
-      "id": "2026-12-17-005",
+      "id": "2026-12-17-009",
+      "published": "2026-12-17",
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-010",
       "published": "2026-12-17",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "category": "general",
@@ -93,7 +184,7 @@
       ]
     },
     {
-      "id": "2026-12-17-006",
+      "id": "2026-12-17-011",
       "published": "2026-12-17",
       "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
       "category": "breach",
@@ -113,7 +204,7 @@
       ]
     },
     {
-      "id": "2026-12-17-007",
+      "id": "2026-12-17-012",
       "published": "2026-12-17",
       "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
       "category": "vuln",
@@ -137,7 +228,7 @@
       ]
     },
     {
-      "id": "2026-12-17-008",
+      "id": "2026-12-17-013",
       "published": "2026-12-17",
       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "category": "general",
@@ -159,7 +250,7 @@
       ]
     },
     {
-      "id": "2026-12-17-009",
+      "id": "2026-12-17-014",
       "published": "2026-12-17",
       "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
       "category": "vuln",
@@ -184,7 +275,27 @@
       ]
     },
     {
-      "id": "2026-12-17-010",
+      "id": "2026-12-17-015",
+      "published": "2026-12-17",
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Redis"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-016",
       "published": "2026-12-17",
       "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
       "category": "vuln",

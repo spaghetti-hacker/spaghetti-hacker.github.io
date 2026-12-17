@@ -3,6 +3,11 @@
  "updated": "2026-12-17",
  "items": [
   {
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "date": "2026-12-17"
+  },
+  {
    "title": "Redis Development Systems Hacked, Customer Data Exposed",
    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
    "date": "2026-12-17"
@@ -45,11 +50,6 @@
   {
    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
    "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
    "date": "2026-12-16"
   }
  ]

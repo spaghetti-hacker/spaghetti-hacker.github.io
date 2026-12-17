@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:25:06Z",
+  "updated": "2026-12-17T20:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -41,6 +41,24 @@
     {
       "id": "2026-12-17-003",
       "published": "2026-12-17",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-004",
+      "published": "2026-12-17",
       "title": "TikTok fined $2 bilion in Europe over addictive design",
       "category": "general",
       "severity": "MEDIUM",
@@ -57,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-17-004",
+      "id": "2026-12-17-005",
       "published": "2026-12-17",
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
       "category": "general",
@@ -76,7 +94,7 @@
       ]
     },
     {
-      "id": "2026-12-17-005",
+      "id": "2026-12-17-006",
       "published": "2026-12-17",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
       "category": "malware",
@@ -94,7 +112,7 @@
       ]
     },
     {
-      "id": "2026-12-17-006",
+      "id": "2026-12-17-007",
       "published": "2026-12-17",
       "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
       "category": "vuln",
@@ -112,7 +130,7 @@
       ]
     },
     {
-      "id": "2026-12-17-007",
+      "id": "2026-12-17-008",
       "published": "2026-12-17",
       "title": "NemesIIS exploitation: From reconnaissance to ransomware",
       "category": "ransomware",
@@ -130,7 +148,7 @@
       ]
     },
     {
-      "id": "2026-12-17-008",
+      "id": "2026-12-17-009",
       "published": "2026-12-17",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "category": "malware",
@@ -148,7 +166,7 @@
       ]
     },
     {
-      "id": "2026-12-17-009",
+      "id": "2026-12-17-010",
       "published": "2026-12-17",
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
       "category": "vuln",
@@ -166,7 +184,25 @@
       ]
     },
     {
-      "id": "2026-12-17-010",
+      "id": "2026-12-17-011",
+      "published": "2026-12-17",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-012",
       "published": "2026-12-17",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "category": "general",
@@ -184,7 +220,7 @@
       ]
     },
     {
-      "id": "2026-12-17-011",
+      "id": "2026-12-17-013",
       "published": "2026-12-17",
       "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
       "category": "breach",
@@ -204,7 +240,7 @@
       ]
     },
     {
-      "id": "2026-12-17-012",
+      "id": "2026-12-17-014",
       "published": "2026-12-17",
       "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
       "category": "vuln",
@@ -228,7 +264,7 @@
       ]
     },
     {
-      "id": "2026-12-17-013",
+      "id": "2026-12-17-015",
       "published": "2026-12-17",
       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "category": "general",
@@ -250,7 +286,7 @@
       ]
     },
     {
-      "id": "2026-12-17-014",
+      "id": "2026-12-17-016",
       "published": "2026-12-17",
       "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
       "category": "vuln",
@@ -275,7 +311,28 @@
       ]
     },
     {
-      "id": "2026-12-17-015",
+      "id": "2026-12-17-017",
+      "published": "2026-12-17",
+      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Patch",
+        "PHP",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-018",
       "published": "2026-12-17",
       "title": "Redis Development Systems Hacked, Customer Data Exposed",
       "category": "breach",
@@ -295,7 +352,7 @@
       ]
     },
     {
-      "id": "2026-12-17-016",
+      "id": "2026-12-17-019",
       "published": "2026-12-17",
       "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
       "category": "vuln",
