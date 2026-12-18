@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:25:05Z",
+  "updated": "2026-12-18T14:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -93,6 +93,27 @@
     {
       "id": "2026-12-18-005",
       "published": "2026-12-18",
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+      "tags": [
+        "Incident Response",
+        "Azure",
+        "Microsoft",
+        "outage"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-006",
+      "published": "2026-12-18",
       "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -115,7 +136,7 @@
       ]
     },
     {
-      "id": "2026-12-18-006",
+      "id": "2026-12-18-007",
       "published": "2026-12-18",
       "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
       "category": "vuln",
@@ -254,26 +275,6 @@
     {
       "id": "2026-12-17-007",
       "published": "2026-12-17",
-      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Abbott",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-008",
-      "published": "2026-12-17",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
       "category": "malware",
       "severity": "MEDIUM",
@@ -290,7 +291,7 @@
       ]
     },
     {
-      "id": "2026-12-17-009",
+      "id": "2026-12-17-008",
       "published": "2026-12-17",
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
       "category": "general",
@@ -309,7 +310,7 @@
       ]
     },
     {
-      "id": "2026-12-17-010",
+      "id": "2026-12-17-009",
       "published": "2026-12-17",
       "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
       "category": "vuln",
@@ -327,7 +328,7 @@
       ]
     },
     {
-      "id": "2026-12-17-011",
+      "id": "2026-12-17-010",
       "published": "2026-12-17",
       "title": "TikTok fined $2 bilion in Europe over addictive design",
       "category": "general",
@@ -345,7 +346,7 @@
       ]
     },
     {
-      "id": "2026-12-17-012",
+      "id": "2026-12-17-011",
       "published": "2026-12-17",
       "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
       "category": "vuln",
@@ -367,7 +368,7 @@
       ]
     },
     {
-      "id": "2026-12-17-013",
+      "id": "2026-12-17-012",
       "published": "2026-12-17",
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
       "category": "general",
@@ -385,7 +386,7 @@
       ]
     },
     {
-      "id": "2026-12-17-014",
+      "id": "2026-12-17-013",
       "published": "2026-12-17",
       "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
       "category": "vuln",
@@ -410,7 +411,7 @@
       ]
     },
     {
-      "id": "2026-12-17-015",
+      "id": "2026-12-17-014",
       "published": "2026-12-17",
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "category": "vuln",
@@ -428,7 +429,7 @@
       ]
     },
     {
-      "id": "2026-12-17-016",
+      "id": "2026-12-17-015",
       "published": "2026-12-17",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "category": "malware",
