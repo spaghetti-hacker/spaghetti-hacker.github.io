@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:25:04Z",
+  "updated": "2026-12-18T18:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -49,6 +49,24 @@
     {
       "id": "2026-12-18-003",
       "published": "2026-12-18",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-004",
+      "published": "2026-12-18",
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
       "category": "breach",
       "severity": "HIGH",
@@ -65,7 +83,7 @@
       ]
     },
     {
-      "id": "2026-12-18-004",
+      "id": "2026-12-18-005",
       "published": "2026-12-18",
       "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
       "category": "vuln",
@@ -89,13 +107,35 @@
       ]
     },
     {
-      "id": "2026-12-18-005",
+      "id": "2026-12-18-006",
+      "published": "2026-12-18",
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Incident Response",
+        "1Password",
+        "data breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-007",
       "published": "2026-12-18",
       "title": "Microsoft Security Scan Triggered Major Azure Outage",
       "category": "general",
       "severity": "MEDIUM",
       "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
       "tags": [
+        "Cloud Security",
         "Incident Response",
         "Azure",
         "Microsoft",
@@ -110,7 +150,7 @@
       ]
     },
     {
-      "id": "2026-12-18-006",
+      "id": "2026-12-18-008",
       "published": "2026-12-18",
       "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
       "category": "vuln",
@@ -134,7 +174,7 @@
       ]
     },
     {
-      "id": "2026-12-18-007",
+      "id": "2026-12-18-009",
       "published": "2026-12-18",
       "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
       "category": "vuln",
