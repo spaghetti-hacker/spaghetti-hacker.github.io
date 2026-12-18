@@ -1,17 +1,7 @@
 {
- "source": "GENERAL",
+ "source": "VULNERABILITIES",
  "updated": "2026-12-18",
  "items": [
-  {
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "date": "2026-12-18"
-  },
   {
    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
@@ -38,11 +28,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "date": "2026-12-17"
-  },
-  {
    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
    "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
    "date": "2026-12-17"
@@ -51,6 +36,21 @@
    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
    "date": "2026-12-17"
+  },
+  {
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "date": "2026-12-16"
   }
  ]
 }
