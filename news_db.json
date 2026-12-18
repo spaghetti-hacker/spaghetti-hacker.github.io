@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T08:25:04Z",
+  "updated": "2026-12-18T12:25:05Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-18-001",
       "published": "2026-12-18",
-      "title": "1password links November security breach to fake job interview",
+      "title": "1Password links November security breach to fake job interview",
       "category": "breach",
       "severity": "HIGH",
       "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
@@ -17,6 +17,124 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-002",
+      "published": "2026-12-18",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Ping Identity",
+        "PingAM",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-003",
+      "published": "2026-12-18",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-004",
+      "published": "2026-12-18",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Barracuda",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-005",
+      "published": "2026-12-18",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Drupal",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-006",
+      "published": "2026-12-18",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "SonicWall",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
         }
       ]
     },

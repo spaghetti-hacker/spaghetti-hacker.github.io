@@ -1,11 +1,81 @@
 {
-  "updated": "2026-12-18T08:25:04Z",
+  "updated": "2026-12-18T12:25:05Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-18-001",
       "published": "2026-12-18",
-      "title": "1password links November security breach to fake job interview",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Ping Identity",
+        "PingAM",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-002",
+      "published": "2026-12-18",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "SonicWall",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-003",
+      "published": "2026-12-18",
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-004",
+      "published": "2026-12-18",
+      "title": "1Password links November security breach to fake job interview",
       "category": "breach",
       "severity": "HIGH",
       "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
@@ -17,6 +87,54 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-005",
+      "published": "2026-12-18",
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Drupal",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [
+        "CVE-2026-154269"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-006",
+      "published": "2026-12-18",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Barracuda",
+        "exploited",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [
+        "CVE-2026-151754"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
         }
       ]
     },
@@ -312,30 +430,6 @@
     {
       "id": "2026-12-17-016",
       "published": "2026-12-17",
-      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Cisco",
-        "exploited",
-        "firewall",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-131524"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-017",
-      "published": "2026-12-17",
       "title": "New GhostBroker Android malware uses 133 exploits to root devices",
       "category": "malware",
       "severity": "MEDIUM",
@@ -348,151 +442,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-018",
-      "published": "2026-12-17",
-      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Cybersecurity Funding",
-        "AI",
-        "funding",
-        "Irregular"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-019",
-      "published": "2026-12-17",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-001",
-      "published": "2026-12-16",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-002",
-      "published": "2026-12-16",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-003",
-      "published": "2026-12-16",
-      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Oracle",
-        "Oracle CSPU",
-        "patches",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-004",
-      "published": "2026-12-16",
-      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Fortinet",
-        "FortiWeb",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-142383"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-005",
-      "published": "2026-12-16",
-      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
-      "tags": [
-        "Cybersecurity Funding",
-        "Data Protection",
-        "Cyera",
-        "Data Security",
-        "funding",
-        "valuation"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"
         }
       ]
     }
