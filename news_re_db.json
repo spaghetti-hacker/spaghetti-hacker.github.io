@@ -1,7 +1,102 @@
 {
-  "updated": "2026-12-17T08:10:39Z",
+  "updated": "2026-12-18T08:10:37Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "1c6bb5206e",
+      "published": "2026-12-18",
+      "title": "A new Rekoobe variant seen in the wild",
+      "topic": "reverse",
+      "source": "Securelist",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context. Introduction During a recent incident response engagement, we at Kaspersky GERT spotted an interesting ELF (Executable and Linkable Format) artifact on a Linux system.",
+      "tags": [
+        "malware",
+        "decoding",
+        "decoded",
+        "decode",
+        "decodes"
+      ],
+      "cves": [],
+      "read_min": 15,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374"
+        }
+      ]
+    },
+    {
+      "id": "77c51f4dc0",
+      "published": "2026-12-17",
+      "title": "Pour one out for our incident response friends",
+      "topic": "malware",
+      "source": "Talos",
+      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane. Whooooweeeee! What a heck of a past 60 days. NemesIIS , am I right? Or was it PHP2Shell ? Terminal2Shell ? IIS2Bleed ? I can’t keep them straight anymore, even the joke websites, and odds are most you can’t either. This is our new normal.",
+      "tags": [
+        "ransomware",
+        "vulnerability",
+        "malware",
+        "vulnerabilities",
+        "cve 2026 105519"
+      ],
+      "cves": [
+        "CVE-2023-20867",
+        "CVE-2026-105519",
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "read_min": 5,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Talos",
+          "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends"
+        }
+      ]
+    },
+    {
+      "id": "e1f36b6bb6",
+      "published": "2026-12-17",
+      "title": "Agentic telemetry is evolving; are your security detections keeping up?",
+      "topic": "malware",
+      "source": "Elastic Labs",
+      "summary": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable. AI security detections only fire as well as the telemetry underneath them.",
+      "tags": [
+        "jailbreak"
+      ],
+      "cves": [],
+      "read_min": 15,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections"
+        }
+      ]
+    },
+    {
+      "id": "4476f3c024",
+      "published": "2026-12-17",
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "topic": "malware",
+      "source": "Securelist",
+      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing. All threats In Q3 2026, the percentage of ICS computers on which malicious objects were blocked increased slightly and reached 19.17%. The figures for 2026 are still lower than in the previous four years.",
+      "tags": [
+        "malware",
+        "ransomware",
+        "backdoor"
+      ],
+      "cves": [],
+      "read_min": 11,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/industrial-threat-report-q3-2026/122383"
+        }
+      ]
+    },
     {
       "id": "b5bd8a025f",
       "published": "2026-12-16",
