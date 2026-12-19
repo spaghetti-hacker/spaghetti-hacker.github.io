@@ -3,6 +3,11 @@
  "updated": "2026-12-19",
  "items": [
   {
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "date": "2026-12-19"
+  },
+  {
    "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
    "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
    "date": "2026-12-10"
@@ -46,11 +51,6 @@
    "title": "US Agencies Urge Organizations to Harden Refrigeration Controllers",
    "link": "https://www.securityweek.com/us-agencies-urge-organizations-to-harden-refrigeration-controllers/",
    "date": "2026-11-06"
-  },
-  {
-   "title": "Cyberattack Hits French Blood Bank Site but No Blood Products Are Compromised",
-   "link": "https://www.securityweek.com/cyberattack-hits-french-blood-bank-site-but-no-blood-products-are-compromised/",
-   "date": "2026-11-05"
   }
  ]
 }

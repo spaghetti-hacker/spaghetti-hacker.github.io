@@ -1,7 +1,30 @@
 {
-  "updated": "2026-12-19T08:25:05Z",
+  "updated": "2026-12-19T12:25:05Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-19-001",
+      "published": "2026-12-19",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "category": "ics",
+      "severity": "HIGH",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "tags": [
+        "Cybercrime",
+        "ICS/OT",
+        "hacker",
+        "ICS",
+        "prison",
+        "Russia"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-001",
       "published": "2026-12-18",
@@ -367,26 +390,6 @@
     {
       "id": "2026-12-17-006",
       "published": "2026-12-17",
-      "title": "Redis Development Systems Hacked, Customer Data Exposed",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Redis"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-007",
-      "published": "2026-12-17",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
       "category": "malware",
       "severity": "MEDIUM",
@@ -403,7 +406,7 @@
       ]
     },
     {
-      "id": "2026-12-17-008",
+      "id": "2026-12-17-007",
       "published": "2026-12-17",
       "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
       "category": "general",
