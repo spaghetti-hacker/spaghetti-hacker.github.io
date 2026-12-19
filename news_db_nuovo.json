@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-19T14:25:09Z",
+  "updated": "2026-12-19T20:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-19-001",
+      "published": "2026-12-19",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "tags": [
+        "Gaming"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-002",
       "published": "2026-12-19",
       "title": "Russian Jailed in US for Role in ICS Hacking Spree",
       "category": "ics",
@@ -26,7 +44,25 @@
       ]
     },
     {
-      "id": "2026-12-19-002",
+      "id": "2026-12-19-003",
+      "published": "2026-12-19",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-004",
       "published": "2026-12-19",
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "category": "vuln",
@@ -373,24 +409,6 @@
     {
       "id": "2026-12-17-004",
       "published": "2026-12-17",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-005",
-      "published": "2026-12-17",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
       "category": "malware",
       "severity": "MEDIUM",
@@ -403,25 +421,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-006",
-      "published": "2026-12-17",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Legal"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
         }
       ]
     }

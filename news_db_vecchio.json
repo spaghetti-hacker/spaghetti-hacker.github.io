@@ -1,9 +1,31 @@
 {
-  "updated": "2026-12-19T12:25:05Z",
+  "updated": "2026-12-19T14:25:09Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-19-001",
+      "published": "2026-12-19",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Acronis",
+        "CISA KEV",
+        "exploited",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-002",
       "published": "2026-12-19",
       "title": "Russian Jailed in US for Role in ICS Hacking Spree",
       "category": "ics",
