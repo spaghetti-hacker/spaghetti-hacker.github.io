@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:10:37Z",
+  "updated": "2026-12-19T08:10:54Z",
   "keep_days": 180,
   "items": [
     {
@@ -23,6 +23,30 @@
         {
           "title": "Securelist",
           "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374"
+        }
+      ]
+    },
+    {
+      "id": "55dd4f5142",
+      "published": "2026-12-18",
+      "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+      "topic": "malware",
+      "source": "Elastic Labs",
+      "summary": "Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732. Elastic Security Labs Threat Command is tracking SUOMIRAT, a new Rust-based backdoor distributed through ClickFix social engineering lures delivered via KongTuke , a Traffic Distribution System (TDS).",
+      "tags": [
+        "loader",
+        "backdoor",
+        "c2",
+        "malware",
+        "implant"
+      ],
+      "cves": [],
+      "read_min": 24,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"
         }
       ]
     },

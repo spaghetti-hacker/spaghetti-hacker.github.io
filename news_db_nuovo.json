@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:25:04Z",
+  "updated": "2026-12-19T08:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -57,6 +57,24 @@
     {
       "id": "2026-12-18-003",
       "published": "2026-12-18",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "tags": [
+        "Healthcare"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-004",
+      "published": "2026-12-18",
       "title": "Fake Job Interview Led to 1Password Data Breach",
       "category": "breach",
       "severity": "HIGH",
@@ -76,7 +94,7 @@
       ]
     },
     {
-      "id": "2026-12-18-004",
+      "id": "2026-12-18-005",
       "published": "2026-12-18",
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
       "category": "breach",
@@ -94,7 +112,7 @@
       ]
     },
     {
-      "id": "2026-12-18-005",
+      "id": "2026-12-18-006",
       "published": "2026-12-18",
       "title": "1Password links November security breach to fake job interview",
       "category": "breach",
@@ -112,7 +130,25 @@
       ]
     },
     {
-      "id": "2026-12-18-006",
+      "id": "2026-12-18-007",
+      "published": "2026-12-18",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-008",
       "published": "2026-12-18",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "category": "general",
@@ -130,7 +166,7 @@
       ]
     },
     {
-      "id": "2026-12-18-007",
+      "id": "2026-12-18-009",
       "published": "2026-12-18",
       "title": "Side-channel attack could leak 1Password vault data to any site",
       "category": "general",
@@ -148,7 +184,7 @@
       ]
     },
     {
-      "id": "2026-12-18-008",
+      "id": "2026-12-18-010",
       "published": "2026-12-18",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "category": "general",
@@ -166,7 +202,7 @@
       ]
     },
     {
-      "id": "2026-12-18-009",
+      "id": "2026-12-18-011",
       "published": "2026-12-18",
       "title": "Microsoft Security Scan Triggered Major Azure Outage",
       "category": "general",
@@ -188,7 +224,7 @@
       ]
     },
     {
-      "id": "2026-12-18-010",
+      "id": "2026-12-18-012",
       "published": "2026-12-18",
       "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
       "category": "vuln",
@@ -212,7 +248,7 @@
       ]
     },
     {
-      "id": "2026-12-18-011",
+      "id": "2026-12-18-013",
       "published": "2026-12-18",
       "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
       "category": "vuln",
@@ -382,42 +418,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-009",
-      "published": "2026-12-17",
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-010",
-      "published": "2026-12-17",
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
         }
       ]
     }
