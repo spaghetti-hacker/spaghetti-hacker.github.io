@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-20T14:25:04Z",
+  "updated": "2026-12-20T18:25:05Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-20-001",
+      "published": "2026-12-20",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "category": "apt",
+      "severity": "HIGH",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+      "tags": [
+        "Legal"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-002",
       "published": "2026-12-20",
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
       "category": "vuln",
@@ -404,24 +422,6 @@
     },
     {
       "id": "2026-12-17-003",
-      "published": "2026-12-17",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-004",
       "published": "2026-12-17",
       "title": "Germany sends Android device alerts to Keenadu malware victims",
       "category": "malware",
