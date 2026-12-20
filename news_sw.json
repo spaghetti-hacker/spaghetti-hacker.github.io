@@ -1,36 +1,11 @@
 {
- "source": "GENERAL",
- "updated": "2026-12-19",
+ "source": "VULNERABILITIES",
+ "updated": "2026-12-20",
  "items": [
   {
    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
    "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
    "date": "2026-12-19"
-  },
-  {
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "date": "2026-12-18"
   },
   {
    "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
@@ -51,6 +26,31 @@
    "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
    "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
    "date": "2026-12-18"
+  },
+  {
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "date": "2026-12-16"
   }
  ]
 }
