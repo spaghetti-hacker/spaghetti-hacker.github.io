@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:25:04Z",
+  "updated": "2026-12-21T12:25:07Z",
   "window_days": 7,
   "items": [
     {
@@ -17,6 +17,131 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-002",
+      "published": "2026-12-21",
+      "title": "European railway operator Eurostar discloses data breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-003",
+      "published": "2026-12-21",
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "HMRC",
+        "UK"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-004",
+      "published": "2026-12-21",
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Government",
+        "AI",
+        "bill",
+        "export controls",
+        "law"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-005",
+      "published": "2026-12-21",
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Guitar Center"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-006",
+      "published": "2026-12-21",
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Japan",
+        "Konami"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-007",
+      "published": "2026-12-21",
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "AI",
+        "Anthropic",
+        "OpenAI",
+        "rogue AI"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
         }
       ]
     },
@@ -162,26 +287,18 @@
     {
       "id": "2026-12-18-002",
       "published": "2026-12-18",
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
       "category": "vuln",
       "severity": "CRITICAL",
-      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
       "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Ping Identity",
-        "PingAM",
-        "vulnerability"
+        "vuln"
       ],
       "cves": [],
       "sources": [
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
         }
       ]
     },
