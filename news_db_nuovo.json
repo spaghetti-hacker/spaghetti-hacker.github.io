@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-21T12:25:07Z",
+  "updated": "2026-12-21T14:25:05Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-21-001",
+      "published": "2026-12-21",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-002",
       "published": "2026-12-21",
       "title": "European railway operator Eurostar discloses data breach",
       "category": "breach",
@@ -21,7 +39,7 @@
       ]
     },
     {
-      "id": "2026-12-21-002",
+      "id": "2026-12-21-003",
       "published": "2026-12-21",
       "title": "British Tax Agency Data Breach Impacts 8.5 Million",
       "category": "breach",
@@ -42,7 +60,7 @@
       ]
     },
     {
-      "id": "2026-12-21-003",
+      "id": "2026-12-21-004",
       "published": "2026-12-21",
       "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
       "category": "breach",
@@ -62,7 +80,7 @@
       ]
     },
     {
-      "id": "2026-12-21-004",
+      "id": "2026-12-21-005",
       "published": "2026-12-21",
       "title": "Konami Data Breach May Affect 2.2 Million Records",
       "category": "breach",
@@ -83,7 +101,7 @@
       ]
     },
     {
-      "id": "2026-12-21-005",
+      "id": "2026-12-21-006",
       "published": "2026-12-21",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "category": "vuln",
@@ -101,7 +119,53 @@
       ]
     },
     {
-      "id": "2026-12-21-006",
+      "id": "2026-12-21-007",
+      "published": "2026-12-21",
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "ICS/OT",
+        "Management & Strategy",
+        "AI",
+        "analysis",
+        "ICS"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-008",
+      "published": "2026-12-21",
+      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "Apache",
+        "Apache Traffic Server",
+        "ATS",
+        "patches",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-009",
       "published": "2026-12-21",
       "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
       "category": "general",
@@ -123,7 +187,7 @@
       ]
     },
     {
-      "id": "2026-12-21-007",
+      "id": "2026-12-21-010",
       "published": "2026-12-21",
       "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
       "category": "general",
@@ -206,29 +270,6 @@
     {
       "id": "2026-12-19-002",
       "published": "2026-12-19",
-      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-      "category": "ics",
-      "severity": "HIGH",
-      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
-      "tags": [
-        "Cybercrime",
-        "ICS/OT",
-        "hacker",
-        "ICS",
-        "prison",
-        "Russia"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-003",
-      "published": "2026-12-19",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "category": "malware",
       "severity": "MEDIUM",
@@ -245,7 +286,7 @@
       ]
     },
     {
-      "id": "2026-12-19-004",
+      "id": "2026-12-19-003",
       "published": "2026-12-19",
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "category": "vuln",
@@ -287,44 +328,30 @@
     {
       "id": "2026-12-18-002",
       "published": "2026-12-18",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
       "category": "breach",
       "severity": "HIGH",
-      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
       "tags": [
-        "Healthcare"
+        "Data Breaches",
+        "data breach",
+        "healthcare",
+        "Quest Diagnostics"
       ],
       "cves": [],
       "sources": [
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
         }
       ]
     },
     {
       "id": "2026-12-18-003",
-      "published": "2026-12-18",
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Incident Response",
-        "1Password",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-004",
       "published": "2026-12-18",
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
       "category": "breach",
@@ -342,7 +369,7 @@
       ]
     },
     {
-      "id": "2026-12-18-005",
+      "id": "2026-12-18-004",
       "published": "2026-12-18",
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
       "category": "vuln",
@@ -360,7 +387,7 @@
       ]
     },
     {
-      "id": "2026-12-18-006",
+      "id": "2026-12-18-005",
       "published": "2026-12-18",
       "title": "1Password links November security breach to fake job interview",
       "category": "breach",
@@ -378,7 +405,7 @@
       ]
     },
     {
-      "id": "2026-12-18-007",
+      "id": "2026-12-18-006",
       "published": "2026-12-18",
       "title": "FreshBooks takes accounting platform offline after security threat",
       "category": "general",
@@ -396,7 +423,7 @@
       ]
     },
     {
-      "id": "2026-12-18-008",
+      "id": "2026-12-18-007",
       "published": "2026-12-18",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "category": "general",
@@ -414,7 +441,7 @@
       ]
     },
     {
-      "id": "2026-12-18-009",
+      "id": "2026-12-18-008",
       "published": "2026-12-18",
       "title": "Side-channel attack could leak 1Password vault data to any site",
       "category": "general",
@@ -432,7 +459,7 @@
       ]
     },
     {
-      "id": "2026-12-18-010",
+      "id": "2026-12-18-009",
       "published": "2026-12-18",
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "category": "general",
@@ -446,24 +473,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-001",
-      "published": "2026-12-17",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
         }
       ]
     }
