@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-20T20:25:04Z",
+  "updated": "2026-12-21T07:25:05Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-21-001",
+      "published": "2026-12-21",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-001",
       "published": "2026-12-20",
@@ -417,24 +435,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-003",
-      "published": "2026-12-17",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
         }
       ]
     }
