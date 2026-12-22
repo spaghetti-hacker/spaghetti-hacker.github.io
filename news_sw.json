@@ -1,11 +1,36 @@
 {
- "source": "VULNERABILITIES",
+ "source": "GENERAL",
  "updated": "2026-12-22",
  "items": [
+  {
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "date": "2026-12-22"
+  },
   {
    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
    "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
    "date": "2026-12-22"
+  },
+  {
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "date": "2026-12-21"
   },
   {
    "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
@@ -13,44 +38,19 @@
    "date": "2026-12-21"
   },
   {
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "date": "2026-12-20"
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "date": "2026-12-21"
   },
   {
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "date": "2026-12-19"
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "date": "2026-12-21"
   },
   {
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "date": "2026-12-17"
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "date": "2026-12-21"
   }
  ]
 }
