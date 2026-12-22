@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-21T08:10:41Z",
+  "updated": "2026-12-22T08:10:37Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "0cb0c43a2f",
+      "published": "2026-12-21",
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "topic": "malware",
+      "source": "Securelist",
+      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist. Effective monitoring in a modern SOC isn’t possible without a SIEM. This system collects telemetry, correlates events to detect threats, and centralizes logs for investigations and regulatory compliance.",
+      "tags": [
+        "malware",
+        "vulnerabilities",
+        "vulnerability"
+      ],
+      "cves": [],
+      "read_min": 18,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/structured-approach-to-siem-operations/122372"
+        }
+      ]
+    },
     {
       "id": "1c6bb5206e",
       "published": "2026-12-18",
