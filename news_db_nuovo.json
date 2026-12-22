@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:25:05Z",
+  "updated": "2026-12-22T18:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -47,6 +47,44 @@
     {
       "id": "2026-12-22-003",
       "published": "2026-12-22",
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Yazio"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-004",
+      "published": "2026-12-22",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-005",
+      "published": "2026-12-22",
       "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
       "category": "breach",
       "severity": "HIGH",
@@ -65,7 +103,7 @@
       ]
     },
     {
-      "id": "2026-12-22-004",
+      "id": "2026-12-22-006",
       "published": "2026-12-22",
       "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
       "category": "breach",
@@ -87,7 +125,7 @@
       ]
     },
     {
-      "id": "2026-12-22-005",
+      "id": "2026-12-22-007",
       "published": "2026-12-22",
       "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "category": "breach",
@@ -105,7 +143,7 @@
       ]
     },
     {
-      "id": "2026-12-22-006",
+      "id": "2026-12-22-008",
       "published": "2026-12-22",
       "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
       "category": "general",
@@ -130,7 +168,46 @@
       ]
     },
     {
-      "id": "2026-12-22-007",
+      "id": "2026-12-22-009",
+      "published": "2026-12-22",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-010",
+      "published": "2026-12-22",
+      "title": "Game Over: Continue?",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+      "tags": [
+        "Incident Response",
+        "Vulnerabilities",
+        "Patch",
+        "vulnerabiliites"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/game-over-continue/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-011",
       "published": "2026-12-22",
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "category": "vuln",
@@ -151,7 +228,7 @@
       ]
     },
     {
-      "id": "2026-12-22-008",
+      "id": "2026-12-22-012",
       "published": "2026-12-22",
       "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
       "category": "general",
@@ -171,7 +248,7 @@
       ]
     },
     {
-      "id": "2026-12-22-009",
+      "id": "2026-12-22-013",
       "published": "2026-12-22",
       "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
       "category": "general",
@@ -193,7 +270,7 @@
       ]
     },
     {
-      "id": "2026-12-22-010",
+      "id": "2026-12-22-014",
       "published": "2026-12-22",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "category": "general",
@@ -211,7 +288,7 @@
       ]
     },
     {
-      "id": "2026-12-22-011",
+      "id": "2026-12-22-015",
       "published": "2026-12-22",
       "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
       "category": "general",
@@ -359,29 +436,6 @@
     {
       "id": "2026-12-21-008",
       "published": "2026-12-21",
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Data Protection",
-        "Meta",
-        "Microsoft",
-        "Post quantum cryptography",
-        "PQC"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-009",
-      "published": "2026-12-21",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
       "category": "general",
       "severity": "MEDIUM",
@@ -398,7 +452,7 @@
       ]
     },
     {
-      "id": "2026-12-21-010",
+      "id": "2026-12-21-009",
       "published": "2026-12-21",
       "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
       "category": "malware",
@@ -412,65 +466,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-011",
-      "published": "2026-12-21",
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "ICS/OT",
-        "Management & Strategy",
-        "AI",
-        "analysis",
-        "ICS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-001",
-      "published": "2026-12-20",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "category": "apt",
-      "severity": "HIGH",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-      "tags": [
-        "Legal"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-001",
-      "published": "2026-12-19",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
         }
       ]
     }
