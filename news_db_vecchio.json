@@ -1,9 +1,63 @@
 {
-  "updated": "2026-12-21T14:25:05Z",
+  "updated": "2026-12-21T20:25:05Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-21-001",
+      "published": "2026-12-21",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-002",
+      "published": "2026-12-21",
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-003",
+      "published": "2026-12-21",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-004",
       "published": "2026-12-21",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "category": "vuln",
@@ -21,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-21-002",
+      "id": "2026-12-21-005",
       "published": "2026-12-21",
       "title": "European railway operator Eurostar discloses data breach",
       "category": "breach",
@@ -39,7 +93,25 @@
       ]
     },
     {
-      "id": "2026-12-21-003",
+      "id": "2026-12-21-006",
+      "published": "2026-12-21",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-007",
       "published": "2026-12-21",
       "title": "Nestlé data breach exposed information of 1 million accounts",
       "category": "breach",
@@ -57,7 +129,25 @@
       ]
     },
     {
-      "id": "2026-12-21-004",
+      "id": "2026-12-21-008",
+      "published": "2026-12-21",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-009",
       "published": "2026-12-21",
       "title": "2026: The Year Cybersecurity Changed Speed",
       "category": "general",
@@ -80,7 +170,30 @@
       ]
     },
     {
-      "id": "2026-12-21-005",
+      "id": "2026-12-21-010",
+      "published": "2026-12-21",
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Protection",
+        "Meta",
+        "Microsoft",
+        "Post quantum cryptography",
+        "PQC"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-011",
       "published": "2026-12-21",
       "title": "British Tax Agency Data Breach Impacts 8.5 Million",
       "category": "breach",
@@ -101,7 +214,7 @@
       ]
     },
     {
-      "id": "2026-12-21-006",
+      "id": "2026-12-21-012",
       "published": "2026-12-21",
       "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
       "category": "general",
@@ -124,7 +237,7 @@
       ]
     },
     {
-      "id": "2026-12-21-007",
+      "id": "2026-12-21-013",
       "published": "2026-12-21",
       "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
       "category": "breach",
@@ -144,7 +257,7 @@
       ]
     },
     {
-      "id": "2026-12-21-008",
+      "id": "2026-12-21-014",
       "published": "2026-12-21",
       "title": "Konami Data Breach May Affect 2.2 Million Records",
       "category": "breach",
@@ -165,7 +278,7 @@
       ]
     },
     {
-      "id": "2026-12-21-009",
+      "id": "2026-12-21-015",
       "published": "2026-12-21",
       "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
       "category": "vuln",
@@ -188,7 +301,7 @@
       ]
     },
     {
-      "id": "2026-12-21-010",
+      "id": "2026-12-21-016",
       "published": "2026-12-21",
       "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
       "category": "general",

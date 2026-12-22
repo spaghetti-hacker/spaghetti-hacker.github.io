@@ -1,11 +1,53 @@
 {
-  "updated": "2026-12-21T18:25:04Z",
+  "updated": "2026-12-22T07:25:04Z",
   "window_days": 7,
   "items": [
     {
+      "id": "2026-12-22-001",
+      "published": "2026-12-22",
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Mobile & Wireless",
+        "Vulnerabilities",
+        "Apple",
+        "iOS",
+        "Zero-Day"
+      ],
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-001",
       "published": "2026-12-21",
-      "title": "Coinbase data breach exposes customer KYC verification information",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-002",
+      "published": "2026-12-21",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
       "category": "breach",
       "severity": "HIGH",
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
@@ -16,12 +58,12 @@
       "sources": [
         {
           "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
         }
       ]
     },
     {
-      "id": "2026-12-21-002",
+      "id": "2026-12-21-003",
       "published": "2026-12-21",
       "title": "Nestlé data breach exposed information of 1 million accounts",
       "category": "breach",
@@ -39,7 +81,7 @@
       ]
     },
     {
-      "id": "2026-12-21-003",
+      "id": "2026-12-21-004",
       "published": "2026-12-21",
       "title": "European railway operator Eurostar discloses data breach",
       "category": "breach",
@@ -57,7 +99,7 @@
       ]
     },
     {
-      "id": "2026-12-21-004",
+      "id": "2026-12-21-005",
       "published": "2026-12-21",
       "title": "British Tax Agency Data Breach Impacts 8.5 Million",
       "category": "breach",
@@ -78,7 +120,7 @@
       ]
     },
     {
-      "id": "2026-12-21-005",
+      "id": "2026-12-21-006",
       "published": "2026-12-21",
       "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
       "category": "breach",
@@ -98,7 +140,7 @@
       ]
     },
     {
-      "id": "2026-12-21-006",
+      "id": "2026-12-21-007",
       "published": "2026-12-21",
       "title": "Konami Data Breach May Affect 2.2 Million Records",
       "category": "breach",
@@ -119,7 +161,7 @@
       ]
     },
     {
-      "id": "2026-12-21-007",
+      "id": "2026-12-21-008",
       "published": "2026-12-21",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "category": "vuln",
@@ -137,7 +179,43 @@
       ]
     },
     {
-      "id": "2026-12-21-008",
+      "id": "2026-12-21-009",
+      "published": "2026-12-21",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-010",
+      "published": "2026-12-21",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-011",
       "published": "2026-12-21",
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
       "category": "general",
@@ -160,7 +238,7 @@
       ]
     },
     {
-      "id": "2026-12-21-009",
+      "id": "2026-12-21-012",
       "published": "2026-12-21",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
       "category": "general",
@@ -178,7 +256,7 @@
       ]
     },
     {
-      "id": "2026-12-21-010",
+      "id": "2026-12-21-013",
       "published": "2026-12-21",
       "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
       "category": "malware",
@@ -196,7 +274,7 @@
       ]
     },
     {
-      "id": "2026-12-21-011",
+      "id": "2026-12-21-014",
       "published": "2026-12-21",
       "title": "2026: The Year Cybersecurity Changed Speed",
       "category": "general",
@@ -219,7 +297,7 @@
       ]
     },
     {
-      "id": "2026-12-21-012",
+      "id": "2026-12-21-015",
       "published": "2026-12-21",
       "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
       "category": "vuln",
@@ -242,7 +320,7 @@
       ]
     },
     {
-      "id": "2026-12-21-013",
+      "id": "2026-12-21-016",
       "published": "2026-12-21",
       "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
       "category": "general",
@@ -264,7 +342,7 @@
       ]
     },
     {
-      "id": "2026-12-21-014",
+      "id": "2026-12-21-017",
       "published": "2026-12-21",
       "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
       "category": "general",
@@ -301,28 +379,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-002",
-      "published": "2026-12-20",
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "Mitel",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
         }
       ]
     },
@@ -365,24 +421,6 @@
     {
       "id": "2026-12-18-001",
       "published": "2026-12-18",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-002",
-      "published": "2026-12-18",
       "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
       "category": "breach",
       "severity": "HIGH",
@@ -406,7 +444,7 @@
       ]
     },
     {
-      "id": "2026-12-18-003",
+      "id": "2026-12-18-002",
       "published": "2026-12-18",
       "title": "FreshBooks takes accounting platform offline after security threat",
       "category": "general",
@@ -424,7 +462,7 @@
       ]
     },
     {
-      "id": "2026-12-18-004",
+      "id": "2026-12-18-003",
       "published": "2026-12-18",
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "category": "general",
@@ -438,42 +476,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-005",
-      "published": "2026-12-18",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-006",
-      "published": "2026-12-18",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
         }
       ]
     }
