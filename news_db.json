@@ -1,9 +1,28 @@
 {
-  "updated": "2026-12-22T18:25:05Z",
+  "updated": "2026-12-22T20:25:05Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-22-001",
+      "published": "2026-12-22",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "tags": [
+        "Legal",
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-002",
       "published": "2026-12-22",
       "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
       "category": "vuln",
@@ -21,7 +40,7 @@
       ]
     },
     {
-      "id": "2026-12-22-002",
+      "id": "2026-12-22-003",
       "published": "2026-12-22",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "category": "general",
@@ -39,7 +58,7 @@
       ]
     },
     {
-      "id": "2026-12-22-003",
+      "id": "2026-12-22-004",
       "published": "2026-12-22",
       "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "category": "breach",
@@ -57,7 +76,7 @@
       ]
     },
     {
-      "id": "2026-12-22-004",
+      "id": "2026-12-22-005",
       "published": "2026-12-22",
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "category": "breach",
@@ -75,7 +94,7 @@
       ]
     },
     {
-      "id": "2026-12-22-005",
+      "id": "2026-12-22-006",
       "published": "2026-12-22",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "category": "malware",
@@ -93,7 +112,7 @@
       ]
     },
     {
-      "id": "2026-12-22-006",
+      "id": "2026-12-22-007",
       "published": "2026-12-22",
       "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
       "category": "breach",
@@ -113,7 +132,7 @@
       ]
     },
     {
-      "id": "2026-12-22-007",
+      "id": "2026-12-22-008",
       "published": "2026-12-22",
       "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
       "category": "vuln",
@@ -137,7 +156,7 @@
       ]
     },
     {
-      "id": "2026-12-22-008",
+      "id": "2026-12-22-009",
       "published": "2026-12-22",
       "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
       "category": "general",
@@ -157,7 +176,7 @@
       ]
     },
     {
-      "id": "2026-12-22-009",
+      "id": "2026-12-22-010",
       "published": "2026-12-22",
       "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
       "category": "general",
@@ -179,7 +198,7 @@
       ]
     },
     {
-      "id": "2026-12-22-010",
+      "id": "2026-12-22-011",
       "published": "2026-12-22",
       "title": "Game Over: Continue?",
       "category": "vuln",
@@ -200,7 +219,7 @@
       ]
     },
     {
-      "id": "2026-12-22-011",
+      "id": "2026-12-22-012",
       "published": "2026-12-22",
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "category": "breach",
@@ -220,7 +239,7 @@
       ]
     },
     {
-      "id": "2026-12-22-012",
+      "id": "2026-12-22-013",
       "published": "2026-12-22",
       "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
       "category": "general",
@@ -245,7 +264,7 @@
       ]
     },
     {
-      "id": "2026-12-22-013",
+      "id": "2026-12-22-014",
       "published": "2026-12-22",
       "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
       "category": "general",
@@ -265,7 +284,7 @@
       ]
     },
     {
-      "id": "2026-12-22-014",
+      "id": "2026-12-22-015",
       "published": "2026-12-22",
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "category": "vuln",
@@ -286,7 +305,7 @@
       ]
     },
     {
-      "id": "2026-12-22-015",
+      "id": "2026-12-22-016",
       "published": "2026-12-22",
       "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
       "category": "breach",
