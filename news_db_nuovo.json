@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-22T08:25:05Z",
+  "updated": "2026-12-22T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-22-001",
+      "published": "2026-12-22",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-002",
       "published": "2026-12-22",
       "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
       "category": "vuln",
@@ -23,6 +41,131 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-003",
+      "published": "2026-12-22",
+      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+      "tags": [
+        "Cybercrime",
+        "arrested",
+        "charged",
+        "hacker",
+        "ShinyHunters"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-004",
+      "published": "2026-12-22",
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-005",
+      "published": "2026-12-22",
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Cloud Security",
+        "cyberattack",
+        "Ivanti",
+        "Ivanti ITSM"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-006",
+      "published": "2026-12-22",
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
+      "tags": [
+        "Incident Response",
+        "AdvancedMD",
+        "cyberattack",
+        "healthcare",
+        "LifeStance"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-007",
+      "published": "2026-12-22",
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-008",
+      "published": "2026-12-22",
+      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "AI",
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
         }
       ]
     },
@@ -65,6 +208,27 @@
     {
       "id": "2026-12-21-003",
       "published": "2026-12-21",
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "healthcare",
+        "Quest Diagnostics"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-004",
+      "published": "2026-12-21",
       "title": "Nestlé data breach exposed information of 1 million accounts",
       "category": "breach",
       "severity": "HIGH",
@@ -81,7 +245,7 @@
       ]
     },
     {
-      "id": "2026-12-21-004",
+      "id": "2026-12-21-005",
       "published": "2026-12-21",
       "title": "European railway operator Eurostar discloses data breach",
       "category": "breach",
@@ -99,69 +263,7 @@
       ]
     },
     {
-      "id": "2026-12-21-005",
-      "published": "2026-12-21",
-      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "HMRC",
-        "UK"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
-        }
-      ]
-    },
-    {
       "id": "2026-12-21-006",
-      "published": "2026-12-21",
-      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Guitar Center"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-007",
-      "published": "2026-12-21",
-      "title": "Konami Data Breach May Affect 2.2 Million Records",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Japan",
-        "Konami"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-008",
       "published": "2026-12-21",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "category": "vuln",
@@ -179,7 +281,7 @@
       ]
     },
     {
-      "id": "2026-12-21-009",
+      "id": "2026-12-21-007",
       "published": "2026-12-21",
       "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "category": "general",
@@ -197,7 +299,7 @@
       ]
     },
     {
-      "id": "2026-12-21-010",
+      "id": "2026-12-21-008",
       "published": "2026-12-21",
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
       "category": "general",
@@ -215,7 +317,7 @@
       ]
     },
     {
-      "id": "2026-12-21-011",
+      "id": "2026-12-21-009",
       "published": "2026-12-21",
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
       "category": "general",
@@ -238,7 +340,7 @@
       ]
     },
     {
-      "id": "2026-12-21-012",
+      "id": "2026-12-21-010",
       "published": "2026-12-21",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
       "category": "general",
@@ -256,7 +358,7 @@
       ]
     },
     {
-      "id": "2026-12-21-013",
+      "id": "2026-12-21-011",
       "published": "2026-12-21",
       "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
       "category": "malware",
@@ -274,7 +376,7 @@
       ]
     },
     {
-      "id": "2026-12-21-014",
+      "id": "2026-12-21-012",
       "published": "2026-12-21",
       "title": "2026: The Year Cybersecurity Changed Speed",
       "category": "general",
@@ -297,7 +399,7 @@
       ]
     },
     {
-      "id": "2026-12-21-015",
+      "id": "2026-12-21-013",
       "published": "2026-12-21",
       "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
       "category": "vuln",
@@ -320,7 +422,7 @@
       ]
     },
     {
-      "id": "2026-12-21-016",
+      "id": "2026-12-21-014",
       "published": "2026-12-21",
       "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
       "category": "general",
@@ -338,29 +440,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-017",
-      "published": "2026-12-21",
-      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Government",
-        "AI",
-        "bill",
-        "export controls",
-        "law"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
         }
       ]
     },
@@ -385,24 +464,6 @@
     {
       "id": "2026-12-19-001",
       "published": "2026-12-19",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-      "tags": [
-        "Gaming"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-002",
-      "published": "2026-12-19",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "category": "malware",
       "severity": "MEDIUM",
@@ -415,67 +476,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-001",
-      "published": "2026-12-18",
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "healthcare",
-        "Quest Diagnostics"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-002",
-      "published": "2026-12-18",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-003",
-      "published": "2026-12-18",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
         }
       ]
     }
