@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:25:05Z",
+  "updated": "2026-12-23T20:25:09Z",
   "window_days": 7,
   "items": [
     {
@@ -91,6 +91,24 @@
     {
       "id": "2026-12-23-005",
       "published": "2026-12-23",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-006",
+      "published": "2026-12-23",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "category": "breach",
       "severity": "HIGH",
@@ -107,7 +125,7 @@
       ]
     },
     {
-      "id": "2026-12-23-006",
+      "id": "2026-12-23-007",
       "published": "2026-12-23",
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "category": "breach",
@@ -128,7 +146,25 @@
       ]
     },
     {
-      "id": "2026-12-23-007",
+      "id": "2026-12-23-008",
+      "published": "2026-12-23",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "tags": [
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-009",
       "published": "2026-12-23",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "category": "general",
@@ -146,7 +182,7 @@
       ]
     },
     {
-      "id": "2026-12-23-008",
+      "id": "2026-12-23-010",
       "published": "2026-12-23",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "category": "vuln",
@@ -164,7 +200,7 @@
       ]
     },
     {
-      "id": "2026-12-23-009",
+      "id": "2026-12-23-011",
       "published": "2026-12-23",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "category": "general",
@@ -185,7 +221,7 @@
       ]
     },
     {
-      "id": "2026-12-23-010",
+      "id": "2026-12-23-012",
       "published": "2026-12-23",
       "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
       "category": "policy",
@@ -205,24 +241,6 @@
     {
       "id": "2026-12-22-001",
       "published": "2026-12-22",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-002",
-      "published": "2026-12-22",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "category": "breach",
       "severity": "HIGH",
@@ -239,7 +257,7 @@
       ]
     },
     {
-      "id": "2026-12-22-003",
+      "id": "2026-12-22-002",
       "published": "2026-12-22",
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "category": "breach",
@@ -259,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-22-004",
+      "id": "2026-12-22-003",
       "published": "2026-12-22",
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "category": "breach",
@@ -277,7 +295,7 @@
       ]
     },
     {
-      "id": "2026-12-22-005",
+      "id": "2026-12-22-004",
       "published": "2026-12-22",
       "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
       "category": "breach",
@@ -297,25 +315,7 @@
       ]
     },
     {
-      "id": "2026-12-22-006",
-      "published": "2026-12-22",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-007",
+      "id": "2026-12-22-005",
       "published": "2026-12-22",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "category": "general",
@@ -333,7 +333,7 @@
       ]
     },
     {
-      "id": "2026-12-22-008",
+      "id": "2026-12-22-006",
       "published": "2026-12-22",
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "category": "general",
@@ -352,7 +352,7 @@
       ]
     },
     {
-      "id": "2026-12-22-009",
+      "id": "2026-12-22-007",
       "published": "2026-12-22",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "category": "malware",
@@ -370,7 +370,7 @@
       ]
     },
     {
-      "id": "2026-12-22-010",
+      "id": "2026-12-22-008",
       "published": "2026-12-22",
       "title": "Game Over: Continue?",
       "category": "vuln",
@@ -391,7 +391,7 @@
       ]
     },
     {
-      "id": "2026-12-22-011",
+      "id": "2026-12-22-009",
       "published": "2026-12-22",
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "category": "vuln",
@@ -412,7 +412,7 @@
       ]
     },
     {
-      "id": "2026-12-22-012",
+      "id": "2026-12-22-010",
       "published": "2026-12-22",
       "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
       "category": "general",
@@ -432,7 +432,7 @@
       ]
     },
     {
-      "id": "2026-12-22-013",
+      "id": "2026-12-22-011",
       "published": "2026-12-22",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "category": "general",
@@ -450,7 +450,7 @@
       ]
     },
     {
-      "id": "2026-12-22-014",
+      "id": "2026-12-22-012",
       "published": "2026-12-22",
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
       "category": "general",
