@@ -1,56 +1,56 @@
 {
- "source": "GENERAL",
+ "source": "ICS-OT",
  "updated": "2026-12-23",
  "items": [
   {
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "date": "2026-12-23"
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "date": "2026-12-21"
   },
   {
-   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "date": "2026-12-23"
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "date": "2026-12-19"
   },
   {
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "date": "2026-12-23"
+   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+   "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+   "date": "2026-12-10"
   },
   {
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "date": "2026-12-23"
+   "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+   "date": "2026-12-09"
   },
   {
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "date": "2026-12-23"
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "date": "2026-12-08"
   },
   {
-   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-   "date": "2026-12-22"
+   "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
+   "link": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
+   "date": "2026-11-24"
   },
   {
-   "title": "Game Over: Continue?",
-   "link": "https://www.securityweek.com/game-over-continue/",
-   "date": "2026-12-22"
+   "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
+   "link": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+   "date": "2026-11-24"
   },
   {
-   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-   "date": "2026-12-22"
+   "title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
+   "link": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
+   "date": "2026-11-16"
   },
   {
-   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-   "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-   "date": "2026-12-22"
+   "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
+   "link": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
+   "date": "2026-11-14"
   },
   {
-   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-   "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-   "date": "2026-12-22"
+   "title": "ICS Patch Tuesday: Siemens Flags High-Severity Flaws, Node2Shell Exposure",
+   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-flags-high-severity-flaws-node2shell-exposure/",
+   "date": "2026-11-11"
   }
  ]
 }
