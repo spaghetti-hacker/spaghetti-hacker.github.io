@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-22T20:25:05Z",
+  "updated": "2026-12-23T07:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-23-001",
+      "published": "2026-12-23",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Trellix",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-001",
       "published": "2026-12-22",
@@ -23,24 +45,18 @@
     {
       "id": "2026-12-22-002",
       "published": "2026-12-22",
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
       "tags": [
-        "Mobile & Wireless",
-        "Vulnerabilities",
-        "Apple",
-        "iOS",
-        "Zero-Day"
+        "breach"
       ],
-      "cves": [
-        "CVE-2026-145459"
-      ],
+      "cves": [],
       "sources": [
         {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
         }
       ]
     },
@@ -170,6 +186,24 @@
     {
       "id": "2026-12-22-009",
       "published": "2026-12-22",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "tags": [
+        "Cloud"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-010",
+      "published": "2026-12-22",
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "category": "general",
       "severity": "MEDIUM",
@@ -187,7 +221,7 @@
       ]
     },
     {
-      "id": "2026-12-22-010",
+      "id": "2026-12-22-011",
       "published": "2026-12-22",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "category": "malware",
@@ -205,7 +239,7 @@
       ]
     },
     {
-      "id": "2026-12-22-011",
+      "id": "2026-12-22-012",
       "published": "2026-12-22",
       "title": "Game Over: Continue?",
       "category": "vuln",
@@ -226,7 +260,7 @@
       ]
     },
     {
-      "id": "2026-12-22-012",
+      "id": "2026-12-22-013",
       "published": "2026-12-22",
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "category": "vuln",
@@ -247,7 +281,7 @@
       ]
     },
     {
-      "id": "2026-12-22-013",
+      "id": "2026-12-22-014",
       "published": "2026-12-22",
       "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
       "category": "general",
@@ -267,7 +301,7 @@
       ]
     },
     {
-      "id": "2026-12-22-014",
+      "id": "2026-12-22-015",
       "published": "2026-12-22",
       "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
       "category": "general",
@@ -289,7 +323,7 @@
       ]
     },
     {
-      "id": "2026-12-22-015",
+      "id": "2026-12-22-016",
       "published": "2026-12-22",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "category": "general",
@@ -307,7 +341,7 @@
       ]
     },
     {
-      "id": "2026-12-22-016",
+      "id": "2026-12-22-017",
       "published": "2026-12-22",
       "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
       "category": "general",
@@ -365,42 +399,6 @@
     {
       "id": "2026-12-21-003",
       "published": "2026-12-21",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-004",
-      "published": "2026-12-21",
-      "title": "European railway operator Eurostar discloses data breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-005",
-      "published": "2026-12-21",
       "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "category": "general",
       "severity": "MEDIUM",
@@ -417,7 +415,7 @@
       ]
     },
     {
-      "id": "2026-12-21-006",
+      "id": "2026-12-21-004",
       "published": "2026-12-21",
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
       "category": "general",
@@ -435,7 +433,7 @@
       ]
     },
     {
-      "id": "2026-12-21-007",
+      "id": "2026-12-21-005",
       "published": "2026-12-21",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
       "category": "general",
@@ -453,7 +451,7 @@
       ]
     },
     {
-      "id": "2026-12-21-008",
+      "id": "2026-12-21-006",
       "published": "2026-12-21",
       "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
       "category": "malware",
