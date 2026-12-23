@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-22T08:10:37Z",
+  "updated": "2026-12-23T08:10:38Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "a9c81dd8eb",
+      "published": "2026-12-22",
+      "title": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
+      "topic": "malware",
+      "source": "Elastic Labs",
+      "summary": "Follow an AI agent request through NVIDIA OpenShell policy and see which audit fields Elastic Security uses to detect signs of AI agent abuse, including blocked API writes and suspicious egress. In our OpenShell lab, a sandbox opened connections to the GitHub application programming interface (API), made an allowed GET request, and later tried a POST to create an issue. OpenShell blocked the write.",
+      "tags": [
+        "seccomp",
+        "etw"
+      ],
+      "cves": [],
+      "read_min": 15,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse"
+        }
+      ]
+    },
+    {
+      "id": "70e37c127e",
+      "published": "2026-12-22",
+      "title": "Escaping the Lean web editor's sandbox",
+      "topic": "malware",
+      "source": "Trail of Bits",
+      "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue.",
+      "tags": [
+        "kernel",
+        "binary ninja",
+        "decompilation",
+        "decompiled",
+        "sandbox escape"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Trail of Bits",
+          "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox"
+        }
+      ]
+    },
     {
       "id": "0cb0c43a2f",
       "published": "2026-12-21",

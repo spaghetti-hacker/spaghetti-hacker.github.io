@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-22T20:25:05Z",
+  "updated": "2026-12-23T07:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-23-001",
+      "published": "2026-12-23",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Trellix",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-001",
       "published": "2026-12-22",
@@ -60,6 +82,42 @@
     {
       "id": "2026-12-22-004",
       "published": "2026-12-22",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "tags": [
+        "Cloud"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-005",
+      "published": "2026-12-22",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-006",
+      "published": "2026-12-22",
       "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "category": "breach",
       "severity": "HIGH",
@@ -76,7 +134,7 @@
       ]
     },
     {
-      "id": "2026-12-22-005",
+      "id": "2026-12-22-007",
       "published": "2026-12-22",
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "category": "breach",
@@ -94,7 +152,7 @@
       ]
     },
     {
-      "id": "2026-12-22-006",
+      "id": "2026-12-22-008",
       "published": "2026-12-22",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "category": "malware",
@@ -112,7 +170,7 @@
       ]
     },
     {
-      "id": "2026-12-22-007",
+      "id": "2026-12-22-009",
       "published": "2026-12-22",
       "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
       "category": "breach",
@@ -132,7 +190,7 @@
       ]
     },
     {
-      "id": "2026-12-22-008",
+      "id": "2026-12-22-010",
       "published": "2026-12-22",
       "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
       "category": "vuln",
@@ -156,7 +214,7 @@
       ]
     },
     {
-      "id": "2026-12-22-009",
+      "id": "2026-12-22-011",
       "published": "2026-12-22",
       "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
       "category": "general",
@@ -176,7 +234,7 @@
       ]
     },
     {
-      "id": "2026-12-22-010",
+      "id": "2026-12-22-012",
       "published": "2026-12-22",
       "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
       "category": "general",
@@ -198,7 +256,7 @@
       ]
     },
     {
-      "id": "2026-12-22-011",
+      "id": "2026-12-22-013",
       "published": "2026-12-22",
       "title": "Game Over: Continue?",
       "category": "vuln",
@@ -219,7 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-22-012",
+      "id": "2026-12-22-014",
       "published": "2026-12-22",
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "category": "breach",
@@ -239,7 +297,7 @@
       ]
     },
     {
-      "id": "2026-12-22-013",
+      "id": "2026-12-22-015",
       "published": "2026-12-22",
       "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
       "category": "general",
@@ -264,7 +322,7 @@
       ]
     },
     {
-      "id": "2026-12-22-014",
+      "id": "2026-12-22-016",
       "published": "2026-12-22",
       "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
       "category": "general",
@@ -284,7 +342,7 @@
       ]
     },
     {
-      "id": "2026-12-22-015",
+      "id": "2026-12-22-017",
       "published": "2026-12-22",
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "category": "vuln",
@@ -305,7 +363,7 @@
       ]
     },
     {
-      "id": "2026-12-22-016",
+      "id": "2026-12-22-018",
       "published": "2026-12-22",
       "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
       "category": "breach",
@@ -1922,398 +1980,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-001",
-      "published": "2026-12-15",
-      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-002",
-      "published": "2026-12-15",
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-003",
-      "published": "2026-12-15",
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-004",
-      "published": "2026-12-15",
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-005",
-      "published": "2026-12-15",
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-006",
-      "published": "2026-12-15",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "category": "malware",
-      "severity": "HIGH",
-      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-007",
-      "published": "2026-12-15",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-008",
-      "published": "2026-12-15",
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-009",
-      "published": "2026-12-15",
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-010",
-      "published": "2026-12-15",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-011",
-      "published": "2026-12-15",
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-012",
-      "published": "2026-12-15",
-      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
-      "tags": [
-        "Cybercrime",
-        "Tracking & Law Enforcement",
-        "Akira",
-        "disrupted",
-        "law enforcement",
-        "Ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-013",
-      "published": "2026-12-15",
-      "title": "Aurascape Raises $55 Million in Series B Funding",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
-      "tags": [
-        "Cybersecurity Funding",
-        "Aurascape",
-        "funding"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-014",
-      "published": "2026-12-15",
-      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
-      "tags": [
-        "Incident Response",
-        "Australia"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-015",
-      "published": "2026-12-15",
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Cybersecurity Funding",
-        "funding"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-016",
-      "published": "2026-12-15",
-      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "EU",
-        "Iran",
-        "refrigeration",
-        "sanctions"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-017",
-      "published": "2026-12-15",
-      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
-      "tags": [
-        "Hacker Conversations",
-        "hacker",
-        "Israel"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-018",
-      "published": "2026-12-15",
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "category": "supply-chain",
-      "severity": "HIGH",
-      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-      "tags": [
-        "Malware & Threats",
-        "Supply Chain Security",
-        "Deutz",
-        "malware",
-        "supply chain attack"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-019",
-      "published": "2026-12-15",
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
-      "tags": [
-        "Malware & Threats",
-        "Android",
-        "exploits",
-        "intellexa",
-        "iOS",
-        "Kryptos Logic"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-020",
-      "published": "2026-12-15",
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
-      "tags": [
-        "Mobile & Wireless",
-        "Vulnerabilities",
-        "Apple",
-        "exploited",
-        "iOS",
-        "macOS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
         }
       ]
     }
