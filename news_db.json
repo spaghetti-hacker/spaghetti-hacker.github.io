@@ -1,9 +1,67 @@
 {
-  "updated": "2026-12-23T08:25:04Z",
+  "updated": "2026-12-23T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-23-001",
+      "published": "2026-12-23",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "category": "policy",
+      "severity": "LOW",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "tags": [
+        "CryptoCurrency"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-002",
+      "published": "2026-12-23",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-003",
+      "published": "2026-12-23",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "ServiceNow",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-004",
       "published": "2026-12-23",
       "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
       "category": "vuln",
@@ -21,6 +79,51 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-005",
+      "published": "2026-12-23",
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Japan",
+        "Sompo"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-006",
+      "published": "2026-12-23",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Voya Financial"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
         }
       ]
     },
@@ -118,6 +221,24 @@
     {
       "id": "2026-12-22-006",
       "published": "2026-12-22",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-007",
+      "published": "2026-12-22",
       "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "category": "breach",
       "severity": "HIGH",
@@ -134,7 +255,7 @@
       ]
     },
     {
-      "id": "2026-12-22-007",
+      "id": "2026-12-22-008",
       "published": "2026-12-22",
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "category": "breach",
@@ -152,7 +273,7 @@
       ]
     },
     {
-      "id": "2026-12-22-008",
+      "id": "2026-12-22-009",
       "published": "2026-12-22",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "category": "malware",
@@ -170,7 +291,7 @@
       ]
     },
     {
-      "id": "2026-12-22-009",
+      "id": "2026-12-22-010",
       "published": "2026-12-22",
       "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
       "category": "breach",
@@ -190,7 +311,7 @@
       ]
     },
     {
-      "id": "2026-12-22-010",
+      "id": "2026-12-22-011",
       "published": "2026-12-22",
       "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
       "category": "vuln",
@@ -214,7 +335,7 @@
       ]
     },
     {
-      "id": "2026-12-22-011",
+      "id": "2026-12-22-012",
       "published": "2026-12-22",
       "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
       "category": "general",
@@ -234,7 +355,7 @@
       ]
     },
     {
-      "id": "2026-12-22-012",
+      "id": "2026-12-22-013",
       "published": "2026-12-22",
       "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
       "category": "general",
@@ -256,7 +377,7 @@
       ]
     },
     {
-      "id": "2026-12-22-013",
+      "id": "2026-12-22-014",
       "published": "2026-12-22",
       "title": "Game Over: Continue?",
       "category": "vuln",
@@ -277,7 +398,7 @@
       ]
     },
     {
-      "id": "2026-12-22-014",
+      "id": "2026-12-22-015",
       "published": "2026-12-22",
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "category": "breach",
@@ -297,7 +418,7 @@
       ]
     },
     {
-      "id": "2026-12-22-015",
+      "id": "2026-12-22-016",
       "published": "2026-12-22",
       "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
       "category": "general",
@@ -322,7 +443,7 @@
       ]
     },
     {
-      "id": "2026-12-22-016",
+      "id": "2026-12-22-017",
       "published": "2026-12-22",
       "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
       "category": "general",
@@ -342,7 +463,7 @@
       ]
     },
     {
-      "id": "2026-12-22-017",
+      "id": "2026-12-22-018",
       "published": "2026-12-22",
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "category": "vuln",
@@ -363,7 +484,7 @@
       ]
     },
     {
-      "id": "2026-12-22-018",
+      "id": "2026-12-22-019",
       "published": "2026-12-22",
       "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
       "category": "breach",
