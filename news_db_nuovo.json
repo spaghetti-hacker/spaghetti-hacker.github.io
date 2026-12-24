@@ -1,9 +1,66 @@
 {
-  "updated": "2026-12-24T08:25:04Z",
+  "updated": "2026-12-24T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-24-001",
+      "published": "2026-12-24",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Scylla",
+        "ScyllaDB"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-002",
+      "published": "2026-12-24",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-003",
+      "published": "2026-12-24",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-004",
       "published": "2026-12-24",
       "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
       "category": "vuln",
@@ -320,24 +377,6 @@
     {
       "id": "2026-12-22-003",
       "published": "2026-12-22",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-004",
-      "published": "2026-12-22",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "category": "general",
       "severity": "MEDIUM",
@@ -354,7 +393,7 @@
       ]
     },
     {
-      "id": "2026-12-22-005",
+      "id": "2026-12-22-004",
       "published": "2026-12-22",
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "category": "general",
@@ -373,7 +412,7 @@
       ]
     },
     {
-      "id": "2026-12-22-006",
+      "id": "2026-12-22-005",
       "published": "2026-12-22",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "category": "malware",
@@ -391,7 +430,7 @@
       ]
     },
     {
-      "id": "2026-12-22-007",
+      "id": "2026-12-22-006",
       "published": "2026-12-22",
       "title": "Game Over: Continue?",
       "category": "vuln",
@@ -408,65 +447,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/game-over-continue/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-008",
-      "published": "2026-12-22",
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "GPT-6.2 Cyber",
-        "OpenAI"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-009",
-      "published": "2026-12-22",
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "Australia",
-        "cyberattack"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-010",
-      "published": "2026-12-22",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
         }
       ]
     }

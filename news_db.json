@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-24T08:25:04Z",
+  "updated": "2026-12-24T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-24-001",
+      "published": "2026-12-24",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-002",
+      "published": "2026-12-24",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-003",
       "published": "2026-12-24",
       "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
       "category": "vuln",
@@ -22,6 +58,27 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-004",
+      "published": "2026-12-24",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Scylla",
+        "ScyllaDB"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
         }
       ]
     },
