@@ -1,9 +1,68 @@
 {
-  "updated": "2026-12-24T12:25:04Z",
+  "updated": "2026-12-24T14:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-24-001",
+      "published": "2026-12-24",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-002",
+      "published": "2026-12-24",
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Quantum CatDV",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-003",
+      "published": "2026-12-24",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-004",
       "published": "2026-12-24",
       "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
       "category": "breach",
@@ -24,7 +83,7 @@
       ]
     },
     {
-      "id": "2026-12-24-002",
+      "id": "2026-12-24-005",
       "published": "2026-12-24",
       "title": "MongoDB warns of critical flaw enabling admin password resets",
       "category": "vuln",
@@ -42,7 +101,30 @@
       ]
     },
     {
-      "id": "2026-12-24-003",
+      "id": "2026-12-24-006",
+      "published": "2026-12-24",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "CMS",
+        "exploited",
+        "Movable Type",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-007",
       "published": "2026-12-24",
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
       "category": "vuln",
@@ -60,7 +142,7 @@
       ]
     },
     {
-      "id": "2026-12-24-004",
+      "id": "2026-12-24-008",
       "published": "2026-12-24",
       "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
       "category": "vuln",
@@ -357,26 +439,6 @@
     {
       "id": "2026-12-22-002",
       "published": "2026-12-22",
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Yazio"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-003",
-      "published": "2026-12-22",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "category": "general",
       "severity": "MEDIUM",
@@ -389,64 +451,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-004",
-      "published": "2026-12-22",
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-      "tags": [
-        "Legal",
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-005",
-      "published": "2026-12-22",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-006",
-      "published": "2026-12-22",
-      "title": "Game Over: Continue?",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-      "tags": [
-        "Incident Response",
-        "Vulnerabilities",
-        "Patch",
-        "vulnerabiliites"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/game-over-continue/"
         }
       ]
     }
