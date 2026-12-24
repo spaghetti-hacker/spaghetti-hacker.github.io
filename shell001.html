@@ -10,9 +10,9 @@ section .CONTESTO
 
 ;costruire la stringa "/flag\0" sullo stack sembra la via naturale
 
-push 0x67616c66   ; 5 byte — "flag"
-push 0x2f         ; 2 byte — "/"
-push 0            ; 2 byte — null terminator
+push 0x67616c66   ;5 byte — "flag"
+push 0x2f         ;2 byte — "/"
+push 0            ;2 byte — null terminator
 ;... tot 9 byte solo per la stringa
 
 ;restano 9 byte per syscall, registri e ret. Si può fare, ma è stretto e fragile: basta un byte di troppo e il SegFault ti aspetta e magari ti sminchia anche l'ambiente Docker.
