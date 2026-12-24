@@ -1,7 +1,119 @@
 {
-  "updated": "2026-12-23T08:10:38Z",
+  "updated": "2026-12-24T08:10:38Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "0fca584551",
+      "published": "2026-12-24",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "topic": "vuln",
+      "source": "Securelist",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into. In vulnerability management, you want the most complete software inventory you can get for the system. Different types of software, however, may call for different approaches to detection logic. In this article, we’ll focus on operating systems.",
+      "tags": [
+        "vulnerabilities",
+        "vulnerability",
+        "cve 2025 21204"
+      ],
+      "cves": [
+        "CVE-2025-21204"
+      ],
+      "read_min": 15,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/operation-system-vulnerability-management/122477"
+        }
+      ]
+    },
+    {
+      "id": "b1fad91065",
+      "published": "2026-12-23",
+      "title": "Please just email me security reports",
+      "topic": "vuln",
+      "source": "lobste.rs",
+      "summary": "Quick reminder. My profile and our repo's SECURITY.txt have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a sharp increase in reports this year. I take security reports seriously, I try to give credit how people prefer (not at all, in the commit message, with a hatted comment on their blog post submitted to the site, in a reference letter).",
+      "tags": [
+        "vulnerability",
+        "authentication bypass",
+        "race condition"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "lobste.rs",
+          "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
+        }
+      ]
+    },
+    {
+      "id": "0a477836f0",
+      "published": "2026-12-23",
+      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "topic": "mobile",
+      "source": "Trail of Bits",
+      "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep , a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-post-quantum cryptography and builds a CycloneDX inventory for your codebase.",
+      "tags": [
+        "primitives",
+        "android",
+        "macos"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Trail of Bits",
+          "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing"
+        }
+      ]
+    },
+    {
+      "id": "da7695acea",
+      "published": "2026-12-23",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "topic": "malware",
+      "source": "Securelist",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses. Introduction On 23 July 2026, the Verus-Ethereum bridge lost millions of dollars in a cross-chain attack. Public sources state the losses amounted to approximately $7.32 million to $7.54 million.",
+      "tags": [
+        "threat actor"
+      ],
+      "cves": [],
+      "read_min": 12,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509"
+        }
+      ]
+    },
+    {
+      "id": "3153649e04",
+      "published": "2026-12-23",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "topic": "kernel",
+      "source": "arstechnica.com",
+      "summary": "Comments",
+      "tags": [
+        "kernel"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "arstechnica.com",
+          "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives"
+        }
+      ]
+    },
     {
       "id": "a9c81dd8eb",
       "published": "2026-12-22",
