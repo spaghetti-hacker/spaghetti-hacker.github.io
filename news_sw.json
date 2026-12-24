@@ -1,7 +1,12 @@
 {
  "source": "GENERAL",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "date": "2026-12-24"
+  },
   {
    "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
    "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
@@ -45,11 +50,6 @@
   {
    "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
    "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-   "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
    "date": "2026-12-22"
   }
  ]

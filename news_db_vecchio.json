@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-23T18:25:05Z",
+  "updated": "2026-12-23T20:25:09Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-23-001",
+      "published": "2026-12-23",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "tags": [
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-002",
       "published": "2026-12-23",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "category": "general",
@@ -21,7 +39,7 @@
       ]
     },
     {
-      "id": "2026-12-23-002",
+      "id": "2026-12-23-003",
       "published": "2026-12-23",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "category": "breach",
@@ -39,7 +57,7 @@
       ]
     },
     {
-      "id": "2026-12-23-003",
+      "id": "2026-12-23-004",
       "published": "2026-12-23",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "category": "vuln",
@@ -57,7 +75,7 @@
       ]
     },
     {
-      "id": "2026-12-23-004",
+      "id": "2026-12-23-005",
       "published": "2026-12-23",
       "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
       "category": "policy",
@@ -75,7 +93,7 @@
       ]
     },
     {
-      "id": "2026-12-23-005",
+      "id": "2026-12-23-006",
       "published": "2026-12-23",
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
       "category": "vuln",
@@ -93,7 +111,25 @@
       ]
     },
     {
-      "id": "2026-12-23-006",
+      "id": "2026-12-23-007",
+      "published": "2026-12-23",
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-008",
       "published": "2026-12-23",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "category": "general",
@@ -114,7 +150,7 @@
       ]
     },
     {
-      "id": "2026-12-23-007",
+      "id": "2026-12-23-009",
       "published": "2026-12-23",
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
       "category": "vuln",
@@ -136,7 +172,7 @@
       ]
     },
     {
-      "id": "2026-12-23-008",
+      "id": "2026-12-23-010",
       "published": "2026-12-23",
       "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
       "category": "vuln",
@@ -158,7 +194,7 @@
       ]
     },
     {
-      "id": "2026-12-23-009",
+      "id": "2026-12-23-011",
       "published": "2026-12-23",
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "category": "breach",
@@ -179,7 +215,7 @@
       ]
     },
     {
-      "id": "2026-12-23-010",
+      "id": "2026-12-23-012",
       "published": "2026-12-23",
       "title": "Voya Financial Discloses Data Breach Impacting Thousands",
       "category": "breach",

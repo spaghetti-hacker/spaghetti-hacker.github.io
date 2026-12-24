@@ -1,7 +1,30 @@
 {
-  "updated": "2026-12-23T20:25:09Z",
+  "updated": "2026-12-24T07:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-24-001",
+      "published": "2026-12-24",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Vulnerabilities",
+        "Anthorpic",
+        "open source",
+        "OSS",
+        "OSS Scanner"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-001",
       "published": "2026-12-23",
@@ -23,6 +46,24 @@
     {
       "id": "2026-12-23-002",
       "published": "2026-12-23",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-003",
+      "published": "2026-12-23",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "category": "general",
       "severity": "MEDIUM",
@@ -39,7 +80,7 @@
       ]
     },
     {
-      "id": "2026-12-23-003",
+      "id": "2026-12-23-004",
       "published": "2026-12-23",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "category": "breach",
@@ -57,7 +98,7 @@
       ]
     },
     {
-      "id": "2026-12-23-004",
+      "id": "2026-12-23-005",
       "published": "2026-12-23",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "category": "vuln",
@@ -75,7 +116,7 @@
       ]
     },
     {
-      "id": "2026-12-23-005",
+      "id": "2026-12-23-006",
       "published": "2026-12-23",
       "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
       "category": "policy",
@@ -93,7 +134,7 @@
       ]
     },
     {
-      "id": "2026-12-23-006",
+      "id": "2026-12-23-007",
       "published": "2026-12-23",
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
       "category": "vuln",
@@ -111,7 +152,7 @@
       ]
     },
     {
-      "id": "2026-12-23-007",
+      "id": "2026-12-23-008",
       "published": "2026-12-23",
       "title": "W3C resets all account passwords after hackers breach its systems",
       "category": "breach",
@@ -129,7 +170,7 @@
       ]
     },
     {
-      "id": "2026-12-23-008",
+      "id": "2026-12-23-009",
       "published": "2026-12-23",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "category": "general",
@@ -150,7 +191,7 @@
       ]
     },
     {
-      "id": "2026-12-23-009",
+      "id": "2026-12-23-010",
       "published": "2026-12-23",
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
       "category": "vuln",
@@ -172,7 +213,7 @@
       ]
     },
     {
-      "id": "2026-12-23-010",
+      "id": "2026-12-23-011",
       "published": "2026-12-23",
       "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
       "category": "vuln",
@@ -194,7 +235,7 @@
       ]
     },
     {
-      "id": "2026-12-23-011",
+      "id": "2026-12-23-012",
       "published": "2026-12-23",
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "category": "breach",
@@ -215,7 +256,7 @@
       ]
     },
     {
-      "id": "2026-12-23-012",
+      "id": "2026-12-23-013",
       "published": "2026-12-23",
       "title": "Voya Financial Discloses Data Breach Impacting Thousands",
       "category": "breach",
@@ -1768,450 +1809,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-001",
-      "published": "2026-12-16",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-002",
-      "published": "2026-12-16",
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-003",
-      "published": "2026-12-16",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-004",
-      "published": "2026-12-16",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-005",
-      "published": "2026-12-16",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-006",
-      "published": "2026-12-16",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-007",
-      "published": "2026-12-16",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-008",
-      "published": "2026-12-16",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-009",
-      "published": "2026-12-16",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-010",
-      "published": "2026-12-16",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-011",
-      "published": "2026-12-16",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-012",
-      "published": "2026-12-16",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "tags": [
-        "Business"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-013",
-      "published": "2026-12-16",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-014",
-      "published": "2026-12-16",
-      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-      "category": "business",
-      "severity": "LOW",
-      "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
-      "tags": [
-        "Cybersecurity Funding",
-        "Data Protection",
-        "Cyera",
-        "Data Security",
-        "funding",
-        "valuation"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-015",
-      "published": "2026-12-16",
-      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "OnlyOffice",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-016",
-      "published": "2026-12-16",
-      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "tags": [
-        "Vulnerabilities",
-        "AI",
-        "exploited",
-        "VMware",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-017",
-      "published": "2026-12-16",
-      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Allstate",
-        "Athene",
-        "data breach",
-        "insurance",
-        "MetLife"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-018",
-      "published": "2026-12-16",
-      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "US"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-019",
-      "published": "2026-12-16",
-      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "SAP",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-120017"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-020",
-      "published": "2026-12-16",
-      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Oracle",
-        "Oracle CSPU",
-        "patches",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-021",
-      "published": "2026-12-16",
-      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Fortinet",
-        "FortiWeb",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-142383"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-022",
-      "published": "2026-12-16",
-      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "exploited",
-        "NemesIIS",
-        "Trend Micro",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
         }
       ]
     }

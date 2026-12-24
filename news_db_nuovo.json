@@ -1,7 +1,30 @@
 {
-  "updated": "2026-12-23T20:25:09Z",
+  "updated": "2026-12-24T07:25:04Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-24-001",
+      "published": "2026-12-24",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Vulnerabilities",
+        "Anthorpic",
+        "open source",
+        "OSS",
+        "OSS Scanner"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-001",
       "published": "2026-12-23",
@@ -91,6 +114,24 @@
     {
       "id": "2026-12-23-005",
       "published": "2026-12-23",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-006",
+      "published": "2026-12-23",
       "title": "W3C resets all account passwords after hackers breach its systems",
       "category": "breach",
       "severity": "HIGH",
@@ -107,7 +148,7 @@
       ]
     },
     {
-      "id": "2026-12-23-006",
+      "id": "2026-12-23-007",
       "published": "2026-12-23",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "category": "breach",
@@ -125,7 +166,7 @@
       ]
     },
     {
-      "id": "2026-12-23-007",
+      "id": "2026-12-23-008",
       "published": "2026-12-23",
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "category": "breach",
@@ -146,7 +187,7 @@
       ]
     },
     {
-      "id": "2026-12-23-008",
+      "id": "2026-12-23-009",
       "published": "2026-12-23",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
       "category": "general",
@@ -164,7 +205,7 @@
       ]
     },
     {
-      "id": "2026-12-23-009",
+      "id": "2026-12-23-010",
       "published": "2026-12-23",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "category": "general",
@@ -182,7 +223,7 @@
       ]
     },
     {
-      "id": "2026-12-23-010",
+      "id": "2026-12-23-011",
       "published": "2026-12-23",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "category": "vuln",
@@ -200,7 +241,7 @@
       ]
     },
     {
-      "id": "2026-12-23-011",
+      "id": "2026-12-23-012",
       "published": "2026-12-23",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "category": "general",
@@ -221,7 +262,7 @@
       ]
     },
     {
-      "id": "2026-12-23-012",
+      "id": "2026-12-23-013",
       "published": "2026-12-23",
       "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
       "category": "policy",
@@ -297,26 +338,6 @@
     {
       "id": "2026-12-22-004",
       "published": "2026-12-22",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Nestle"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-005",
-      "published": "2026-12-22",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "category": "general",
       "severity": "MEDIUM",
@@ -333,7 +354,7 @@
       ]
     },
     {
-      "id": "2026-12-22-006",
+      "id": "2026-12-22-005",
       "published": "2026-12-22",
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "category": "general",
@@ -352,7 +373,7 @@
       ]
     },
     {
-      "id": "2026-12-22-007",
+      "id": "2026-12-22-006",
       "published": "2026-12-22",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "category": "malware",
@@ -370,7 +391,7 @@
       ]
     },
     {
-      "id": "2026-12-22-008",
+      "id": "2026-12-22-007",
       "published": "2026-12-22",
       "title": "Game Over: Continue?",
       "category": "vuln",
@@ -391,7 +412,7 @@
       ]
     },
     {
-      "id": "2026-12-22-009",
+      "id": "2026-12-22-008",
       "published": "2026-12-22",
       "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
       "category": "vuln",
@@ -412,7 +433,7 @@
       ]
     },
     {
-      "id": "2026-12-22-010",
+      "id": "2026-12-22-009",
       "published": "2026-12-22",
       "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
       "category": "general",
@@ -432,7 +453,7 @@
       ]
     },
     {
-      "id": "2026-12-22-011",
+      "id": "2026-12-22-010",
       "published": "2026-12-22",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "category": "general",
@@ -446,24 +467,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-012",
-      "published": "2026-12-22",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
         }
       ]
     }
