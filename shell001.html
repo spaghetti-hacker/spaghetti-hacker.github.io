@@ -41,8 +41,7 @@ c3            ret
 
 ;13 byte
 
-;mov sil, 4 setta solo il byte basso di rsi — i bit alti restano quello che c'era prima (qui zero, perché l'execve di un ELF statico
-azzera i registri general-purpose tranne rsp). fuori da questo contesto controllato l'assunzione può saltare: è il tipo di bug che fa fallire lo shellcode golfing "in the wild".
+;mov sil, 4 setta solo il byte basso di rsi — i bit alti restano quello che c'era prima (qui zero, perché l'execve di un ELF statico azzera i registri general-purpose tranne rsp). fuori da questo contesto controllato l'assunzione può saltare: è il tipo di bug che fa fallire lo shellcode golfing "in the wild".
 
 _Test:
 
