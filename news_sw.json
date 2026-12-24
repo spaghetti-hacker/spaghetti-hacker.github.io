@@ -1,15 +1,35 @@
 {
- "source": "VULNERABILITIES",
+ "source": "GENERAL",
  "updated": "2026-12-24",
  "items": [
+  {
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "date": "2026-12-24"
+  },
   {
    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
    "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
    "date": "2026-12-24"
   },
   {
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "date": "2026-12-23"
+  },
+  {
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
    "date": "2026-12-23"
   },
   {
@@ -18,39 +38,19 @@
    "date": "2026-12-23"
   },
   {
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "date": "2026-12-22"
+  },
+  {
    "title": "Game Over: Continue?",
    "link": "https://www.securityweek.com/game-over-continue/",
    "date": "2026-12-22"
   },
   {
-   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
    "date": "2026-12-22"
-  },
-  {
-   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-   "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "date": "2026-12-18"
   }
  ]
 }
