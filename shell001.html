@@ -31,10 +31,10 @@ chmod() segue i symlink di default: fare chmod("a", 4) equivale a fare chmod("/f
 
 section .SHELLCODE 
 
-6a 61         push 0x61        ; 'a'
-48 89 e7      mov rdi, rsp     ; rdi = &"a"
-40 b6 04      mov sil, 4       ; mode = S_IROTH
-b0 5a         mov al, 0x5a     ; sys_chmod
+6a 61         push 0x61        ;'a'
+48 89 e7      mov rdi, rsp     ;rdi = &"a"
+40 b6 04      mov sil, 4       ;mode = S_IROTH
+b0 5a         mov al, 0x5a     ;sys_chmod
 0f 05         syscall
 c3            ret
 
