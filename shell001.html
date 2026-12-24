@@ -2,7 +2,7 @@
 
 section .CONTESTO
 
-;pwn.college è una piattaforma di addestramento cybersecurity sviluppata da Arizona State University, pensata per portare lo studente dal "non so da dove iniziare" fino al pwn di kernel e browser. La serie "byte-budget" è una delle più insidiose: ti dà uno shellcode da iniettare in un binario, ma ti impone un tetto di byte rigidissimo. Non basta che lo shellcode funzioni: deve essere compatto. È il regno dello shellcode golfing, dove ogni byte conta e ogni istruzione va giustificata.
+;pwn.college è una piattaforma di addestramento cybersecurity sviluppata da Arizona State University, pensata per portare lo studente dal "non so da dove iniziare" fino al pwn di kernel e browser. La CTF "byte-budget" in Program Security ti permette di inettare uno shellcode in un binario SETUID, ma ti impone un tetto di byte rigidissimo. Non basta che lo shellcode funzioni: deve essere di massimo 18 byte. Benvenuto nel regno dello shellcode golfing.
 
 ;il challenge di oggi: chmod("/flag", 4) in massimo 18 byte.
 
@@ -13,7 +13,7 @@ push 0x2f         ; 2 byte — "/"
 push 0            ; 2 byte — null terminator
 ;... tot 9 byte solo per la stringa
 
-;restano 9 byte per syscall, registri e ret. Si può fare, ma è stretto e fragile: basta un byte di troppo e il segfault ti mangia l'ambiente Docker.
+;restano 9 byte per syscall, registri e ret. Si può fare, ma è stretto e fragile: basta un byte di troppo e il SegFault ti aspetta e magari ti sminchia anche l'ambiente Docker.
 
 _Errore_Comune:
 
@@ -25,8 +25,7 @@ _Il_Trucco:
 
 $ ln -s /flag a
 
-chmod() segue i symlink di default: fare chmod("a", 4) equivale a fare
-chmod("/flag", 4). E "a\0" sullo stack ci entra con un solo push.
+chmod() segue i symlink di default: fare chmod("a", 4) equivale a fare chmod("/flag", 4). E "a\0" sullo stack ci entra con un solo push.
 
 ;il numero di syscall chmod su x86-64 è 90 (0x5a)..
 
@@ -41,7 +40,7 @@ c3            ret
 
 ;13 byte
 
-;mov sil, 4 setta solo il byte basso di rsi — i bit alti restano quello che c'era prima (qui zero, perché l'execve di un ELF statico azzera i registri general-purpose tranne rsp). fuori da questo contesto controllato l'assunzione può saltare: è il tipo di bug che fa fallire lo shellcode golfing "in the wild".
+;mov sil, 4 setta solo il byte basso di rsi, i bit alti restano quello che c'era prima (qui zero, perché l'execve di un ELF statico azzera i registri general-purpose tranne rsp). Fuori da questo contesto controllato l'assunzione può saltare: è il tipo di bug che fa fallire lo shellcode golfing "in the wild".
 
 _Test:
 
@@ -53,7 +52,7 @@ section .CONCLUSIONE
 
 ;in questo challenge, la risposta era: sì, se smetti di costruire "/flag" e inizi a pensare a cosa chmod fa davvero. 
 
-;è lo stesso mindset del reverse engineering: non guardare il codice, guarda cosa il codice *fa*. E poi chiediti se puoi fargli fare la stessa cosa in un modo che l'autore non aveva previsto.
+;è lo stesso mindset del reverse engineering/exploit developer: non guardare il codice, guarda cosa il codice *fa*. E poi chiediti se puoi fargli fare la stessa cosa in un modo che l'autore non aveva previsto.
 
 13 byte su 18 disponibili. Margine: 5 byte.
 
