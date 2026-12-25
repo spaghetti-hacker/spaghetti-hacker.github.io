@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T12:25:05Z",
+  "updated": "2026-12-25T14:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -225,28 +225,6 @@
     {
       "id": "2026-12-23-003",
       "published": "2026-12-23",
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Trellix",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-004",
-      "published": "2026-12-23",
       "title": "Voya Financial Discloses Data Breach Impacting Thousands",
       "category": "breach",
       "severity": "HIGH",
@@ -269,7 +247,7 @@
       ]
     },
     {
-      "id": "2026-12-23-005",
+      "id": "2026-12-23-004",
       "published": "2026-12-23",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "category": "breach",
@@ -287,7 +265,7 @@
       ]
     },
     {
-      "id": "2026-12-23-006",
+      "id": "2026-12-23-005",
       "published": "2026-12-23",
       "title": "W3C resets all account passwords after hackers breach its systems",
       "category": "breach",
@@ -305,7 +283,7 @@
       ]
     },
     {
-      "id": "2026-12-23-007",
+      "id": "2026-12-23-006",
       "published": "2026-12-23",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "category": "breach",
@@ -323,7 +301,7 @@
       ]
     },
     {
-      "id": "2026-12-23-008",
+      "id": "2026-12-23-007",
       "published": "2026-12-23",
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "category": "breach",
@@ -344,7 +322,7 @@
       ]
     },
     {
-      "id": "2026-12-23-009",
+      "id": "2026-12-23-008",
       "published": "2026-12-23",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
       "category": "general",
@@ -362,7 +340,7 @@
       ]
     },
     {
-      "id": "2026-12-23-010",
+      "id": "2026-12-23-009",
       "published": "2026-12-23",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "category": "general",
@@ -380,7 +358,7 @@
       ]
     },
     {
-      "id": "2026-12-23-011",
+      "id": "2026-12-23-010",
       "published": "2026-12-23",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "category": "vuln",
@@ -398,7 +376,7 @@
       ]
     },
     {
-      "id": "2026-12-23-012",
+      "id": "2026-12-23-011",
       "published": "2026-12-23",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "category": "general",
@@ -419,7 +397,7 @@
       ]
     },
     {
-      "id": "2026-12-23-013",
+      "id": "2026-12-23-012",
       "published": "2026-12-23",
       "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
       "category": "policy",
