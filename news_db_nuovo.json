@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:25:04Z",
+  "updated": "2026-12-25T08:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -46,6 +46,24 @@
     {
       "id": "2026-12-24-003",
       "published": "2026-12-24",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "tags": [
+        "Healthcare"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-004",
+      "published": "2026-12-24",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
       "category": "breach",
       "severity": "HIGH",
@@ -62,7 +80,7 @@
       ]
     },
     {
-      "id": "2026-12-24-004",
+      "id": "2026-12-24-005",
       "published": "2026-12-24",
       "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
       "category": "breach",
@@ -83,7 +101,7 @@
       ]
     },
     {
-      "id": "2026-12-24-005",
+      "id": "2026-12-24-006",
       "published": "2026-12-24",
       "title": "MongoDB warns of critical flaw enabling admin password resets",
       "category": "vuln",
@@ -101,7 +119,7 @@
       ]
     },
     {
-      "id": "2026-12-24-006",
+      "id": "2026-12-24-007",
       "published": "2026-12-24",
       "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
       "category": "vuln",
@@ -124,7 +142,7 @@
       ]
     },
     {
-      "id": "2026-12-24-007",
+      "id": "2026-12-24-008",
       "published": "2026-12-24",
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
       "category": "vuln",
@@ -142,7 +160,7 @@
       ]
     },
     {
-      "id": "2026-12-24-008",
+      "id": "2026-12-24-009",
       "published": "2026-12-24",
       "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
       "category": "vuln",
@@ -433,24 +451,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-002",
-      "published": "2026-12-22",
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "tags": [
-        "Cloud"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
         }
       ]
     }
