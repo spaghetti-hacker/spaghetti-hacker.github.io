@@ -1,12 +1,7 @@
 {
- "source": "GENERAL",
+ "source": "VULNERABILITIES",
  "updated": "2026-12-25",
  "items": [
-  {
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-   "date": "2026-12-25"
-  },
   {
    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
    "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
@@ -18,29 +13,9 @@
    "date": "2026-12-24"
   },
   {
-   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "date": "2026-12-24"
-  },
-  {
    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
    "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
    "date": "2026-12-24"
-  },
-  {
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "date": "2026-12-23"
   },
   {
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
@@ -48,9 +23,34 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
    "date": "2026-12-23"
+  },
+  {
+   "title": "Game Over: Continue?",
+   "link": "https://www.securityweek.com/game-over-continue/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "date": "2026-12-19"
   }
  ]
 }
