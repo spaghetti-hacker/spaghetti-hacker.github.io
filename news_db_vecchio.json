@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:25:04Z",
+  "updated": "2026-12-25T08:25:05Z",
   "window_days": 7,
   "items": [
     {
@@ -77,6 +77,24 @@
     {
       "id": "2026-12-24-005",
       "published": "2026-12-24",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "tags": [
+        "Healthcare"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-006",
+      "published": "2026-12-24",
       "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -98,7 +116,7 @@
       ]
     },
     {
-      "id": "2026-12-24-006",
+      "id": "2026-12-24-007",
       "published": "2026-12-24",
       "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
       "category": "vuln",
@@ -121,7 +139,7 @@
       ]
     },
     {
-      "id": "2026-12-24-007",
+      "id": "2026-12-24-008",
       "published": "2026-12-24",
       "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
       "category": "breach",
@@ -142,7 +160,7 @@
       ]
     },
     {
-      "id": "2026-12-24-008",
+      "id": "2026-12-24-009",
       "published": "2026-12-24",
       "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
       "category": "vuln",
@@ -1577,377 +1595,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-001",
-      "published": "2026-12-17",
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-002",
-      "published": "2026-12-17",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-003",
-      "published": "2026-12-17",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-004",
-      "published": "2026-12-17",
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-005",
-      "published": "2026-12-17",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "tags": [
-        "Artificial Intelligence",
-        "Legal"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-006",
-      "published": "2026-12-17",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-007",
-      "published": "2026-12-17",
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-008",
-      "published": "2026-12-17",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "category": "ransomware",
-      "severity": "HIGH",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "tags": [
-        "ransomware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-009",
-      "published": "2026-12-17",
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-      "tags": [
-        "Mobile"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-010",
-      "published": "2026-12-17",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-011",
-      "published": "2026-12-17",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-012",
-      "published": "2026-12-17",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-013",
-      "published": "2026-12-17",
-      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Abbott",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-014",
-      "published": "2026-12-17",
-      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Cisco",
-        "exploited",
-        "firewall",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-131524"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-015",
-      "published": "2026-12-17",
-      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Cybersecurity Funding",
-        "AI",
-        "funding",
-        "Irregular"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-016",
-      "published": "2026-12-17",
-      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "IIS",
-        "IIS2Bleed",
-        "Microsoft",
-        "vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-145705"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-017",
-      "published": "2026-12-17",
-      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Patch",
-        "PHP",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-018",
-      "published": "2026-12-17",
-      "title": "Redis Development Systems Hacked, Customer Data Exposed",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Redis"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-019",
-      "published": "2026-12-17",
-      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "Vulnerabilities",
-        "data breach",
-        "DOJ",
-        "Justice Department"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
         }
       ]
     }
