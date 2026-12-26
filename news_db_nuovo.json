@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-25T14:25:05Z",
+  "updated": "2026-12-26T20:25:06Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-26-001",
+      "published": "2026-12-26",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-002",
+      "published": "2026-12-26",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-003",
+      "published": "2026-12-26",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-001",
+      "published": "2026-12-25",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-001",
       "published": "2026-12-24",
@@ -185,24 +257,6 @@
     {
       "id": "2026-12-23-001",
       "published": "2026-12-23",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-002",
-      "published": "2026-12-23",
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
       "category": "vuln",
       "severity": "CRITICAL",
@@ -223,31 +277,7 @@
       ]
     },
     {
-      "id": "2026-12-23-003",
-      "published": "2026-12-23",
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Voya Financial"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-004",
+      "id": "2026-12-23-002",
       "published": "2026-12-23",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "category": "breach",
@@ -265,7 +295,7 @@
       ]
     },
     {
-      "id": "2026-12-23-005",
+      "id": "2026-12-23-003",
       "published": "2026-12-23",
       "title": "W3C resets all account passwords after hackers breach its systems",
       "category": "breach",
@@ -283,7 +313,7 @@
       ]
     },
     {
-      "id": "2026-12-23-006",
+      "id": "2026-12-23-004",
       "published": "2026-12-23",
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "category": "breach",
@@ -301,7 +331,7 @@
       ]
     },
     {
-      "id": "2026-12-23-007",
+      "id": "2026-12-23-005",
       "published": "2026-12-23",
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "category": "breach",
@@ -322,7 +352,27 @@
       ]
     },
     {
-      "id": "2026-12-23-008",
+      "id": "2026-12-23-006",
+      "published": "2026-12-23",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Voya Financial"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-007",
       "published": "2026-12-23",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
       "category": "general",
@@ -340,7 +390,7 @@
       ]
     },
     {
-      "id": "2026-12-23-009",
+      "id": "2026-12-23-008",
       "published": "2026-12-23",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "category": "general",
@@ -358,7 +408,7 @@
       ]
     },
     {
-      "id": "2026-12-23-010",
+      "id": "2026-12-23-009",
       "published": "2026-12-23",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "category": "vuln",
@@ -376,7 +426,7 @@
       ]
     },
     {
-      "id": "2026-12-23-011",
+      "id": "2026-12-23-010",
       "published": "2026-12-23",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "category": "general",
@@ -393,42 +443,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-012",
-      "published": "2026-12-23",
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-      "tags": [
-        "CryptoCurrency"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-001",
-      "published": "2026-12-22",
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
         }
       ]
     }

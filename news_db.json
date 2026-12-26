@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-25T14:25:05Z",
+  "updated": "2026-12-26T20:25:06Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-26-001",
+      "published": "2026-12-26",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-002",
+      "published": "2026-12-26",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-003",
+      "published": "2026-12-26",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-001",
+      "published": "2026-12-25",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "category": "malware",
+      "severity": "MEDIUM",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-001",
       "published": "2026-12-24",
@@ -429,10 +501,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
         }
       ]
     },
@@ -1309,292 +1377,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-001",
-      "published": "2026-12-18",
-      "title": "1Password links November security breach to fake job interview",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-002",
-      "published": "2026-12-18",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-003",
-      "published": "2026-12-18",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-004",
-      "published": "2026-12-18",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-005",
-      "published": "2026-12-18",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-006",
-      "published": "2026-12-18",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-007",
-      "published": "2026-12-18",
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "healthcare",
-        "Quest Diagnostics"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
-        },
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-008",
-      "published": "2026-12-18",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-009",
-      "published": "2026-12-18",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-010",
-      "published": "2026-12-18",
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Barracuda",
-        "exploited",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [
-        "CVE-2026-151754"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-011",
-      "published": "2026-12-18",
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Incident Response",
-        "1Password",
-        "data breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-012",
-      "published": "2026-12-18",
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
-      "tags": [
-        "Cloud Security",
-        "Incident Response",
-        "Azure",
-        "Microsoft",
-        "outage"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-013",
-      "published": "2026-12-18",
-      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Drupal",
-        "exploited",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [
-        "CVE-2026-154269"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-014",
-      "published": "2026-12-18",
-      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "SonicWall",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
         }
       ]
     }
