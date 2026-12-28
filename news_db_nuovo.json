@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-27T14:25:04Z",
+  "updated": "2026-12-28T07:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-28-001",
+      "published": "2026-12-28",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Rogers",
+        "telecom"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-001",
+      "published": "2026-12-27",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-002",
+      "published": "2026-12-27",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+        }
+      ]
+    },
     {
       "id": "2026-12-26-001",
       "published": "2026-12-26",
@@ -315,24 +372,6 @@
     {
       "id": "2026-12-23-004",
       "published": "2026-12-23",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-005",
-      "published": "2026-12-23",
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "category": "breach",
       "severity": "HIGH",
@@ -352,27 +391,7 @@
       ]
     },
     {
-      "id": "2026-12-23-006",
-      "published": "2026-12-23",
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Voya Financial"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-007",
+      "id": "2026-12-23-005",
       "published": "2026-12-23",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
       "category": "general",
@@ -390,7 +409,7 @@
       ]
     },
     {
-      "id": "2026-12-23-008",
+      "id": "2026-12-23-006",
       "published": "2026-12-23",
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "category": "general",
@@ -408,25 +427,7 @@
       ]
     },
     {
-      "id": "2026-12-23-009",
-      "published": "2026-12-23",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-010",
+      "id": "2026-12-23-007",
       "published": "2026-12-23",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "category": "general",
