@@ -1,41 +1,11 @@
 {
- "source": "GENERAL",
+ "source": "VULNERABILITIES",
  "updated": "2026-12-28",
  "items": [
-  {
-   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-   "date": "2026-12-28"
-  },
   {
    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
    "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
    "date": "2026-12-28"
-  },
-  {
-   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-   "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-   "date": "2026-12-25"
   },
   {
    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
@@ -48,9 +18,39 @@
    "date": "2026-12-24"
   },
   {
-   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
    "date": "2026-12-24"
+  },
+  {
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Game Over: Continue?",
+   "link": "https://www.securityweek.com/game-over-continue/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "date": "2026-12-20"
   }
  ]
 }
