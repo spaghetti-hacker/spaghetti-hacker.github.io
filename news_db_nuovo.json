@@ -1,9 +1,75 @@
 {
-  "updated": "2026-12-28T08:25:04Z",
+  "updated": "2026-12-28T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-28-001",
+      "published": "2026-12-28",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Breaches",
+        "AI",
+        "data breach",
+        "Mistral"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-002",
+      "published": "2026-12-28",
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "telecom",
+        "UK",
+        "Vodafone"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-003",
+      "published": "2026-12-28",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Blackboard",
+        "cyberattack",
+        "data breach",
+        "education",
+        "university"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-004",
       "published": "2026-12-28",
       "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
       "category": "breach",
@@ -24,7 +90,25 @@
       ]
     },
     {
-      "id": "2026-12-28-002",
+      "id": "2026-12-28-005",
+      "published": "2026-12-28",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-006",
       "published": "2026-12-28",
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "category": "policy",
@@ -320,29 +404,6 @@
       ]
     },
     {
-      "id": "2026-12-24-009",
-      "published": "2026-12-24",
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Vulnerabilities",
-        "Anthorpic",
-        "open source",
-        "OSS",
-        "OSS Scanner"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
-        }
-      ]
-    },
-    {
       "id": "2026-12-23-001",
       "published": "2026-12-23",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -393,45 +454,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-004",
-      "published": "2026-12-23",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-005",
-      "published": "2026-12-23",
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "aerospace",
-        "AI",
-        "defense"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
         }
       ]
     }

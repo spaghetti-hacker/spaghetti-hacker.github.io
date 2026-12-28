@@ -1,9 +1,50 @@
 {
-  "updated": "2026-12-28T08:25:04Z",
+  "updated": "2026-12-28T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-28-001",
+      "published": "2026-12-28",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-002",
+      "published": "2026-12-28",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Blackboard",
+        "cyberattack",
+        "data breach",
+        "education",
+        "university"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-003",
       "published": "2026-12-28",
       "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
       "category": "breach",
@@ -24,7 +65,7 @@
       ]
     },
     {
-      "id": "2026-12-28-002",
+      "id": "2026-12-28-004",
       "published": "2026-12-28",
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "category": "policy",
@@ -42,6 +83,49 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-005",
+      "published": "2026-12-28",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Breaches",
+        "AI",
+        "data breach",
+        "Mistral"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-006",
+      "published": "2026-12-28",
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "telecom",
+        "UK",
+        "Vodafone"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
         }
       ]
     },
