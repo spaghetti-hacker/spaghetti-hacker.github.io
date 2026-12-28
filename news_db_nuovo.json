@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:25:03Z",
+  "updated": "2026-12-28T14:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -92,6 +92,24 @@
     {
       "id": "2026-12-28-005",
       "published": "2026-12-28",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-006",
+      "published": "2026-12-28",
       "title": "Academic publishing giant Springer Nature hit by cyberattack",
       "category": "general",
       "severity": "MEDIUM",
@@ -108,7 +126,7 @@
       ]
     },
     {
-      "id": "2026-12-28-006",
+      "id": "2026-12-28-007",
       "published": "2026-12-28",
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "category": "policy",
@@ -423,24 +441,6 @@
     },
     {
       "id": "2026-12-23-002",
-      "published": "2026-12-23",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-003",
       "published": "2026-12-23",
       "title": "Australian agencies pause online services over holidays to thwart hackers",
       "category": "general",
