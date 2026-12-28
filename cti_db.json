@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "sample": false,
-  "updated": "2026-12-25T08:15:01Z",
+  "updated": "2026-12-28T08:15:01Z",
   "window_days": 90,
   "actors": [
     {
@@ -386,13 +386,17 @@
         "T1542"
       ],
       "first_seen": "",
-      "last_activity": "2026-12-07",
+      "last_activity": "2026-12-25",
       "confidence": "HIGH",
       "summary": "Gruppo nordcoreano attivo contro exchange di criptovalute, finanza e difesa; frequenti finte offerte di lavoro e compromissioni della supply chain software.",
       "sources": [
         {
           "title": "MITRE ATT&CK G0032",
           "url": "https://attack.mitre.org/groups/G0032"
+        },
+        {
+          "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge...",
+          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
         }
       ]
     },

@@ -1,7 +1,64 @@
 {
-  "updated": "2026-12-27T14:25:04Z",
+  "updated": "2026-12-28T07:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-28-001",
+      "published": "2026-12-28",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Rogers",
+        "telecom"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-001",
+      "published": "2026-12-27",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-002",
+      "published": "2026-12-27",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+        }
+      ]
+    },
     {
       "id": "2026-12-26-001",
       "published": "2026-12-26",
@@ -1256,46 +1313,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-001",
-      "published": "2026-12-20",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "category": "apt",
-      "severity": "HIGH",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-      "tags": [
-        "Legal"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-002",
-      "published": "2026-12-20",
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "CISA KEV",
-        "exploited",
-        "Mitel",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
         }
       ]
     }

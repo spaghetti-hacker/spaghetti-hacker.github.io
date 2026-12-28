@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:25:03Z",
+  "updated": "2026-12-28T08:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -20,6 +20,28 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-002",
+      "published": "2026-12-28",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "category": "policy",
+      "severity": "LOW",
+      "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+      "tags": [
+        "Privacy",
+        "ban",
+        "Meta",
+        "Meta glasses",
+        "Netherlands"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
         }
       ]
     },
@@ -188,18 +210,27 @@
     {
       "id": "2026-12-24-004",
       "published": "2026-12-24",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
       "category": "vuln",
       "severity": "CRITICAL",
-      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
       "tags": [
-        "Artificial Intelligence"
+        "Vulnerabilities",
+        "AI",
+        "exploited",
+        "PaperCut",
+        "vulnerability",
+        "Zero-Day"
       ],
       "cves": [],
       "sources": [
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+        },
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
         }
       ]
     },
