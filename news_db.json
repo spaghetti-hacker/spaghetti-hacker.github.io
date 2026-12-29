@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:25:04Z",
+  "updated": "2026-12-29T07:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -77,6 +77,60 @@
     {
       "id": "2026-12-28-005",
       "published": "2026-12-28",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "tags": [
+        "Education"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-006",
+      "published": "2026-12-28",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-007",
+      "published": "2026-12-28",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "tags": [
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-008",
+      "published": "2026-12-28",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "category": "breach",
       "severity": "HIGH",
@@ -93,7 +147,7 @@
       ]
     },
     {
-      "id": "2026-12-28-006",
+      "id": "2026-12-28-009",
       "published": "2026-12-28",
       "title": "Blackboard Breach Triggers Global Learning Platform Outage",
       "category": "breach",
@@ -116,7 +170,7 @@
       ]
     },
     {
-      "id": "2026-12-28-007",
+      "id": "2026-12-28-010",
       "published": "2026-12-28",
       "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
       "category": "breach",
@@ -137,7 +191,7 @@
       ]
     },
     {
-      "id": "2026-12-28-008",
+      "id": "2026-12-28-011",
       "published": "2026-12-28",
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "category": "policy",
@@ -159,7 +213,7 @@
       ]
     },
     {
-      "id": "2026-12-28-009",
+      "id": "2026-12-28-012",
       "published": "2026-12-28",
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "category": "breach",
@@ -181,7 +235,30 @@
       ]
     },
     {
-      "id": "2026-12-28-010",
+      "id": "2026-12-28-013",
+      "published": "2026-12-28",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "AI",
+        "exploited",
+        "PaperCut",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-014",
       "published": "2026-12-28",
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
       "category": "breach",
@@ -1123,383 +1200,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-001",
-      "published": "2026-12-21",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-002",
-      "published": "2026-12-21",
-      "title": "Coinbase data breach exposes customer KYC verification information",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-003",
-      "published": "2026-12-21",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-004",
-      "published": "2026-12-21",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-005",
-      "published": "2026-12-21",
-      "title": "European railway operator Eurostar discloses data breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-006",
-      "published": "2026-12-21",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-007",
-      "published": "2026-12-21",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-008",
-      "published": "2026-12-21",
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-009",
-      "published": "2026-12-21",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-      "tags": [
-        "malware"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-010",
-      "published": "2026-12-21",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-011",
-      "published": "2026-12-21",
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "ICS/OT",
-        "Management & Strategy",
-        "AI",
-        "analysis",
-        "ICS"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-012",
-      "published": "2026-12-21",
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Data Protection",
-        "Meta",
-        "Microsoft",
-        "Post quantum cryptography",
-        "PQC"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-013",
-      "published": "2026-12-21",
-      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "HMRC",
-        "UK"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-014",
-      "published": "2026-12-21",
-      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "Government",
-        "AI",
-        "bill",
-        "export controls",
-        "law"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-015",
-      "published": "2026-12-21",
-      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Guitar Center"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-016",
-      "published": "2026-12-21",
-      "title": "Konami Data Breach May Affect 2.2 Million Records",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Japan",
-        "Konami"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-017",
-      "published": "2026-12-21",
-      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "Apache",
-        "Apache Traffic Server",
-        "ATS",
-        "patches",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-018",
-      "published": "2026-12-21",
-      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "Anthropic",
-        "OpenAI",
-        "rogue AI"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-019",
-      "published": "2026-12-21",
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "healthcare",
-        "Quest Diagnostics"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
         }
       ]
     }
