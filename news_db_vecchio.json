@@ -1,7 +1,46 @@
 {
-  "updated": "2026-12-29T07:25:03Z",
+  "updated": "2026-12-29T08:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-29-001",
+      "published": "2026-12-29",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-002",
+      "published": "2026-12-29",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "category": "ics",
+      "severity": "HIGH",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+      "tags": [
+        "ICS/OT",
+        "cyberattack",
+        "ICS",
+        "Phoenix Contact"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+        }
+      ]
+    },
     {
       "id": "2026-12-28-001",
       "published": "2026-12-28",

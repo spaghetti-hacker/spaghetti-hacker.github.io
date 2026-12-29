@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-29T08:25:03Z",
+  "updated": "2026-12-29T12:25:04Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-29-001",
+      "published": "2026-12-29",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "tags": [
+        "Microsoft"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-002",
+      "published": "2026-12-29",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-003",
       "published": "2026-12-29",
       "title": "Citrix discloses breach, urges customers to rotate credentials",
       "category": "general",
@@ -21,7 +57,53 @@
       ]
     },
     {
-      "id": "2026-12-29-002",
+      "id": "2026-12-29-004",
+      "published": "2026-12-29",
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+      "tags": [
+        "Cloud Security",
+        "Vulnerabilities",
+        "Apache Axis",
+        "Citrix",
+        "exploited",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-005",
+      "published": "2026-12-29",
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "Halo2Shell",
+        "HaloPSA",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-006",
       "published": "2026-12-29",
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "category": "ics",
@@ -38,6 +120,28 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-007",
+      "published": "2026-12-29",
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "PaperCut",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
         }
       ]
     },
