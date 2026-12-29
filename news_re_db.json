@@ -1,7 +1,71 @@
 {
-  "updated": "2026-12-25T08:10:41Z",
+  "updated": "2026-12-29T08:10:31Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "5bc731050f",
+      "published": "2026-12-28",
+      "title": "How we traced an AWS intrusion to three CyberStrikeAI hosts",
+      "topic": "malware",
+      "source": "Elastic Labs",
+      "summary": "One IP reported for EC2 user-data enumeration led us to three Hong Kong hosts running CyberStrikeAI, ARTEX, and PentAGI. See how SSH keys, HTML hashes, and passive DNS linked them once we set aside framework defaults. On November 13, 2026, Elastic Threat Command published 56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion , which covered a CyberStrikeAI-assisted intrusion into AWS.",
+      "tags": [
+        "c2"
+      ],
+      "cves": [],
+      "read_min": 13,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Elastic Labs",
+          "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure"
+        }
+      ]
+    },
+    {
+      "id": "c86209dea4",
+      "published": "2026-12-28",
+      "title": "Abuse With RMMs: The Needle in a Haystack",
+      "topic": "malware",
+      "source": "Unit 42",
+      "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.",
+      "tags": [
+        "malware",
+        "exploit"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Unit 42",
+          "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting"
+        }
+      ]
+    },
+    {
+      "id": "45946b4a73",
+      "published": "2026-12-28",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "topic": "malware",
+      "source": "Securelist",
+      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA. Introduction A command-and-control (C2) server is a key part of almost every attack. It lets attackers communicate with the malware, advance the attack, and control the infected host.",
+      "tags": [
+        "c2",
+        "malware",
+        "emulate",
+        "command and control"
+      ],
+      "cves": [],
+      "read_min": 19,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Securelist",
+          "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579"
+        }
+      ]
+    },
     {
       "id": "0fca584551",
       "published": "2026-12-24",
