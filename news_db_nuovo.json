@@ -1,9 +1,31 @@
 {
-  "updated": "2026-12-29T12:25:04Z",
+  "updated": "2026-12-29T14:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-29-001",
+      "published": "2026-12-29",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Ansible",
+        "exploited",
+        "red hat",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-002",
       "published": "2026-12-29",
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "category": "vuln",
@@ -26,7 +48,7 @@
       ]
     },
     {
-      "id": "2026-12-29-002",
+      "id": "2026-12-29-003",
       "published": "2026-12-29",
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
       "category": "vuln",
@@ -48,7 +70,25 @@
       ]
     },
     {
-      "id": "2026-12-29-003",
+      "id": "2026-12-29-004",
+      "published": "2026-12-29",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-005",
       "published": "2026-12-29",
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "category": "ics",
@@ -69,7 +109,27 @@
       ]
     },
     {
-      "id": "2026-12-29-004",
+      "id": "2026-12-29-006",
+      "published": "2026-12-29",
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+      "tags": [
+        "CISO Conversations",
+        "CISO Strategy",
+        "CISO"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-007",
       "published": "2026-12-29",
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
       "category": "general",
@@ -87,7 +147,7 @@
       ]
     },
     {
-      "id": "2026-12-29-005",
+      "id": "2026-12-29-008",
       "published": "2026-12-29",
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "category": "vuln",
@@ -110,7 +170,7 @@
       ]
     },
     {
-      "id": "2026-12-29-006",
+      "id": "2026-12-29-009",
       "published": "2026-12-29",
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
       "category": "vuln",
@@ -128,7 +188,7 @@
       ]
     },
     {
-      "id": "2026-12-29-007",
+      "id": "2026-12-29-010",
       "published": "2026-12-29",
       "title": "Citrix discloses breach, urges customers to rotate credentials",
       "category": "general",
@@ -166,29 +226,6 @@
     {
       "id": "2026-12-28-002",
       "published": "2026-12-28",
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "AI",
-        "exploited",
-        "PaperCut",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-003",
-      "published": "2026-12-28",
       "title": "Japan suspends some online services after My Number Portal breach",
       "category": "breach",
       "severity": "HIGH",
@@ -205,7 +242,7 @@
       ]
     },
     {
-      "id": "2026-12-28-004",
+      "id": "2026-12-28-003",
       "published": "2026-12-28",
       "title": "Blackboard confirms security breach behind global LMS outage",
       "category": "breach",
@@ -223,7 +260,7 @@
       ]
     },
     {
-      "id": "2026-12-28-005",
+      "id": "2026-12-28-004",
       "published": "2026-12-28",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "category": "breach",
@@ -241,7 +278,7 @@
       ]
     },
     {
-      "id": "2026-12-28-006",
+      "id": "2026-12-28-005",
       "published": "2026-12-28",
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "category": "breach",
@@ -263,7 +300,7 @@
       ]
     },
     {
-      "id": "2026-12-28-007",
+      "id": "2026-12-28-006",
       "published": "2026-12-28",
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
       "category": "breach",
@@ -284,7 +321,7 @@
       ]
     },
     {
-      "id": "2026-12-28-008",
+      "id": "2026-12-28-007",
       "published": "2026-12-28",
       "title": "Blackboard Breach Triggers Global Learning Platform Outage",
       "category": "breach",
@@ -307,28 +344,7 @@
       ]
     },
     {
-      "id": "2026-12-28-009",
-      "published": "2026-12-28",
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Rogers",
-        "telecom"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-010",
+      "id": "2026-12-28-008",
       "published": "2026-12-28",
       "title": "Anthropic removes Claude app system scanner after privacy backlash",
       "category": "general",
@@ -346,7 +362,7 @@
       ]
     },
     {
-      "id": "2026-12-28-011",
+      "id": "2026-12-28-009",
       "published": "2026-12-28",
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
       "category": "general",
@@ -364,7 +380,7 @@
       ]
     },
     {
-      "id": "2026-12-28-012",
+      "id": "2026-12-28-010",
       "published": "2026-12-28",
       "title": "Microsoft Teams now lets admins block custom file extensions",
       "category": "general",
@@ -382,7 +398,7 @@
       ]
     },
     {
-      "id": "2026-12-28-013",
+      "id": "2026-12-28-011",
       "published": "2026-12-28",
       "title": "Academic publishing giant Springer Nature hit by cyberattack",
       "category": "general",
@@ -400,7 +416,7 @@
       ]
     },
     {
-      "id": "2026-12-28-014",
+      "id": "2026-12-28-012",
       "published": "2026-12-28",
       "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
       "category": "policy",
@@ -472,24 +488,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-002",
-      "published": "2026-12-26",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
         }
       ]
     }

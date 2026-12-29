@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:25:04Z",
+  "updated": "2026-12-29T14:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -59,6 +59,44 @@
     {
       "id": "2026-12-29-004",
       "published": "2026-12-29",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-005",
+      "published": "2026-12-29",
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+      "tags": [
+        "CISO Conversations",
+        "CISO Strategy",
+        "CISO"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-006",
+      "published": "2026-12-29",
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -80,7 +118,7 @@
       ]
     },
     {
-      "id": "2026-12-29-005",
+      "id": "2026-12-29-007",
       "published": "2026-12-29",
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "category": "vuln",
@@ -103,7 +141,7 @@
       ]
     },
     {
-      "id": "2026-12-29-006",
+      "id": "2026-12-29-008",
       "published": "2026-12-29",
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "category": "ics",
@@ -124,7 +162,7 @@
       ]
     },
     {
-      "id": "2026-12-29-007",
+      "id": "2026-12-29-009",
       "published": "2026-12-29",
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
       "category": "vuln",
@@ -142,6 +180,28 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-010",
+      "published": "2026-12-29",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "Ansible",
+        "exploited",
+        "red hat",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
         }
       ]
     },
