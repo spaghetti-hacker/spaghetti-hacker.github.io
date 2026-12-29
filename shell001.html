@@ -4,6 +4,8 @@ section .CONTESTO
 
 ;pwn.college è una piattaforma di addestramento cybersecurity sviluppata da Arizona State University, pensata per portare lo studente dal "non so da dove iniziare" fino al pwn di kernel e browser. La CTF "byte-budget" in Program Security ti permette di inettare uno shellcode in un binario SETUID, ma ti impone un tetto di byte rigidissimo. Non basta che lo shellcode funzioni: hai a disposizione solo 18 byte. Benvenuto nel regno dello shellcode golfing.
 
+;lo shellcode golfing è una pratica di exploit development che consiste nel scrivere shellcode utilizzando il minor numero possibile di byte, un po' come avviene nel code golfing dei linguaggi di programmazione. Il termine golfing deriva proprio dal golf: vince chi raggiunge l'obiettivo con il minor numero di colpi, o in questo caso di byte.
+
 ;il challenge di oggi: chmod("/flag", 4) in massimo 18 byte.
 
 ;costruire la stringa "/flag\0" sullo stack sembra la via naturale
