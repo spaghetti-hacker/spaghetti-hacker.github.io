@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-29T14:25:03Z",
+  "updated": "2026-12-30T07:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-30-001",
+      "published": "2026-12-30",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "ezTaxReturn"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-001",
       "published": "2026-12-29",
@@ -23,6 +43,24 @@
     {
       "id": "2026-12-29-002",
       "published": "2026-12-29",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-003",
+      "published": "2026-12-29",
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -39,7 +77,7 @@
       ]
     },
     {
-      "id": "2026-12-29-003",
+      "id": "2026-12-29-004",
       "published": "2026-12-29",
       "title": "Citrix discloses breach, urges customers to rotate credentials",
       "category": "general",
@@ -57,7 +95,45 @@
       ]
     },
     {
-      "id": "2026-12-29-004",
+      "id": "2026-12-29-005",
+      "published": "2026-12-29",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-006",
+      "published": "2026-12-29",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-007",
       "published": "2026-12-29",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "category": "breach",
@@ -75,7 +151,25 @@
       ]
     },
     {
-      "id": "2026-12-29-005",
+      "id": "2026-12-29-008",
+      "published": "2026-12-29",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "tags": [
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-009",
       "published": "2026-12-29",
       "title": "CISO Conversations: James Blake, CISO of CISOs",
       "category": "general",
@@ -95,7 +189,7 @@
       ]
     },
     {
-      "id": "2026-12-29-006",
+      "id": "2026-12-29-010",
       "published": "2026-12-29",
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "category": "vuln",
@@ -118,7 +212,30 @@
       ]
     },
     {
-      "id": "2026-12-29-007",
+      "id": "2026-12-29-011",
+      "published": "2026-12-29",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Breaches",
+        "AI",
+        "data breach",
+        "Gemini",
+        "google"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-012",
       "published": "2026-12-29",
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "category": "vuln",
@@ -141,7 +258,7 @@
       ]
     },
     {
-      "id": "2026-12-29-008",
+      "id": "2026-12-29-013",
       "published": "2026-12-29",
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "category": "ics",
@@ -162,7 +279,7 @@
       ]
     },
     {
-      "id": "2026-12-29-009",
+      "id": "2026-12-29-014",
       "published": "2026-12-29",
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
       "category": "vuln",
@@ -180,11 +297,15 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
         }
       ]
     },
     {
-      "id": "2026-12-29-010",
+      "id": "2026-12-29-015",
       "published": "2026-12-29",
       "title": "Red Hat Investigating Ansible Galaxy Hack",
       "category": "vuln",
@@ -1025,384 +1146,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-001",
-      "published": "2026-12-22",
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-      "tags": [
-        "Legal",
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-002",
-      "published": "2026-12-22",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-003",
-      "published": "2026-12-22",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-004",
-      "published": "2026-12-22",
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "tags": [
-        "Cloud"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-005",
-      "published": "2026-12-22",
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-006",
-      "published": "2026-12-22",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-007",
-      "published": "2026-12-22",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-008",
-      "published": "2026-12-22",
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-009",
-      "published": "2026-12-22",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "category": "malware",
-      "severity": "MEDIUM",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-010",
-      "published": "2026-12-22",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Nestle"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-011",
-      "published": "2026-12-22",
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
-      "tags": [
-        "Mobile & Wireless",
-        "Vulnerabilities",
-        "Apple",
-        "iOS",
-        "Zero-Day"
-      ],
-      "cves": [
-        "CVE-2026-145459"
-      ],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-012",
-      "published": "2026-12-22",
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
-      "tags": [
-        "Government",
-        "Australia",
-        "cyberattack"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-013",
-      "published": "2026-12-22",
-      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
-      "tags": [
-        "Incident Response",
-        "AdvancedMD",
-        "cyberattack",
-        "healthcare",
-        "LifeStance"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-014",
-      "published": "2026-12-22",
-      "title": "Game Over: Continue?",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-      "tags": [
-        "Incident Response",
-        "Vulnerabilities",
-        "Patch",
-        "vulnerabiliites"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/game-over-continue/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-015",
-      "published": "2026-12-22",
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Yazio"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-016",
-      "published": "2026-12-22",
-      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Cloud Security",
-        "cyberattack",
-        "Ivanti",
-        "Ivanti ITSM"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
-        },
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-017",
-      "published": "2026-12-22",
-      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-018",
-      "published": "2026-12-22",
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "AI",
-        "GPT-6.2 Cyber",
-        "OpenAI"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-019",
-      "published": "2026-12-22",
-      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
-      "tags": [
-        "Cybercrime",
-        "arrested",
-        "charged",
-        "hacker",
-        "ShinyHunters"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
         }
       ]
     }

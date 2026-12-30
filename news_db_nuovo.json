@@ -1,9 +1,55 @@
 {
-  "updated": "2026-12-29T14:25:03Z",
+  "updated": "2026-12-30T07:25:03Z",
   "window_days": 7,
   "items": [
     {
+      "id": "2026-12-30-001",
+      "published": "2026-12-30",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "ezTaxReturn"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-001",
+      "published": "2026-12-29",
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "PaperCut",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+        },
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-002",
       "published": "2026-12-29",
       "title": "Red Hat Investigating Ansible Galaxy Hack",
       "category": "vuln",
@@ -25,7 +71,7 @@
       ]
     },
     {
-      "id": "2026-12-29-002",
+      "id": "2026-12-29-003",
       "published": "2026-12-29",
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "category": "vuln",
@@ -48,29 +94,50 @@
       ]
     },
     {
-      "id": "2026-12-29-003",
+      "id": "2026-12-29-004",
       "published": "2026-12-29",
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "severity": "HIGH",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
       "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "PaperCut",
-        "vulnerability",
-        "Zero-Day"
+        "vuln"
+      ],
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-005",
+      "published": "2026-12-29",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+      "tags": [
+        "Artificial Intelligence",
+        "Data Breaches",
+        "AI",
+        "data breach",
+        "Gemini",
+        "google"
       ],
       "cves": [],
       "sources": [
         {
           "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
         }
       ]
     },
     {
-      "id": "2026-12-29-004",
+      "id": "2026-12-29-006",
       "published": "2026-12-29",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "category": "breach",
@@ -88,7 +155,7 @@
       ]
     },
     {
-      "id": "2026-12-29-005",
+      "id": "2026-12-29-007",
       "published": "2026-12-29",
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "category": "ics",
@@ -109,7 +176,61 @@
       ]
     },
     {
-      "id": "2026-12-29-006",
+      "id": "2026-12-29-008",
+      "published": "2026-12-29",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "tags": [
+        "Government"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-009",
+      "published": "2026-12-29",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-010",
+      "published": "2026-12-29",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-011",
       "published": "2026-12-29",
       "title": "CISO Conversations: James Blake, CISO of CISOs",
       "category": "general",
@@ -129,7 +250,7 @@
       ]
     },
     {
-      "id": "2026-12-29-007",
+      "id": "2026-12-29-012",
       "published": "2026-12-29",
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
       "category": "general",
@@ -147,7 +268,7 @@
       ]
     },
     {
-      "id": "2026-12-29-008",
+      "id": "2026-12-29-013",
       "published": "2026-12-29",
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "category": "vuln",
@@ -170,7 +291,7 @@
       ]
     },
     {
-      "id": "2026-12-29-009",
+      "id": "2026-12-29-014",
       "published": "2026-12-29",
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
       "category": "vuln",
@@ -188,7 +309,7 @@
       ]
     },
     {
-      "id": "2026-12-29-010",
+      "id": "2026-12-29-015",
       "published": "2026-12-29",
       "title": "Citrix discloses breach, urges customers to rotate credentials",
       "category": "general",
@@ -323,29 +444,6 @@
     {
       "id": "2026-12-28-007",
       "published": "2026-12-28",
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Blackboard",
-        "cyberattack",
-        "data breach",
-        "education",
-        "university"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-008",
-      "published": "2026-12-28",
       "title": "Anthropic removes Claude app system scanner after privacy backlash",
       "category": "general",
       "severity": "MEDIUM",
@@ -362,7 +460,7 @@
       ]
     },
     {
-      "id": "2026-12-28-009",
+      "id": "2026-12-28-008",
       "published": "2026-12-28",
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
       "category": "general",
@@ -376,118 +474,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-010",
-      "published": "2026-12-28",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-011",
-      "published": "2026-12-28",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-012",
-      "published": "2026-12-28",
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
-      "tags": [
-        "Privacy",
-        "ban",
-        "Meta",
-        "Meta glasses",
-        "Netherlands"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-001",
-      "published": "2026-12-27",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-002",
-      "published": "2026-12-27",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-001",
-      "published": "2026-12-26",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
         }
       ]
     }
