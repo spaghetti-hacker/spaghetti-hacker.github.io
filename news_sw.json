@@ -1,41 +1,11 @@
 {
- "source": "GENERAL",
+ "source": "VULNERABILITIES",
  "updated": "2026-12-30",
  "items": [
-  {
-   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-   "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
-   "date": "2026-12-30"
-  },
   {
    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
    "date": "2026-12-30"
-  },
-  {
-   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "CISO Conversations: James Blake, CISO of CISOs",
-   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Red Hat Investigating Ansible Galaxy Hack",
-   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-   "date": "2026-12-29"
   },
   {
    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
@@ -51,6 +21,36 @@
    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
    "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
    "date": "2026-12-29"
+  },
+  {
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "date": "2026-12-28"
+  },
+  {
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "date": "2026-12-23"
   }
  ]
 }
