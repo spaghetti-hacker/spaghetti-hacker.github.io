@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-30T12:25:03Z",
+  "updated": "2026-12-30T14:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-30-001",
+      "published": "2026-12-30",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-002",
       "published": "2026-12-30",
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "category": "breach",
@@ -24,7 +42,7 @@
       ]
     },
     {
-      "id": "2026-12-30-002",
+      "id": "2026-12-30-003",
       "published": "2026-12-30",
       "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -44,7 +62,7 @@
       ]
     },
     {
-      "id": "2026-12-30-003",
+      "id": "2026-12-30-004",
       "published": "2026-12-30",
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "category": "breach",
@@ -64,7 +82,25 @@
       ]
     },
     {
-      "id": "2026-12-30-004",
+      "id": "2026-12-30-005",
+      "published": "2026-12-30",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "tags": [
+        "Linux"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-006",
       "published": "2026-12-30",
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "category": "general",
@@ -82,7 +118,7 @@
       ]
     },
     {
-      "id": "2026-12-30-005",
+      "id": "2026-12-30-007",
       "published": "2026-12-30",
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
       "category": "general",
@@ -103,7 +139,7 @@
       ]
     },
     {
-      "id": "2026-12-30-006",
+      "id": "2026-12-30-008",
       "published": "2026-12-30",
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
       "category": "vuln",
@@ -406,24 +442,6 @@
     {
       "id": "2026-12-28-001",
       "published": "2026-12-28",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-002",
-      "published": "2026-12-28",
       "title": "Japan suspends some online services after My Number Portal breach",
       "category": "breach",
       "severity": "HIGH",
@@ -436,42 +454,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-003",
-      "published": "2026-12-28",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "tags": [
-        "Education"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-004",
-      "published": "2026-12-28",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
         }
       ]
     }

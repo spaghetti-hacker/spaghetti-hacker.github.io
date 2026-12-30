@@ -1,9 +1,27 @@
 {
-  "updated": "2026-12-30T08:25:03Z",
+  "updated": "2026-12-30T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-30-001",
+      "published": "2026-12-30",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "tags": [
+        "CryptoCurrency"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-002",
       "published": "2026-12-30",
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
       "category": "vuln",
@@ -21,7 +39,7 @@
       ]
     },
     {
-      "id": "2026-12-30-002",
+      "id": "2026-12-30-003",
       "published": "2026-12-30",
       "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -41,7 +59,7 @@
       ]
     },
     {
-      "id": "2026-12-30-003",
+      "id": "2026-12-30-004",
       "published": "2026-12-30",
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "category": "breach",
@@ -57,6 +75,48 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-005",
+      "published": "2026-12-30",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "insurance",
+        "Oscar Health"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-006",
+      "published": "2026-12-30",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+      "tags": [
+        "Government",
+        "cyberattack",
+        "state of emergency",
+        "Wyoming"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
         }
       ]
     },
