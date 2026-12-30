@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:25:03Z",
+  "updated": "2026-12-30T18:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -84,6 +84,63 @@
     {
       "id": "2026-12-30-005",
       "published": "2026-12-30",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-006",
+      "published": "2026-12-30",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-007",
+      "published": "2026-12-30",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-008",
+      "published": "2026-12-30",
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -100,7 +157,7 @@
       ]
     },
     {
-      "id": "2026-12-30-006",
+      "id": "2026-12-30-009",
       "published": "2026-12-30",
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "category": "general",
@@ -118,7 +175,7 @@
       ]
     },
     {
-      "id": "2026-12-30-007",
+      "id": "2026-12-30-010",
       "published": "2026-12-30",
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
       "category": "general",
@@ -139,7 +196,7 @@
       ]
     },
     {
-      "id": "2026-12-30-008",
+      "id": "2026-12-30-011",
       "published": "2026-12-30",
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
       "category": "vuln",
@@ -159,23 +216,15 @@
     {
       "id": "2026-12-29-001",
       "published": "2026-12-29",
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "category": "vuln",
       "severity": "CRITICAL",
-      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
       "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "PaperCut",
-        "vulnerability",
-        "Zero-Day"
+        "vuln"
       ],
       "cves": [],
       "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
-        },
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
@@ -418,42 +467,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-014",
-      "published": "2026-12-29",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-001",
-      "published": "2026-12-28",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "tags": [
-        "Government"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
         }
       ]
     }

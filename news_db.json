@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:25:03Z",
+  "updated": "2026-12-30T18:25:03Z",
   "window_days": 7,
   "items": [
     {
@@ -59,6 +59,24 @@
     {
       "id": "2026-12-30-004",
       "published": "2026-12-30",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-005",
+      "published": "2026-12-30",
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -75,7 +93,46 @@
       ]
     },
     {
-      "id": "2026-12-30-005",
+      "id": "2026-12-30-006",
+      "published": "2026-12-30",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-007",
+      "published": "2026-12-30",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-008",
       "published": "2026-12-30",
       "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -95,7 +152,7 @@
       ]
     },
     {
-      "id": "2026-12-30-006",
+      "id": "2026-12-30-009",
       "published": "2026-12-30",
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "category": "breach",
@@ -115,7 +172,7 @@
       ]
     },
     {
-      "id": "2026-12-30-007",
+      "id": "2026-12-30-010",
       "published": "2026-12-30",
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "category": "breach",
@@ -136,7 +193,7 @@
       ]
     },
     {
-      "id": "2026-12-30-008",
+      "id": "2026-12-30-011",
       "published": "2026-12-30",
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
       "category": "general",
@@ -269,6 +326,24 @@
     {
       "id": "2026-12-29-007",
       "published": "2026-12-29",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "category": "vuln",
+      "severity": "CRITICAL",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-008",
+      "published": "2026-12-29",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "category": "breach",
       "severity": "HIGH",
@@ -285,7 +360,7 @@
       ]
     },
     {
-      "id": "2026-12-29-008",
+      "id": "2026-12-29-009",
       "published": "2026-12-29",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "category": "general",
@@ -303,7 +378,7 @@
       ]
     },
     {
-      "id": "2026-12-29-009",
+      "id": "2026-12-29-010",
       "published": "2026-12-29",
       "title": "CISO Conversations: James Blake, CISO of CISOs",
       "category": "general",
@@ -323,7 +398,7 @@
       ]
     },
     {
-      "id": "2026-12-29-010",
+      "id": "2026-12-29-011",
       "published": "2026-12-29",
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "category": "vuln",
@@ -346,7 +421,7 @@
       ]
     },
     {
-      "id": "2026-12-29-011",
+      "id": "2026-12-29-012",
       "published": "2026-12-29",
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
       "category": "breach",
@@ -369,7 +444,7 @@
       ]
     },
     {
-      "id": "2026-12-29-012",
+      "id": "2026-12-29-013",
       "published": "2026-12-29",
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "category": "vuln",
@@ -392,7 +467,7 @@
       ]
     },
     {
-      "id": "2026-12-29-013",
+      "id": "2026-12-29-014",
       "published": "2026-12-29",
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "category": "ics",
@@ -413,7 +488,7 @@
       ]
     },
     {
-      "id": "2026-12-29-014",
+      "id": "2026-12-29-015",
       "published": "2026-12-29",
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
       "category": "vuln",
@@ -439,7 +514,7 @@
       ]
     },
     {
-      "id": "2026-12-29-015",
+      "id": "2026-12-29-016",
       "published": "2026-12-29",
       "title": "Red Hat Investigating Ansible Galaxy Hack",
       "category": "vuln",
