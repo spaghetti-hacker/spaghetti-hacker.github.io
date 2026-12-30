@@ -1,9 +1,29 @@
 {
-  "updated": "2026-12-30T07:25:03Z",
+  "updated": "2026-12-30T08:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-30-001",
+      "published": "2026-12-30",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-002",
       "published": "2026-12-30",
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "category": "breach",
@@ -19,6 +39,24 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-003",
+      "published": "2026-12-30",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
         }
       ]
     },
@@ -423,27 +461,6 @@
     {
       "id": "2026-12-28-006",
       "published": "2026-12-28",
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "telecom",
-        "UK",
-        "Vodafone"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-007",
-      "published": "2026-12-28",
       "title": "Anthropic removes Claude app system scanner after privacy backlash",
       "category": "general",
       "severity": "MEDIUM",
@@ -456,24 +473,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-008",
-      "published": "2026-12-28",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
         }
       ]
     }

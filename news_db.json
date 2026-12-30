@@ -1,9 +1,47 @@
 {
-  "updated": "2026-12-30T07:25:03Z",
+  "updated": "2026-12-30T08:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-30-001",
+      "published": "2026-12-30",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-002",
+      "published": "2026-12-30",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "category": "vuln",
+      "severity": "HIGH",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "vulnerability"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-003",
       "published": "2026-12-30",
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "category": "breach",

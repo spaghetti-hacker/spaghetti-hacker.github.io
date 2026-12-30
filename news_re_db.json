@@ -1,7 +1,108 @@
 {
-  "updated": "2026-12-29T08:10:31Z",
+  "updated": "2026-12-30T08:10:39Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "e14ef341ec",
+      "published": "2026-12-29",
+      "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+      "topic": "vuln",
+      "source": "openwall.com",
+      "summary": "Comments",
+      "tags": [
+        "cve 2026 157840",
+        "memory corruption",
+        "kernel"
+      ],
+      "cves": [
+        "CVE-2026-157840"
+      ],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "openwall.com",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp"
+        }
+      ]
+    },
+    {
+      "id": "8aff43dedd",
+      "published": "2026-12-29",
+      "title": "glibc local privilege escalation bug",
+      "topic": "vuln",
+      "source": "wakefield.co",
+      "summary": "Comments",
+      "tags": [
+        "privilege escalation",
+        "glibc"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "wakefield.co",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"
+        }
+      ]
+    },
+    {
+      "id": "9905f7f1ec",
+      "published": "2026-12-29",
+      "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities",
+      "topic": "reverse",
+      "source": "media.ccc.de",
+      "summary": "Comments",
+      "tags": [
+        "reverse"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "media.ccc.de",
+          "url": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s"
+        }
+      ]
+    },
+    {
+      "id": "af67e64db1",
+      "published": "2026-12-29",
+      "title": "The rising threat of destructive embedded wiper malware against critical infrastructure",
+      "topic": "malware",
+      "source": "streaming.media.ccc.de",
+      "summary": "I've cut off the initial stanza from the tile as it was kind of too long already. I believe the leftover part carries more information. Comments",
+      "tags": [
+        "malware"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "streaming.media.ccc.de",
+          "url": "https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded"
+        }
+      ]
+    },
     {
       "id": "5bc731050f",
       "published": "2026-12-28",
