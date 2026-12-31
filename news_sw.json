@@ -3,6 +3,11 @@
  "updated": "2026-12-31",
  "items": [
   {
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "date": "2026-12-31"
+  },
+  {
    "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
    "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
    "date": "2026-12-31"
@@ -45,11 +50,6 @@
   {
    "title": "Red Hat Investigating Ansible Galaxy Hack",
    "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
    "date": "2026-12-29"
   }
  ]
