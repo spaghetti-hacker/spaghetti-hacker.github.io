@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T08:25:03Z",
+  "updated": "2026-12-31T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-31-001",
       "published": "2026-12-31",
-      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "category": "vuln",
       "severity": "MEDIUM",
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
@@ -17,6 +17,71 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-002",
+      "published": "2026-12-31",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "VMware",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-003",
+      "published": "2026-12-31",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "category": "policy",
+      "severity": "LOW",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "tags": [
+        "Data Protection",
+        "Government",
+        "PQC"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-004",
+      "published": "2026-12-31",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "social engineering",
+        "Zoho"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
         }
       ]
     },
