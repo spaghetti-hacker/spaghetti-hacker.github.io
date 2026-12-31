@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-30T18:25:03Z",
+  "updated": "2026-12-31T08:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-31-001",
+      "published": "2026-12-31",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-001",
       "published": "2026-12-30",
@@ -95,6 +113,24 @@
     {
       "id": "2026-12-30-006",
       "published": "2026-12-30",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-007",
+      "published": "2026-12-30",
       "title": "Princess Cruises phishing emails use real customer booking data",
       "category": "general",
       "severity": "MEDIUM",
@@ -111,7 +147,7 @@
       ]
     },
     {
-      "id": "2026-12-30-007",
+      "id": "2026-12-30-008",
       "published": "2026-12-30",
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
       "category": "vuln",
@@ -132,7 +168,7 @@
       ]
     },
     {
-      "id": "2026-12-30-008",
+      "id": "2026-12-30-009",
       "published": "2026-12-30",
       "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
       "category": "vuln",
@@ -152,7 +188,7 @@
       ]
     },
     {
-      "id": "2026-12-30-009",
+      "id": "2026-12-30-010",
       "published": "2026-12-30",
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "category": "breach",
@@ -172,7 +208,7 @@
       ]
     },
     {
-      "id": "2026-12-30-010",
+      "id": "2026-12-30-011",
       "published": "2026-12-30",
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "category": "breach",
@@ -193,7 +229,7 @@
       ]
     },
     {
-      "id": "2026-12-30-011",
+      "id": "2026-12-30-012",
       "published": "2026-12-30",
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
       "category": "general",
@@ -1105,256 +1141,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-001",
-      "published": "2026-12-23",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "tags": [
-        "Government"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-002",
-      "published": "2026-12-23",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-003",
-      "published": "2026-12-23",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "tags": [
-        "general"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-004",
-      "published": "2026-12-23",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-005",
-      "published": "2026-12-23",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-006",
-      "published": "2026-12-23",
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "category": "policy",
-      "severity": "LOW",
-      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-      "tags": [
-        "CryptoCurrency"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-007",
-      "published": "2026-12-23",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-008",
-      "published": "2026-12-23",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-009",
-      "published": "2026-12-23",
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-      "tags": [
-        "Artificial Intelligence",
-        "aerospace",
-        "AI",
-        "defense"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-010",
-      "published": "2026-12-23",
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "ServiceNow",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-011",
-      "published": "2026-12-23",
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Trellix",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-012",
-      "published": "2026-12-23",
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Japan",
-        "Sompo"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-013",
-      "published": "2026-12-23",
-      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Voya Financial"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
         }
       ]
     }

@@ -1,11 +1,56 @@
 {
-  "updated": "2026-12-31T08:25:03Z",
+  "updated": "2026-12-31T12:25:03Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-31-001",
       "published": "2026-12-31",
-      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "social engineering",
+        "Zoho"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-002",
+      "published": "2026-12-31",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "VMware",
+        "vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-003",
+      "published": "2026-12-31",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "category": "vuln",
       "severity": "MEDIUM",
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
@@ -17,6 +62,26 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-004",
+      "published": "2026-12-31",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "category": "policy",
+      "severity": "LOW",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "tags": [
+        "Data Protection",
+        "Government",
+        "PQC"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
         }
       ]
     },
@@ -270,51 +335,6 @@
     {
       "id": "2026-12-29-002",
       "published": "2026-12-29",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "tags": [
-        "Data Breaches",
-        "Ansible",
-        "exploited",
-        "red hat",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-003",
-      "published": "2026-12-29",
-      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "category": "vuln",
-      "severity": "CRITICAL",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "tags": [
-        "Vulnerabilities",
-        "exploited",
-        "Halo2Shell",
-        "HaloPSA",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-004",
-      "published": "2026-12-29",
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "category": "vuln",
       "severity": "HIGH",
@@ -333,7 +353,7 @@
       ]
     },
     {
-      "id": "2026-12-29-005",
+      "id": "2026-12-29-003",
       "published": "2026-12-29",
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
       "category": "breach",
@@ -356,7 +376,7 @@
       ]
     },
     {
-      "id": "2026-12-29-006",
+      "id": "2026-12-29-004",
       "published": "2026-12-29",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
       "category": "breach",
@@ -374,7 +394,7 @@
       ]
     },
     {
-      "id": "2026-12-29-007",
+      "id": "2026-12-29-005",
       "published": "2026-12-29",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "category": "general",
@@ -392,7 +412,7 @@
       ]
     },
     {
-      "id": "2026-12-29-008",
+      "id": "2026-12-29-006",
       "published": "2026-12-29",
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
       "category": "general",
@@ -410,7 +430,7 @@
       ]
     },
     {
-      "id": "2026-12-29-009",
+      "id": "2026-12-29-007",
       "published": "2026-12-29",
       "title": "Hidden Claude Code data collector used on less than 10% of users",
       "category": "general",
@@ -424,49 +444,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-010",
-      "published": "2026-12-29",
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-      "tags": [
-        "CISO Conversations",
-        "CISO Strategy",
-        "CISO"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-011",
-      "published": "2026-12-29",
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "tags": [
-        "Cloud Security",
-        "Vulnerabilities",
-        "Apache Axis",
-        "Citrix",
-        "exploited",
-        "vulnerability"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "SecurityWeek",
-          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
         }
       ]
     }
