@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-30T18:25:03Z",
+  "updated": "2026-12-31T08:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2026-12-31-001",
+      "published": "2026-12-31",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "category": "vuln",
+      "severity": "MEDIUM",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "tags": [
+        "vuln"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-001",
       "published": "2026-12-30",
@@ -84,6 +102,24 @@
     {
       "id": "2026-12-30-005",
       "published": "2026-12-30",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-006",
+      "published": "2026-12-30",
       "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -103,7 +139,7 @@
       ]
     },
     {
-      "id": "2026-12-30-006",
+      "id": "2026-12-30-007",
       "published": "2026-12-30",
       "title": "Princess Cruises phishing emails use real customer booking data",
       "category": "general",
@@ -121,7 +157,7 @@
       ]
     },
     {
-      "id": "2026-12-30-007",
+      "id": "2026-12-30-008",
       "published": "2026-12-30",
       "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
       "category": "general",
@@ -139,7 +175,7 @@
       ]
     },
     {
-      "id": "2026-12-30-008",
+      "id": "2026-12-30-009",
       "published": "2026-12-30",
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
       "category": "vuln",
@@ -157,7 +193,7 @@
       ]
     },
     {
-      "id": "2026-12-30-009",
+      "id": "2026-12-30-010",
       "published": "2026-12-30",
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "category": "general",
@@ -175,7 +211,7 @@
       ]
     },
     {
-      "id": "2026-12-30-010",
+      "id": "2026-12-30-011",
       "published": "2026-12-30",
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
       "category": "general",
@@ -196,7 +232,7 @@
       ]
     },
     {
-      "id": "2026-12-30-011",
+      "id": "2026-12-30-012",
       "published": "2026-12-30",
       "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
       "category": "vuln",
@@ -414,24 +450,6 @@
     {
       "id": "2026-12-29-011",
       "published": "2026-12-29",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "tags": [
-        "Microsoft"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-012",
-      "published": "2026-12-29",
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "category": "vuln",
       "severity": "MEDIUM",
@@ -449,24 +467,6 @@
         {
           "title": "SecurityWeek",
           "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-013",
-      "published": "2026-12-29",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "category": "vuln",
-      "severity": "MEDIUM",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
         }
       ]
     }

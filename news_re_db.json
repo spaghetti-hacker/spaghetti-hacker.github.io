@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-30T08:10:39Z",
+  "updated": "2026-12-31T08:10:35Z",
   "keep_days": 180,
   "items": [
+    {
+      "id": "16f56bddf6",
+      "published": "2026-12-30",
+      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "topic": "exploit",
+      "source": "projectzero.google",
+      "summary": "Comments",
+      "tags": [
+        "exploit"
+      ],
+      "cves": [],
+      "read_min": null,
+      "by": "rules",
+      "sources": [
+        {
+          "title": "projectzero.google",
+          "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html"
+        },
+        {
+          "title": "lobste.rs (discussione)",
+          "url": "https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage"
+        }
+      ]
+    },
     {
       "id": "e14ef341ec",
       "published": "2026-12-29",
