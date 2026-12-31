@@ -1,9 +1,45 @@
 {
-  "updated": "2026-12-31T14:25:04Z",
+  "updated": "2026-12-31T20:25:07Z",
   "window_days": 7,
   "items": [
     {
       "id": "2026-12-31-001",
+      "published": "2026-12-31",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-002",
+      "published": "2026-12-31",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "category": "breach",
+      "severity": "HIGH",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "tags": [
+        "breach"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-003",
       "published": "2026-12-31",
       "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
       "category": "breach",
@@ -24,7 +60,25 @@
       ]
     },
     {
-      "id": "2026-12-31-002",
+      "id": "2026-12-31-004",
+      "published": "2026-12-31",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-005",
       "published": "2026-12-31",
       "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
       "category": "vuln",
@@ -48,7 +102,7 @@
       ]
     },
     {
-      "id": "2026-12-31-003",
+      "id": "2026-12-31-006",
       "published": "2026-12-31",
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "category": "vuln",
@@ -66,7 +120,7 @@
       ]
     },
     {
-      "id": "2026-12-31-004",
+      "id": "2026-12-31-007",
       "published": "2026-12-31",
       "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
       "category": "policy",
@@ -378,24 +432,6 @@
     {
       "id": "2026-12-29-004",
       "published": "2026-12-29",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "category": "breach",
-      "severity": "HIGH",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "tags": [
-        "breach"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-005",
-      "published": "2026-12-29",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "category": "general",
       "severity": "MEDIUM",
@@ -408,42 +444,6 @@
         {
           "title": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-006",
-      "published": "2026-12-29",
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-007",
-      "published": "2026-12-29",
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "category": "general",
-      "severity": "MEDIUM",
-      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "tags": [
-        "Artificial Intelligence"
-      ],
-      "cves": [],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
         }
       ]
     }
