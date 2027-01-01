@@ -1,7 +1,25 @@
 {
-  "updated": "2027-01-01T12:25:04Z",
+  "updated": "2027-01-01T14:25:03Z",
   "window_days": 7,
   "items": [
+    {
+      "id": "2027-01-01-001",
+      "published": "2027-01-01",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "category": "general",
+      "severity": "MEDIUM",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "sources": [
+        {
+          "title": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-001",
       "published": "2026-12-31",
@@ -406,26 +424,6 @@
     },
     {
       "id": "2026-12-29-002",
-      "published": "2026-12-29",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "category": "vuln",
-      "severity": "HIGH",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "tags": [
-        "vuln"
-      ],
-      "cves": [
-        "CVE-2026-81735"
-      ],
-      "sources": [
-        {
-          "title": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-003",
       "published": "2026-12-29",
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
       "category": "breach",
