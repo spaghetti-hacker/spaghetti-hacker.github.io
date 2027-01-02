@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:25:03Z",
+  "updated": "2027-01-02T12:25:04Z",
   "window_days": 7,
   "items": [
     {
@@ -181,7 +181,7 @@
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "category": "breach",
       "severity": "HIGH",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "tags": [
         "breach"
       ],
