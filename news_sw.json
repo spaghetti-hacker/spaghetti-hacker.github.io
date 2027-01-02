@@ -1,10 +1,25 @@
 {
- "source": "VULNERABILITIES",
+ "source": "GENERAL",
  "updated": "2027-01-02",
  "items": [
   {
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "date": "2026-12-31"
+  },
+  {
    "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
    "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
    "date": "2026-12-31"
   },
   {
@@ -13,44 +28,29 @@
    "date": "2026-12-30"
   },
   {
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "date": "2026-12-30"
+  },
+  {
    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
    "date": "2026-12-30"
   },
   {
-   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
    "date": "2026-12-29"
-  },
-  {
-   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-   "date": "2026-12-29"
-  },
-  {
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-   "date": "2026-12-28"
-  },
-  {
-   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "date": "2026-12-24"
   }
  ]
 }
